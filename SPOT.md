@@ -172,7 +172,7 @@ Fell more than 30% from its own peak. Still runs and still shown, never ranked.
 | [EMASkipPump](https://tradingagentstack.com/algo-strategies/emaskippump/) | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/EMASkipPump.py) | 5m | $386 | $404 | 1242 | 61.8% | 44 |
 | [ASDTSRockwellTrading](https://tradingagentstack.com/algo-strategies/asdtsrockwelltrading/) | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/ASDTSRockwellTrading.py) | 5m | $137 | $33 | 4763 | 86.3% | 44 |
 | [Scalp](https://tradingagentstack.com/algo-strategies/scalp/) | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/Scalp.py) | 1m | $66 | $198 | 7195 | 93.4% | 44 |
-| [Magic\_Trailing\_Stoploss](https://tradingagentstack.com/algo-strategies/magic-trailing-stoploss/) | [brookmiles/freqtrade-stuff](https://github.com/brookmiles/freqtrade-stuff/blob/1f52e1feb037b0f1851ce85c8471e7b3e6969bd4/strategies/examples/Magic_Trailing_Stoploss.py) | 1h | $17 | $-42 | 8309 | 98.3% | 41 |
+| [Magic\_Trailing\_Stoploss](https://tradingagentstack.com/algo-strategies/magic-trailing-stoploss/) | [brookmiles/freqtrade-stuff](https://github.com/brookmiles/freqtrade-stuff/blob/1f52e1feb037b0f1851ce85c8471e7b3e6969bd4/strategies/examples/Magic_Trailing_Stoploss.py) | 1h | $17 | $0 | 8309 | 98.3% | 41 |
 
 ## No trade yet (17)
 
@@ -287,7 +287,7 @@ Freqtrade's own examples, not meant to make money. Never ranked.
 | [Strategy001\_custom\_exit](https://tradingagentstack.com/algo-strategies/strategy001-custom-exit/) | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/Strategy001_custom_exit.py) | 5m | $678 | $699 | 303 | 35.1% | 44 |
 | [Strategy005](https://tradingagentstack.com/algo-strategies/strategy005/) | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/Strategy005.py) | 5m | $661 | $669 | 136 | 41.6% | 44 |
 | [Strategy001](https://tradingagentstack.com/algo-strategies/strategy001/) | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/Strategy001.py) | 5m | $639 | $712 | 199 | 39.1% | 44 |
-| [TechnicalExampleStrategy](https://tradingagentstack.com/algo-strategies/technicalexamplestrategy/) | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/TechnicalExampleStrategy.py) | 5m | $131 | $-16 | 4761 | 86.9% | 44 |
+| [TechnicalExampleStrategy](https://tradingagentstack.com/algo-strategies/technicalexamplestrategy/) | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/TechnicalExampleStrategy.py) | 5m | $131 | $0 | 4761 | 86.9% | 44 |
 
 ## Taken off the board (11)
 
