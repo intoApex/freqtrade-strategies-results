@@ -62,6 +62,8 @@ None of these has passed our bar for proven on paper yet. Most records are still
 | [results/latest.json](results/latest.json) | Both boards in one file |
 | [results/history.csv](results/history.csv) | How many strategies were up on each day |
 
+Some columns in the CSVs need a word. `beats_random_entries_pct`: the share of 1,000 random versions it beats. `middle_random_usd`: what the middle random version ended with. `holding_same_exposure_usd`: holding the same coins with the same average amount invested, which is `average_invested_pct`. `without_best_day_usd` and `without_best_week_usd`: the result without the best day, or the best 7 days in a row. `median_day_usd`: what the middle day made. An empty cell means too few trades or days to say.
+
 Every update is a commit, so you can look up what this page said on any past day.
 
 ## How the test works
