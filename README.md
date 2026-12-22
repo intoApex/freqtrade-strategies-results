@@ -35,6 +35,14 @@ Updated daily by [TradingAgentStack (tradingagentstack.com)](https://tradingagen
 
 None of these has passed our bar for proven on paper yet. Most records are still short, and a few good trades can put a strategy near the top. [See every strategy, including the ones that lost](SPOT.md).
 
+## Skill, luck or one good day?
+
+- **Against random entries.** Each strategy with 5 or more trades is compared with 1,000 random versions of itself: the same coins, trade lengths, stakes and fees, but random entry times. 32 of 144 beat at least 95% of their random versions, where luck alone would give about 7. 22 landed in the bottom 5%. The middle random version lost money in 143 of the 144 cases.
+- **Against holding, with the same money at work.** Sitting in cash beats a falling market for free, so each strategy is also compared with holding the same coins with the same average amount invested. 50 of 156 did better by at least a dollar.
+- **Without the best day.** Take away each winner's best day, and 17 of 29 are still up by more than a dollar. [ClucMay72018](https://tradingagentstack.com/algo-strategies/clucmay72018/), the best one, goes from $1,127 to $1,016.
+
+Two cautions. Many of these files are versions of the same few ideas, so they aren't separate proofs. And real entries bunch up on the same days while the random ones are spread out, which makes random entries easier to beat. The numbers for every strategy are in [results/spot.csv](results/spot.csv).
+
 ## How each collection is doing
 
 | Collection | Strategies that have traded | Up | Middle result | Best so far |
