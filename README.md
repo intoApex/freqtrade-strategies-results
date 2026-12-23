@@ -38,6 +38,7 @@ None of these has passed our bar for proven on paper yet. Most records are still
 ## Does it work? Popular strategies, one at a time
 
 - **[Does the MACD strategy work?](https://tradingagentstack.com/does-it-work/macd/)** Not so far. None of our eight MACD bots is up after 14 to 46 days on new prices, and five lost so much that we stopped them. The plain cross turned $1,000 into $783; buying the same 20 coins on the same day and doing nothing left $704.
+- **[Does the RSI strategy work?](https://tradingagentstack.com/does-it-work/rsi/)** Not so far. None of our seven RSI bots is up after 39 to 44 days on new prices, and six lost so much that we stopped them. The textbook rule turned $1,000 into $826; buying the same 20 coins on the same day and doing nothing left $704.
 
 ## Skill, luck or one good day?
 

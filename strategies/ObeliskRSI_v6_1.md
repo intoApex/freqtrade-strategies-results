@@ -4,6 +4,8 @@
 
 An open-source Freqtrade strategy from [brookmiles/freqtrade-stuff](https://github.com/brookmiles/freqtrade-stuff/blob/1f52e1feb037b0f1851ce85c8471e7b3e6969bd4/strategies/archive/ObeliskRSI_v6_1.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
+**What it does:** Buy when the 5-minute RSI drops below 21, or below 35 while the hourly RSI is above 60. Sell at 55, or 69 in that stronger market, or for a profit that shrinks over two hours. The stop starts at 30% and tightens to almost nothing.
+
 |  |  |
 |---|---|
 | $1,000 became | **$758** |

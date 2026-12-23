@@ -4,6 +4,8 @@
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/MultiRSI.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
+**What it does:** Buy when the 5-minute RSI is 20 points below the 40-minute RSI and the short average is above the long one. Sell at a profit of 1%, or when the 5-minute RSI passes both slower ones; stop at a 5% loss.
+
 |  |  |
 |---|---|
 | $1,000 became | **$675** |

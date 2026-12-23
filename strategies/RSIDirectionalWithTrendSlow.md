@@ -4,6 +4,8 @@
 
 An open-source Freqtrade strategy from [paulcpk/freqtrade-strategies-that-work](https://github.com/paulcpk/freqtrade-strategies-that-work/blob/1e154a2f6b9aeecbaacb7db5ed6b866603daee2c/RSIDirectionalWithTrendSlow.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
+**What it does:** Buy when RSI (10 candles) climbs back above 25, but only while price is above its 600-candle average. Sell when it falls below 20 or price drops under the average; the stop trails 20% behind. One-hour candles.
+
 |  |  |
 |---|---|
 | $1,000 became | **$997** |

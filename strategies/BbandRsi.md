@@ -4,6 +4,8 @@
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/BbandRsi.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
+**What it does:** Buy when RSI is below 30 and price is also below the lower Bollinger Band. Sell when RSI is above 70 or at a profit of 10%; stop at a 25% loss. One-hour candles.
+
 |  |  |
 |---|---|
 | $1,000 became | **$758** |
