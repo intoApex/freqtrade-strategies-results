@@ -117,7 +117,7 @@ Has traded, and nothing is wrong with its code or its record.
 
 ## Graveyard (56)
 
-Fell more than 30% from its own peak. Still runs and still shown, never ranked.
+Fell more than 30% from its own peak. We stop running it that day and keep its record here, never ranked.
 
 | Strategy | Code from | Candles | $1,000 became | After order costs | Trades | Worst drop | Days |
 |---|---|---|---:|---:|---:|---:|---:|
@@ -301,7 +301,7 @@ The code reads prices it couldn't have known at the time, so its results can't b
 
 ## Parked (213)
 
-Too weak or too quiet in its first 45-day backtest to start a forward record. Tested again later.
+At or below -15%, or too few trades, in its first 45-day backtest or later in its forward record. Stopped for now and tested again later.
 
 | Strategy | Code from | Candles | Joined |
 |---|---|---|---|

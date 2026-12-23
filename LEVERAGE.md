@@ -137,7 +137,7 @@ The code reads prices it couldn't have known at the time, so its results can't b
 
 ## Parked (60)
 
-Too weak or too quiet in its first 45-day backtest to start a forward record. Tested again later.
+At or below -15%, or too few trades, in its first 45-day backtest or later in its forward record. Stopped for now and tested again later.
 
 | Strategy | Code from | Candles | Joined |
 |---|---|---|---|

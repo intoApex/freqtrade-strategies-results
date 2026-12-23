@@ -65,6 +65,7 @@ Two cautions. Many of these files are versions of the same few ideas, so they ar
 | File | What's in it |
 |---|---|
 | [SPOT.md](SPOT.md) | All 506 spot strategies, grouped by how they're doing |
+| [strategies/](strategies/README.md) | One page per strategy with at least 14 days on record, sorted by type |
 | [LEVERAGE.md](LEVERAGE.md) | 164 futures strategies with leverage, shorts, funding fees and liquidations |
 | [results/spot.csv](results/spot.csv), [results/leverage.csv](results/leverage.csv) | The same tables for a spreadsheet or pandas |
 | [results/latest.json](results/latest.json) | Both boards in one file |
@@ -80,7 +81,7 @@ Every update is a commit, so you can look up what this page said on any past day
 - **New prices only.** The record starts the day a strategy joins. Freqtrade's own backtester replays it each day on Binance prices for 20 coins. No real orders are placed.
 - **Real costs.** Exchange fees are always included. "After order costs" also counts what it costs to cross the order book, and drops limit orders the price only touched.
 - **Code checks.** We test for strategies that use future prices, and for indicators that need more history than they ask for.
-- **Nothing hidden.** A strategy that falls more than 30% from its peak goes to the graveyard, where you can still see it.
+- **Nothing hidden.** A strategy that falls more than 30% from its peak goes to the graveyard: we stop running it, and its record stays where you can see it.
 
 The [full rules](https://tradingagentstack.com/algo-strategies/) are on the site.
 
