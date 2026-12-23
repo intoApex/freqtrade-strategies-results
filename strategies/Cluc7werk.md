@@ -1,6 +1,6 @@
 # Cluc7werk: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $834** after 42 days and 71 trades, as of December 23, 2026.
+**$1,000 of paper money became $834** after 42 days and 71 trades, as of December 23, 2026. It is parked: its record fell to our -15% limit, so we stopped running it for now. It gets another test later.
 
 An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://github.com/werkkrew/freqtrade-strategies/blob/582e9649a88623b6f85f03a63bfa68410cd8ad8a/strategies/archived/Cluc7werk.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -15,7 +15,7 @@ An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://g
 | Candles | 1m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 82 on the board |
+| Where it stands | Parked |
 | 45-day backtest (old prices, not a track record) | -16.1% |
 
 ## Skill or luck?

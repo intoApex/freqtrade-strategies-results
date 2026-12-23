@@ -1,6 +1,6 @@
 # TvParabolicSar1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $765** after 39 days and 298 trades, as of December 23, 2026.
+**$1,000 of paper money became $765** after 39 days and 298 trades, as of December 23, 2026. It is parked: its record fell to our -15% limit, so we stopped running it for now. It gets another test later.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -17,7 +17,7 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 13, 2026 |
-| Where it stands | Number 98 on the board |
+| Where it stands | Parked |
 | 45-day backtest (old prices, not a track record) | -26.7% |
 
 ## Skill or luck?

@@ -1,6 +1,6 @@
 # SwingHighToSky: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $732** after 45 days and 81 trades, as of December 23, 2026.
+**$1,000 of paper money became $732** after 45 days and 81 trades, as of December 23, 2026. It is parked: its record fell to our -15% limit, so we stopped running it for now. It gets another test later.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/SwingHighToSky.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -15,7 +15,7 @@ An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://
 | Candles | 15m |
 | Type | Trend following |
 | Joined | November 7, 2026 |
-| Where it stands | Number 104 on the board |
+| Where it stands | Parked |
 | 45-day backtest (old prices, not a track record) | -25.2% |
 
 ## Skill or luck?

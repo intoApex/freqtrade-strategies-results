@@ -35,6 +35,10 @@ Updated daily by [TradingAgentStack (tradingagentstack.com)](https://tradingagen
 
 None of these has passed our bar for proven on paper yet. Most records are still short, and a few good trades can put a strategy near the top. [See every strategy, including the ones that lost](SPOT.md).
 
+## Does it work? Popular strategies, one at a time
+
+- **[Does the MACD strategy work?](https://tradingagentstack.com/does-it-work/macd/)** Not so far. None of our eight MACD bots is up after 14 to 46 days on new prices, and five lost so much that we stopped them. The plain cross turned $1,000 into $783; buying the same 20 coins on the same day and doing nothing left $704.
+
 ## Skill, luck or one good day?
 
 - **Against random entries.** Each strategy with 5 or more trades is compared with 1,000 random versions of itself: the same coins, trade lengths, stakes and fees, but random entry times. 30 of 145 beat at least 95% of their random versions, where luck alone would give about 7. 24 landed in the bottom 5%. The middle random version lost money in 144 of the 145 cases.
