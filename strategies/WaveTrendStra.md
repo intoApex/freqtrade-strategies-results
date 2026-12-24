@@ -1,6 +1,6 @@
 # WaveTrendStra: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $791** after 43 days and 130 trades, as of December 23, 2026. It is parked: its record fell to our -15% limit, so we stopped running it for now. It gets another test later.
+**$1,000 of paper money became $791** after 43 days and 130 trades, as of December 24, 2026. It is parked: its record fell to our -15% limit, so we stopped running it for now. It gets another test later.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/WaveTrendStra.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

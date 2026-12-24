@@ -1,6 +1,6 @@
 # RSIDirectionalWithTrendSlow: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $997** after 43 days and 1 trade, as of December 23, 2026.
+**$1,000 of paper money became $997** after 44 days and 1 trade, as of December 24, 2026.
 
 An open-source Freqtrade strategy from [paulcpk/freqtrade-strategies-that-work](https://github.com/paulcpk/freqtrade-strategies-that-work/blob/1e154a2f6b9aeecbaacb7db5ed6b866603daee2c/RSIDirectionalWithTrendSlow.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -10,14 +10,14 @@ An open-source Freqtrade strategy from [paulcpk/freqtrade-strategies-that-work](
 |---|---|
 | $1,000 became | **$997** |
 | After order costs, without orders that may not have filled | $997 |
-| Days on record | 43 |
+| Days on record | 44 |
 | Trades | 1 |
-| Worst drop from a peak | 0.3% |
-| Money in coins, on average | 0.4% |
+| Worst drop from a peak | 0.4% |
+| Money in coins, on average | 0.3% |
 | Candles | 1h |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 35 on the board |
+| Where it stands | Number 46 on the board |
 | 45-day backtest (old prices, not a track record) | +0% |
 
 ## Skill or luck?

@@ -1,6 +1,6 @@
 # Magic\_Trailing\_Stoploss: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $17** after 41 days and 8309 trades, as of December 23, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
+**$1,000 of paper money became $17** after 41 days and 8309 trades, as of December 24, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
 
 An open-source Freqtrade strategy from [brookmiles/freqtrade-stuff](https://github.com/brookmiles/freqtrade-stuff/blob/1f52e1feb037b0f1851ce85c8471e7b3e6969bd4/strategies/examples/Magic_Trailing_Stoploss.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

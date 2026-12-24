@@ -1,6 +1,6 @@
 # gettinMoist: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $632** after 41 days and 386 trades, as of December 23, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
+**$1,000 of paper money became $632** after 41 days and 386 trades, as of December 24, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
 
 An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://github.com/werkkrew/freqtrade-strategies/blob/582e9649a88623b6f85f03a63bfa68410cd8ad8a/strategies/archived/gettinMoist.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

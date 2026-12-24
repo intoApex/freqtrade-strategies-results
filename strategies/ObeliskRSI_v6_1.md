@@ -1,6 +1,6 @@
 # ObeliskRSI\_v6\_1: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $758** after 42 days and 494 trades, as of December 23, 2026. It is parked: its record fell to our -15% limit, so we stopped running it for now. It gets another test later.
+**$1,000 of paper money became $758** after 42 days and 494 trades, as of December 24, 2026. It is parked: its record fell to our -15% limit, so we stopped running it for now. It gets another test later.
 
 An open-source Freqtrade strategy from [brookmiles/freqtrade-stuff](https://github.com/brookmiles/freqtrade-stuff/blob/1f52e1feb037b0f1851ce85c8471e7b3e6969bd4/strategies/archive/ObeliskRSI_v6_1.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

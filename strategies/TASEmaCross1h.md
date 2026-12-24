@@ -1,6 +1,6 @@
 # TASEmaCross1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $771** after 42 days and 197 trades, as of December 23, 2026.
+**$1,000 of paper money became $771** after 42 days and 197 trades, as of December 24, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

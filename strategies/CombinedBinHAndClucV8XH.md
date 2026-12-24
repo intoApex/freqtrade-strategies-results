@@ -1,6 +1,6 @@
 # CombinedBinHAndClucV8XH: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,009** after 43 days and 10 trades, as of December 23, 2026.
+**$1,000 of paper money became $1,009** after 44 days and 10 trades, as of December 24, 2026.
 
 An open-source Freqtrade strategy from [phuchust/freqtrade\_strategy](https://github.com/phuchust/freqtrade_strategy/blob/4a0176ed284379a060262d5943394f2ca056d3d7/CombinedBinHAndClucV8XH.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,7 +8,7 @@ An open-source Freqtrade strategy from [phuchust/freqtrade\_strategy](https://gi
 |---|---|
 | $1,000 became | **$1,009** |
 | After order costs, without orders that may not have filled | $1,003 |
-| Days on record | 43 |
+| Days on record | 44 |
 | Trades | 10 |
 | Worst drop from a peak | 0.8% |
 | Money in coins, on average | 1% |
@@ -20,7 +20,7 @@ An open-source Freqtrade strategy from [phuchust/freqtrade\_strategy](https://gi
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 94.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $995. We look for 95% or more.
+- **Against random entries:** it beat 94.2% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $995. We look for 95% or more.
 - **Against holding:** the same coins, with the same average amount invested, ended with $1,013. The strategy did worse.
 - **Without its best day:** $998. Without its best week: $996.
 

@@ -1,6 +1,6 @@
 # BB\_RTR\_dca: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,007** after 43 days and 26 trades, as of December 23, 2026.
+**$1,000 of paper money became $1,007** after 44 days and 26 trades, as of December 24, 2026.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/BB_RTR_dca.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,14 +8,14 @@ An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.
 |---|---|
 | $1,000 became | **$1,007** |
 | After order costs, without orders that may not have filled | $1,006 |
-| Days on record | 43 |
+| Days on record | 44 |
 | Trades | 26 |
 | Worst drop from a peak | 1.3% |
 | Money in coins, on average | 0.4% |
 | Candles | 5m |
 | Type | Averaging in (DCA) |
 | Joined | November 10, 2026 |
-| Where it stands | Number 26 on the board |
+| Where it stands | Number 27 on the board |
 | 45-day backtest (old prices, not a track record) | +0.7% |
 
 ## Skill or luck?

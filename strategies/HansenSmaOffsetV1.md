@@ -1,27 +1,27 @@
 # HansenSmaOffsetV1: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,080** after 43 days and 5 trades, as of December 23, 2026.
+**$1,000 of paper money became $1,090** after 44 days and 5 trades, as of December 24, 2026.
 
 An open-source Freqtrade strategy from [hansen1015/freqtrade\_strategy](https://github.com/hansen1015/freqtrade_strategy/blob/4b7d342c2a5c6664c00b6a1855e7354a2ffd8225/HansenSmaOffsetV1.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$1,080** |
-| After order costs, without orders that may not have filled | $1,080 |
-| Days on record | 43 |
+| $1,000 became | **$1,090** |
+| After order costs, without orders that may not have filled | $1,090 |
+| Days on record | 44 |
 | Trades | 5 |
 | Worst drop from a peak | 7.2% |
-| Money in coins, on average | 41.6% |
+| Money in coins, on average | 42.9% |
 | Candles | 15m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 4 on the board |
+| Where it stands | Number 3 on the board |
 | 45-day backtest (old prices, not a track record) | +9.2% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 100% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $856. That clears our 95% mark. With this many strategies some do so by luck.
-- **Against holding:** the same coins, with the same average amount invested, ended with $1,055. The strategy did better.
+- **Against random entries:** it beat 100% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $855. That clears our 95% mark. With this many strategies some do so by luck.
+- **Against holding:** the same coins, with the same average amount invested, ended with $1,061. The strategy did better.
 - **Without its best day:** $1,000. Without its best week: $1,000.
 
 ## The code

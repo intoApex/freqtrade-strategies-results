@@ -1,6 +1,6 @@
 # TvChannelBreakout1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $661** after 38 days and 228 trades, as of December 23, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
+**$1,000 of paper money became $661** after 38 days and 228 trades, as of December 24, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

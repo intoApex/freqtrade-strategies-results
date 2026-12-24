@@ -1,6 +1,6 @@
 # BB\_RPB\_3c\_dca: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $989** after 43 days and 25 trades, as of December 23, 2026.
+**$1,000 of paper money became $989** after 44 days and 25 trades, as of December 24, 2026.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/BB_RPB_3c_dca.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,19 +8,19 @@ An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.
 |---|---|
 | $1,000 became | **$989** |
 | After order costs, without orders that may not have filled | $989 |
-| Days on record | 43 |
+| Days on record | 44 |
 | Trades | 25 |
 | Worst drop from a peak | 1.7% |
 | Money in coins, on average | 4.8% |
 | Candles | 5m |
 | Type | Averaging in (DCA) |
 | Joined | November 10, 2026 |
-| Where it stands | Number 46 on the board |
+| Where it stands | Number 61 on the board |
 | 45-day backtest (old prices, not a track record) | -1.4% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 99.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $982. That clears our 95% mark. With this many strategies some do so by luck.
+- **Against random entries:** it beat 100% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $982. That clears our 95% mark. With this many strategies some do so by luck.
 - **Against holding:** the same coins, with the same average amount invested, ended with $988. The strategy did better.
 
 ## The code

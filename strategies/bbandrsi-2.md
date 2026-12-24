@@ -1,6 +1,6 @@
 # bbandrsi: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $709** after 41 days and 103 trades, as of December 23, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
+**$1,000 of paper money became $709** after 41 days and 103 trades, as of December 24, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
 
 An open-source Freqtrade strategy from [phuchust/freqtrade\_strategy](https://github.com/phuchust/freqtrade_strategy/blob/4a0176ed284379a060262d5943394f2ca056d3d7/bbandrsi.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

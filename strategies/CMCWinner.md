@@ -1,6 +1,6 @@
 # CMCWinner: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $819** after 45 days and 287 trades, as of December 23, 2026. It is parked: its record fell to our -15% limit, so we stopped running it for now. It gets another test later.
+**$1,000 of paper money became $819** after 45 days and 287 trades, as of December 24, 2026. It is parked: its record fell to our -15% limit, so we stopped running it for now. It gets another test later.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/CMCWinner.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

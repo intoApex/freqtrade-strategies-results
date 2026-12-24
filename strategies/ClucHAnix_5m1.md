@@ -1,6 +1,6 @@
 # ClucHAnix\_5m1: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $988** after 43 days and 79 trades, as of December 23, 2026.
+**$1,000 of paper money became $988** after 44 days and 79 trades, as of December 24, 2026.
 
 An open-source Freqtrade strategy from [phuchust/freqtrade\_strategy](https://github.com/phuchust/freqtrade_strategy/blob/4a0176ed284379a060262d5943394f2ca056d3d7/ClucHAnix_5mTB1.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,19 +8,19 @@ An open-source Freqtrade strategy from [phuchust/freqtrade\_strategy](https://gi
 |---|---|
 | $1,000 became | **$988** |
 | After order costs, without orders that may not have filled | $980 |
-| Days on record | 43 |
+| Days on record | 44 |
 | Trades | 79 |
 | Worst drop from a peak | 11.3% |
-| Money in coins, on average | 3.5% |
+| Money in coins, on average | 3.4% |
 | Candles | 5m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 47 on the board |
+| Where it stands | Number 63 on the board |
 | 45-day backtest (old prices, not a track record) | -1.2% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 91.4% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $962. We look for 95% or more.
+- **Against random entries:** it beat 92.5% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $962. We look for 95% or more.
 - **Against holding:** the same coins, with the same average amount invested, ended with $896. The strategy did better.
 
 ## The code

@@ -1,6 +1,6 @@
 # TASRsi2Pedma1d: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,039** after 14 days and 4 trades, as of December 23, 2026.
+**$1,000 of paper money became $1,039** after 15 days and 4 trades, as of December 24, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -10,10 +10,10 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 |---|---|
 | $1,000 became | **$1,039** |
 | After order costs, without orders that may not have filled | $1,039 |
-| Days on record | 14 |
+| Days on record | 15 |
 | Trades | 4 |
 | Worst drop from a peak | 3.8% |
-| Money in coins, on average | 13.7% |
+| Money in coins, on average | 12.7% |
 | Candles | 1d |
 | Type | Dip buying |
 | Joined | December 9, 2026 |
