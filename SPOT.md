@@ -342,7 +342,7 @@ The code reads prices it couldn't have known at the time, so its results can't b
 
 ## Parked (444)
 
-At or below -15%, or too few trades, in its first 45-day backtest or later in its forward record. Stopped for now and tested again later.
+Below our bar, or too few trades, in its first 45-day backtest or later in its forward record. The bar is -15%, or what its coins did over the same days when they fell further. Stopped for now and tested again later.
 
 | Strategy | Code from | Candles | $1,000 became | After order costs | Trades | Worst drop | Days |
 |---|---|---|---:|---:|---:|---:|---:|
