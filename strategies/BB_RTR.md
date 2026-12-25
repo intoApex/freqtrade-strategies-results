@@ -1,17 +1,17 @@
 # BB\_RTR: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,025** after 44 days and 26 trades, as of December 24, 2026.
+**$1,000 of paper money became $1,036** after 45 days and 19 trades, as of December 25, 2026.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/BB_RTR_dca.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$1,025** |
-| After order costs, without orders that may not have filled | $1,020 |
-| Days on record | 44 |
-| Trades | 26 |
-| Worst drop from a peak | 4.6% |
-| Money in coins, on average | 1.3% |
+| $1,000 became | **$1,036** |
+| After order costs, without orders that may not have filled | $1,035 |
+| Days on record | 45 |
+| Trades | 19 |
+| Worst drop from a peak | 5.4% |
+| Money in coins, on average | 1.1% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
@@ -20,9 +20,9 @@ An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 99.8% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $986. That clears our 95% mark. With this many strategies some do so by luck.
-- **Against holding:** the same coins, with the same average amount invested, ended with $984. The strategy did better.
-- **Without its best day:** $1,009. Without its best week: $1,009.
+- **Against random entries:** it beat 100% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $990. That clears our 95% mark. With this many strategies some do so by luck.
+- **Against holding:** the same coins, with the same average amount invested, ended with $986. The strategy did better.
+- **Without its best day:** $1,012. Without its best week: $1,017.
 
 ## The code
 

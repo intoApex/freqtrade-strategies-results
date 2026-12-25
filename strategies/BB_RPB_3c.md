@@ -1,6 +1,6 @@
 # BB\_RPB\_3c: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $799** after 41 days and 25 trades, as of December 24, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
+**$1,000 of paper money became $799** after 41 days and 25 trades, as of December 25, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/BB_RPB_3c_dca.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

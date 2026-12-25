@@ -1,27 +1,27 @@
 # WaveTrendStra: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $791** after 43 days and 130 trades, as of December 24, 2026. It is parked: its record fell below our bar (-15%, or what its coins did when they fell further), so we stopped running it for now. It gets another test later.
+**$1,000 of paper money became $817** after 45 days and 132 trades, as of December 25, 2026.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/WaveTrendStra.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$791** |
-| After order costs, without orders that may not have filled | $767 |
-| Days on record | 43 |
-| Trades | 130 |
+| $1,000 became | **$817** |
+| After order costs, without orders that may not have filled | $793 |
+| Days on record | 45 |
+| Trades | 132 |
 | Worst drop from a peak | 24.2% |
-| Money in coins, on average | 52.6% |
+| Money in coins, on average | 53.6% |
 | Candles | 4h |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Parked |
+| Where it stands | Number 134 on the board |
 | 45-day backtest (old prices, not a track record) | -14.5% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 62.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $764. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $902. The strategy did worse.
+- **Against random entries:** it beat 70.2% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $780. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $904. The strategy did worse.
 
 ## The code
 

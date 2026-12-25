@@ -1,6 +1,6 @@
 # Cluckie: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $997** after 44 days and 1 trade, as of December 24, 2026.
+**$1,000 of paper money became $997** after 45 days and 1 trade, as of December 25, 2026.
 
 An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://github.com/werkkrew/freqtrade-strategies/blob/582e9649a88623b6f85f03a63bfa68410cd8ad8a/strategies/archived/Cluckie.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,14 +8,14 @@ An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://g
 |---|---|
 | $1,000 became | **$997** |
 | After order costs, without orders that may not have filled | $997 |
-| Days on record | 44 |
+| Days on record | 45 |
 | Trades | 1 |
 | Worst drop from a peak | 0.3% |
 | Money in coins, on average | 0% |
 | Candles | 5m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 47 on the board |
+| Where it stands | Number 67 on the board |
 | 45-day backtest (old prices, not a track record) | -0.3% |
 
 ## Skill or luck?

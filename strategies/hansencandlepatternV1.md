@@ -1,6 +1,6 @@
 # hansencandlepatternV1: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $730** after 41 days and 349 trades, as of December 24, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
+**$1,000 of paper money became $730** after 41 days and 349 trades, as of December 25, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
 
 An open-source Freqtrade strategy from [hansen1015/freqtrade\_strategy](https://github.com/hansen1015/freqtrade_strategy/blob/4b7d342c2a5c6664c00b6a1855e7354a2ffd8225/hansencandlepatternV1.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

@@ -1,27 +1,27 @@
 # AverageStrategy: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $799** after 46 days and 46 trades, as of December 24, 2026. It is parked: its record fell below our bar (-15%, or what its coins did when they fell further), so we stopped running it for now. It gets another test later.
+**$1,000 of paper money became $787** after 48 days and 51 trades, as of December 25, 2026.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/AverageStrategy.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$799** |
-| After order costs, without orders that may not have filled | $796 |
-| Days on record | 46 |
-| Trades | 46 |
-| Worst drop from a peak | 22.2% |
-| Money in coins, on average | 41.2% |
+| $1,000 became | **$787** |
+| After order costs, without orders that may not have filled | $784 |
+| Days on record | 48 |
+| Trades | 51 |
+| Worst drop from a peak | 23.4% |
+| Money in coins, on average | 42.5% |
 | Candles | 4h |
 | Type | Trend following |
 | Joined | November 7, 2026 |
-| Where it stands | Parked |
+| Where it stands | Number 141 on the board |
 | 45-day backtest (old prices, not a track record) | -18.3% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 23% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $844. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $828. The strategy did worse.
+- **Against random entries:** it beat 19.1% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $846. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $832. The strategy did worse.
 
 ## The code
 

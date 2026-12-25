@@ -1,27 +1,27 @@
 # conny: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $867** after 44 days and 274 trades, as of December 24, 2026.
+**$1,000 of paper money became $873** after 45 days and 280 trades, as of December 25, 2026.
 
 An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://github.com/werkkrew/freqtrade-strategies/blob/582e9649a88623b6f85f03a63bfa68410cd8ad8a/strategies/archived/consensus_strat.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$867** |
-| After order costs, without orders that may not have filled | $865 |
-| Days on record | 44 |
-| Trades | 274 |
+| $1,000 became | **$873** |
+| After order costs, without orders that may not have filled | $868 |
+| Days on record | 45 |
+| Trades | 280 |
 | Worst drop from a peak | 13.9% |
-| Money in coins, on average | 14% |
+| Money in coins, on average | 13.8% |
 | Candles | 15m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 96 on the board |
+| Where it stands | Number 124 on the board |
 | 45-day backtest (old prices, not a track record) | -11.8% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 41.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $875. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $976. The strategy did worse.
+- **Against random entries:** it beat 48.8% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $874. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $980. The strategy did worse.
 
 ## The code
 

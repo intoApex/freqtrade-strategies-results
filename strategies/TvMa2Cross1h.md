@@ -1,6 +1,6 @@
 # TvMa2Cross1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $787** after 39 days and 217 trades, as of December 24, 2026. It is parked: its record fell below our bar (-15%, or what its coins did when they fell further), so we stopped running it for now. It gets another test later.
+**$1,000 of paper money became $781** after 42 days and 233 trades, as of December 25, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,22 +8,22 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$787** |
-| After order costs, without orders that may not have filled | $780 |
-| Days on record | 39 |
-| Trades | 217 |
+| $1,000 became | **$781** |
+| After order costs, without orders that may not have filled | $774 |
+| Days on record | 42 |
+| Trades | 233 |
 | Worst drop from a peak | 25.3% |
-| Money in coins, on average | 47.3% |
+| Money in coins, on average | 48.5% |
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 13, 2026 |
-| Where it stands | Parked |
-| 45-day backtest (old prices, not a track record) | -38.7% |
+| Where it stands | Number 142 on the board |
+| 45-day backtest (old prices, not a track record) | -26% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 47.4% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $793. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $911. The strategy did worse.
+- **Against random entries:** it beat 35.9% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $812. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $926. The strategy did worse.
 
 ## The code
 

@@ -1,6 +1,6 @@
 # VWAP: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,112** after 44 days and 27 trades, as of December 24, 2026.
+**$1,000 of paper money became $1,112** after 45 days and 27 trades, as of December 25, 2026.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/VWAP.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,10 +8,10 @@ An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.
 |---|---|
 | $1,000 became | **$1,112** |
 | After order costs, without orders that may not have filled | $1,091 |
-| Days on record | 44 |
+| Days on record | 45 |
 | Trades | 27 |
 | Worst drop from a peak | 1.8% |
-| Money in coins, on average | 1.7% |
+| Money in coins, on average | 1.6% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |

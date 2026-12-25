@@ -1,6 +1,6 @@
 # ClucHAwerk\_ETH: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $817** after 42 days and 96 trades, as of December 24, 2026. It is parked: its record fell below our bar (-15%, or what its coins did when they fell further), so we stopped running it for now. It gets another test later.
+**$1,000 of paper money became $817** after 45 days and 96 trades, as of December 25, 2026.
 
 An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://github.com/werkkrew/freqtrade-strategies/blob/582e9649a88623b6f85f03a63bfa68410cd8ad8a/strategies/archived/ClucHAwerk.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,14 +8,14 @@ An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://g
 |---|---|
 | $1,000 became | **$817** |
 | After order costs, without orders that may not have filled | $818 |
-| Days on record | 42 |
+| Days on record | 45 |
 | Trades | 96 |
 | Worst drop from a peak | 18.4% |
-| Money in coins, on average | 1.8% |
+| Money in coins, on average | 1.6% |
 | Candles | 1m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Parked |
+| Where it stands | Number 133 on the board |
 | 45-day backtest (old prices, not a track record) | -18.3% |
 
 ## Skill or luck?

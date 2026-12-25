@@ -1,107 +1,164 @@
 # Every strategy with leverage
 
-As of December 24, 2026. Binance USDT perpetuals with shorts, funding fees and liquidations by the exchange's own rules. Never compared with the spot strategies: leverage makes both the wins and the losses bigger.
+As of December 25, 2026. Binance USDT perpetuals with shorts, funding fees and liquidations by the exchange's own rules. Never compared with the spot strategies: leverage makes both the wins and the losses bigger.
 
 [Back to the summary](README.md)
 
-## On the board (71)
+## On the board (112)
 
 Has traded.
 
 | Strategy | Code from | Candles | Leverage | Liquidations | $1,000 became | After order costs | Trades | Worst drop | Days |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| TASLevTrend4h5x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 4h | 5x | 0 | $1,764 | $1,763 | 35 | 49.4% | 44 |
-| TASLevTrend4h3x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 4h | 3x | 0 | $1,500 | $1,500 | 35 | 34.8% | 44 |
-| ZaratustraV8 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ZaratustraV8.py) | 5m | 10x | 0 | $1,281 | $1,148 | 15 | 4.5% | 1 |
-| TASLevTrend4h1x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 4h | 1x | 0 | $1,170 | $1,170 | 35 | 14.2% | 44 |
-| VolatilitySystem | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/futures/VolatilitySystem.py) | 1h | 2x | 0 | $1,163 | $1,163 | 15 | 21.3% | 44 |
-| ZaratustraV13 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ZaratustraV13.py) | 5m | 10x | 0 | $1,130 | $1,085 | 18 | 5.7% | 1 |
-| TASSessionEthLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_session_eth_ls.py) | 1h | 1x | 0 | $1,116 | $1,116 | 13 | 13.0% | 15 |
-| TASUtBotLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_ut_bot_ls.py) | 1h | 1x | 0 | $1,105 | $1,068 | 333 | 9.5% | 26 |
-| ConsensusShort | [ssssi/freqtrade\_strs](https://github.com/ssssi/freqtrade_strs/blob/3ed699f6773bd3db4526eb31bd6d459b95fd2bc2/binance/Archive/ConsensusShort.py) | 5m | 1x | 0 | $1,057 | $1,047 | 211 | 17.9% | 22 |
-| ApexDualAlpha\_Omni\_V12\_Active | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V12_Active.py) | 1h | 3x | 0 | $1,040 | $1,030 | 4 | 0.0% | 1 |
-| TASRsiUpsideLS4h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_rsi_upside_ls.py) | 4h | 1x | 0 | $1,039 | $1,039 | 3 | 13.6% | 26 |
-| TASFundingCarry1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_funding_carry.py) | 1h | 1x | 0 | $1,030 | $1,028 | 12 | 3.1% | 26 |
-| ApexDualAlpha\_Omni\_V11\_Calibrated | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V11_Calibrated.py) | 1h | 3x | 0 | $1,030 | $1,019 | 3 | 0.0% | 1 |
-| ApexDualAlpha\_Omni\_V13\_HighVelocity | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V13_HighVelocity.py) | 1h | 3x | 0 | $1,025 | $1,017 | 3 | 0.0% | 1 |
-| ZaratustraV17 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ZaratustraV17.py) | 5m | 10x | 0 | $1,020 | $1,019 | 24 | 12.1% | 1 |
-| ZaratustraV4 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ZaratustraV4.py) | 5m | 10x | 0 | $1,017 | $970 | 29 | 17.2% | 1 |
-| TASNegFundingLong1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_neg_funding.py) | 1h | 1x | 0 | $1,017 | $1,012 | 42 | 14.5% | 26 |
-| ApexDualAlpha\_15m\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_15m_Strategy.py) | 15m | 3x | 0 | $1,015 | $1,012 | 8 | 1.1% | 1 |
-| FAdxSmaStrategy | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/futures/FAdxSmaStrategy.py) | 1h | 1x | 0 | $1,013 | $1,009 | 10 | 1.2% | 44 |
-| ShortStrategy | [KhalilGibrotha/freqtrade-antigravity-bot](https://github.com/KhalilGibrotha/freqtrade-antigravity-bot/blob/2409486bd2544ec3c89445f2dbe19ab11b0a89d2/freqtrade/user_data/strategies/ShortStrategy.py) | 5m | 1x | 0 | $1,011 | $1,010 | 7 | 1.4% | 1 |
-| momentum | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/momentum/momentum.py) | 5m | 1x | 0 | $1,005 | $1,003 | 11 | 0.4% | 1 |
-| ApexTriAlpha\_V2\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexTriAlpha_V2_Strategy.py) | 1h | 3x | 0 | $1,005 | $999 | 3 | 2.9% | 1 |
-| Best5m | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/rsi-momentum/Best5m.py) | 5m | 1x | 0 | $1,002 | $1,002 | 1 | 0.0% | 1 |
-| BoxBreakoutStrategy | [Moontaehyeon01/tradingAI](https://github.com/Moontaehyeon01/tradingAI/blob/a3b196c98d0f077249192b137f1ae4f7c852d6d4/freqtrade/strategies/BoxBreakoutStrategy.py) | 1h | 1x | 0 | $1,000 | $1,000 | 1 | 0.0% | 1 |
-| BoxBreakoutV2Strategy | [Moontaehyeon01/tradingAI](https://github.com/Moontaehyeon01/tradingAI/blob/a3b196c98d0f077249192b137f1ae4f7c852d6d4/freqtrade/strategies/BoxBreakoutV2Strategy.py) | 1h | 1x | 0 | $1,000 | $1,000 | 1 | 0.0% | 1 |
-| momentum\_wick | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/momentum/momentum_wick.py) | 5m | 1x | 0 | $1,000 | $1,000 | 6 | 0.4% | 1 |
-| TASEmaMacdRsiLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASEmaMacdRsiLS1h.py) | 1h | 1x | 0 | $999 | $988 | 20 | 2.8% | 2 |
-| ApexDualAlpha\_HighVelocity | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_HighVelocity.py) | 1h | 3x | 0 | $999 | $999 | 1 | 1.2% | 1 |
-| TASOpeningRangeBreakLS5m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASOpeningRangeBreakLS5m.py) | 5m | 1x | 0 | $998 | $998 | 6 | 0.5% | 1 |
-| BaselineEMAADX | [jcd1991/market-behavior-lab](https://github.com/jcd1991/market-behavior-lab/blob/5611c3a8eef82439963d38c2c147ccc64e2d7e14/user_data/strategies/BaselineEMAADX.py) | 1h | 1x | 0 | $995 | $995 | 5 | 1.4% | 1 |
-| EMACrossDetAlignTP15SL20 | [Germoso/freqtrade-strategy-research](https://github.com/Germoso/freqtrade-strategy-research/blob/9456a672c2a5da9132710f69a907424d7eaa537b/strategies/EMACrossDetAlignTP15SL20.py) | 5m | 1x | 0 | $992 | $991 | 17 | 1.9% | 1 |
-| AlphaRegime\_Futures\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/AlphaRegime_Futures_Strategy.py) | 1h | 2x | 0 | $992 | $992 | 2 | 0.8% | 1 |
-| KimiK3StrategyV2 | [frank-quant/ai-trading-videos](https://github.com/frank-quant/ai-trading-videos/blob/87da5d96c72a16ef7ff95513c308de13a4fb3bab/EP003_kimi-k3-strategy/strategy/KimiK3StrategyV2.py) | 30m | 1x | 0 | $992 | $992 | 6 | 1.4% | 1 |
-| BandtasticFiboHyper\_opt490 | [0xkl/freqtrade-strategies-load](https://github.com/0xkl/freqtrade-strategies-load/blob/8c1ae59a721abf7cd693130980ba513b75e60d4b/BandtasticFiboHyper_v3/BandtasticFiboHyper_opt490.py) | 5m | 1.134x | 0 | $990 | $994 | 25 | 0.9% | 1 |
-| TASFirstCandleFalseBreakLS5m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASFirstCandleFalseBreakLS5m.py) | 5m | 1x | 0 | $989 | $989 | 5 | 0.1% | 1 |
-| GnF | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/moving-average/GnF.py) | 1h | 1x | 0 | $989 | $988 | 14 | 1.5% | 1 |
-| momentum\_rsi | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/momentum/momentum_rsi.py) | 5m | 1x | 0 | $989 | $989 | 6 | 0.1% | 1 |
-| TASSupertrendRegimeTp4h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASSupertrendRegimeTp4h.py) | 4h | 1x | 0 | $988 | $988 | 1 | 1.3% | 2 |
-| mk4 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/rsi-momentum/mk4.py) | 15m | 5x | 0 | $988 | $988 | 1 | 1.2% | 1 |
-| BandtasticFiboHyper\_opt102 | [0xkl/freqtrade-strategies-load](https://github.com/0xkl/freqtrade-strategies-load/blob/8c1ae59a721abf7cd693130980ba513b75e60d4b/BandtasticFiboHyper_v3/BandtasticFiboHyper_opt102.py) | 5m | 2.295x | 0 | $985 | $966 | 30 | 0.9% | 1 |
-| Candidate02AtrTrendBreakout15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/02_atr_trend_breakout.py) | 15m | 1x | 0 | $984 | $983 | 12 | 2.4% | 1 |
-| gpt\_scalp\_hr | [Yodolescrypto/yodostrats](https://github.com/Yodolescrypto/yodostrats/blob/9d15234fe91b130d9723b5b1ceca51f9b48d01c1/momentum/gpt_scalp_hr.py) | 1m | 10x | 0 | $983 | $979 | 15 | 1.9% | 1 |
-| TASRsiSupertrendLS15m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASRsiSupertrendLS15m.py) | 15m | 1x | 0 | $981 | $979 | 11 | 3.5% | 1 |
-| Candidate07ParticipationMomentum15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/07_participation_momentum.py) | 15m | 1x | 0 | $980 | $973 | 52 | 3.8% | 1 |
-| BandtasticFiboHyper\_opt314 | [0xkl/freqtrade-strategies-load](https://github.com/0xkl/freqtrade-strategies-load/blob/8c1ae59a721abf7cd693130980ba513b75e60d4b/BandtasticFiboHyper_v3/BandtasticFiboHyper_opt314.py) | 5m | 2.295x | 0 | $980 | $961 | 27 | 1.0% | 1 |
-| TASSupertrendEma200LS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASSupertrendEma200LS1h.py) | 1h | 1x | 0 | $978 | $978 | 5 | 2.5% | 1 |
-| EMACrossDetTrendFilterTP15SL20 | [Germoso/freqtrade-strategy-research](https://github.com/Germoso/freqtrade-strategy-research/blob/9456a672c2a5da9132710f69a907424d7eaa537b/strategies/EMACrossDetTrendFilterTP15SL20.py) | 5m | 1x | 0 | $977 | $977 | 13 | 1.6% | 1 |
-| Candidate01PullbackReclaim15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/01_pullback_reclaim.py) | 15m | 1x | 0 | $977 | $975 | 12 | 3.1% | 1 |
-| TASSessionBtcReversalLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASSessionBtcReversalLS1h.py) | 1h | 1x | 0 | $971 | $971 | 2 | 7.7% | 2 |
-| Candidate09AtrVolumeMomentum15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/09_atr_volume_momentum.py) | 15m | 1x | 0 | $966 | $965 | 11 | 4.1% | 1 |
-| Candidate04VolumeRsiImpulse15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/04_volume_rsi_impulse.py) | 15m | 1x | 0 | $959 | $959 | 38 | 5.7% | 1 |
-| TASFlowFadeDynamic1m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_flow_fade.py) | 1m | 1x | 0 | $958 | $949 | 217 | 4.2% | 26 |
-| Candidate05FastEmaContinuation15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/05_fast_ema_continuation.py) | 15m | 1x | 0 | $957 | $957 | 23 | 5.9% | 1 |
-| TRIX | [djienne/YOUTUBE\_STRATEGIES\_FREQTRADE](https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE/blob/31ba6ef01a27d119a00b3544125d0cc73d711a13/Strategies/TRIX_LS/user_data/strategies/TRIX.py) | 1h | 1x | 0 | $911 | $910 | 38 | 9.3% | 2 |
-| TASFlowFadeRegime1m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_flow_fade.py) | 1m | 1x | 0 | $906 | $898 | 486 | 9.4% | 26 |
-| TASBtcEvening1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_btc_evening.py) | 1h | 1x | 0 | $904 | $900 | 26 | 13.4% | 26 |
-| TASBtcEveningHighVol1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_btc_evening.py) | 1h | 1x | 0 | $904 | $900 | 26 | 13.4% | 26 |
-| FDualMacdStrategy | [CatConnect/janostrader](https://github.com/CatConnect/janostrader/blob/2403058ad8f9faaf12e1cab030523b7a05890920/strategies/candidates/FDualMacdStrategy.py) | 1h | 3x | 0 | $883 | $882 | 17 | 16.6% | 1 |
-| TASCrossMomLS1d | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_cross_momentum_ls.py) | 1d | 1x | 0 | $872 | $871 | 14 | 14.2% | 26 |
-| TASFlowFade1m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_flow_fade.py) | 1m | 1x | 0 | $863 | $844 | 680 | 13.7% | 26 |
-| TWAPStrategy | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/TWAPStrategy.py) | 15m | 1x | 0 | $826 | $812 | 362 | 24.7% | 22 |
-| ZaratustraV11 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ZaratustraV11.py) | 5m | 10x | 0 | $814 | $856 | 12 | 24.6% | 1 |
-| AlmgrenChrissStrategy | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/AlmgrenChrissStrategy.py) | 15m | 1x | 0 | $779 | $759 | 133 | 28.9% | 22 |
-| TASLevRsiDip1h1x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 1x | 0 | $770 | $770 | 63 | 32.8% | 44 |
-| TASLevHoldBTC1x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 1x | 0 | $633 | $633 | 1 | 43.9% | 44 |
-| TASLevRsiDip1h3x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 3x | 0 | $358 | $358 | 63 | 81.1% | 44 |
-| TASLevHoldBTC2x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 2x | 0 | $265 | $265 | 1 | 87.7% | 44 |
-| TASLevHoldBTC10x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 10x | 1 | $98 | $98 | 2 | 94.2% | 44 |
-| TASLevHoldBTC5x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 5x | 1 | $84 | $84 | 2 | 93.5% | 44 |
-| TASLevHoldBTC3x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 3x | 1 | $74 | $74 | 2 | 93.6% | 44 |
-| TASLevRsiDip1h5x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 5x | 6 | $36 | $36 | 69 | 98.3% | 44 |
+| TASLevTrend4h5x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 4h | 5x | 0 | $1,878 | $1,877 | 35 | 49.4% | 45 |
+| TASLevTrend4h3x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 4h | 3x | 0 | $1,564 | $1,564 | 35 | 34.8% | 45 |
+| ZaratustraV8 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ZaratustraV8.py) | 5m | 10x | 0 | $1,270 | $1,044 | 28 | 17.4% | 2 |
+| TASLevTrend4h1x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 4h | 1x | 0 | $1,187 | $1,187 | 35 | 14.2% | 45 |
+| VolatilitySystem | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/futures/VolatilitySystem.py) | 1h | 2x | 0 | $1,175 | $1,175 | 15 | 21.3% | 45 |
+| TASSessionEthLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_session_eth_ls.py) | 1h | 1x | 0 | $1,136 | $1,136 | 13 | 13.0% | 16 |
+| TASUtBotLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_ut_bot_ls.py) | 1h | 1x | 0 | $1,123 | $1,086 | 343 | 9.5% | 27 |
+| ZaratustraV4 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ZaratustraV4.py) | 5m | 10x | 0 | $1,071 | $936 | 58 | 22.6% | 2 |
+| TASNegFundingLong1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_neg_funding.py) | 1h | 1x | 0 | $1,042 | $1,038 | 43 | 14.5% | 27 |
+| ConsensusShort | [ssssi/freqtrade\_strs](https://github.com/ssssi/freqtrade_strs/blob/3ed699f6773bd3db4526eb31bd6d459b95fd2bc2/binance/Archive/ConsensusShort.py) | 5m | 1x | 0 | $1,042 | $1,032 | 211 | 17.9% | 23 |
+| ApexDualAlpha\_Omni\_V12\_Active | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V12_Active.py) | 1h | 3x | 0 | $1,040 | $1,030 | 4 | 0.0% | 2 |
+| dip\_catcher | [viktors1982/trading](https://github.com/viktors1982/trading/blob/e572140b1b8cb550cb244c67d363087b81bd4ab8/freqtrade/strategies/dip_catcher.py) | 5m | 1x | 0 | $1,035 | $1,019 | 27 | 2.8% | 1 |
+| TASRsiUpsideLS4h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_rsi_upside_ls.py) | 4h | 1x | 0 | $1,033 | $1,033 | 3 | 13.8% | 27 |
+| SymmetricTrendVeto | [jcd1991/market-behavior-lab](https://github.com/jcd1991/market-behavior-lab/blob/5611c3a8eef82439963d38c2c147ccc64e2d7e14/user_data/strategies/SymmetricTrendVeto.py) | 1h | 1x | 0 | $1,032 | $1,032 | 7 | 2.7% | 1 |
+| ApexDualAlpha\_Omni\_V11\_Calibrated | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V11_Calibrated.py) | 1h | 3x | 0 | $1,030 | $1,019 | 3 | 0.0% | 2 |
+| TASFundingCarry1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_funding_carry.py) | 1h | 1x | 0 | $1,027 | $1,025 | 12 | 3.1% | 27 |
+| ApexDualAlpha\_Omni\_V13\_HighVelocity | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V13_HighVelocity.py) | 1h | 3x | 0 | $1,025 | $1,017 | 3 | 0.0% | 2 |
+| Ichimoku | [sisxmax/Freqtrade-Strategy-Library](https://github.com/sisxmax/Freqtrade-Strategy-Library/blob/e1315c78f00c4d813217ced1e7bc9f8364d3a06d/Ichimoku.py) | 4h | 1x | 0 | $1,024 | $1,024 | 5 | 2.8% | 1 |
+| FAdxSmaStrategy | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/futures/FAdxSmaStrategy.py) | 1h | 1x | 0 | $1,021 | $1,017 | 7 | 1.2% | 45 |
+| BaselineEMAADX | [jcd1991/market-behavior-lab](https://github.com/jcd1991/market-behavior-lab/blob/5611c3a8eef82439963d38c2c147ccc64e2d7e14/user_data/strategies/BaselineEMAADX.py) | 1h | 1x | 0 | $1,019 | $1,019 | 5 | 2.8% | 2 |
+| momentum\_wick | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/momentum/momentum_wick.py) | 5m | 1x | 0 | $1,017 | $1,016 | 12 | 1.0% | 2 |
+| GRIDDMIPRICEStrategyFutureV2 | [LazyPigPig/freqtrade-grid](https://github.com/LazyPigPig/freqtrade-grid/blob/d09269e25df6096c0f48133265fa1db91a9b9310/user_data/strategies/ADX_PRICE_GRID_Strategy_Future_v2.py) | 4h | 3x | 0 | $1,016 | $1,016 | 3 | 0.0% | 1 |
+| VWAP\_MACD | [sisxmax/Freqtrade-Strategy-Library](https://github.com/sisxmax/Freqtrade-Strategy-Library/blob/e1315c78f00c4d813217ced1e7bc9f8364d3a06d/VWAP_MACD.py) | 1h | 1x | 0 | $1,011 | $1,013 | 7 | 2.4% | 1 |
+| TASEmaPullbackNineTwentyLS15m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASEmaPullbackNineTwentyLS15m.py) | 15m | 1x | 0 | $1,010 | $1,010 | 10 | 1.9% | 1 |
+| BoxBreakoutV2Strategy | [Moontaehyeon01/tradingAI](https://github.com/Moontaehyeon01/tradingAI/blob/a3b196c98d0f077249192b137f1ae4f7c852d6d4/freqtrade/strategies/BoxBreakoutV2Strategy.py) | 1h | 1x | 0 | $1,009 | $1,009 | 4 | 1.6% | 2 |
+| X1Strategy | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/x1_strategy.py) | 15m | 1x | 0 | $1,007 | $1,008 | 22 | 2.2% | 1 |
+| WinnerMacro | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/w15_macro.py) | 15m | 1x | 0 | $1,007 | $1,013 | 23 | 2.1% | 1 |
+| BoxBreakoutStrategy | [Moontaehyeon01/tradingAI](https://github.com/Moontaehyeon01/tradingAI/blob/a3b196c98d0f077249192b137f1ae4f7c852d6d4/freqtrade/strategies/BoxBreakoutStrategy.py) | 1h | 1x | 0 | $1,006 | $1,006 | 4 | 1.6% | 2 |
+| HuntV7\_Hybrid | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 1x | 0 | $1,006 | $1,002 | 27 | 1.6% | 1 |
+| ApexTriAlpha\_V2\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexTriAlpha_V2_Strategy.py) | 1h | 3x | 0 | $1,005 | $999 | 3 | 3.0% | 2 |
+| HuntV3\_Aggressive | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 1x | 0 | $1,004 | $990 | 57 | 2.1% | 1 |
+| Best5m | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/rsi-momentum/Best5m.py) | 5m | 1x | 0 | $1,004 | $1,002 | 2 | 0.1% | 2 |
+| StarterStrategyLS | [NicolaeRotaru/Tradingbot](https://github.com/NicolaeRotaru/Tradingbot/blob/67ee37df9a9a6f53fca21b5598b34bb5003e4d68/user_data/strategies/StarterStrategyLS.py) | 1h | 1x | 0 | $1,003 | $1,003 | 1 | 0.2% | 2 |
+| CointPairsStrategy\_V02 | [jtscwhitney/freqtrade-strategy-lab](https://github.com/jtscwhitney/freqtrade-strategy-lab/blob/ede704948fd9b9ee41517e882cc587cd905cdba4/user_data/strategies/CointPairsStrategy_V02.py) | 4h | 2x | 0 | $1,003 | $1,003 | 2 | 1.0% | 1 |
+| BTCRegimeAligned\_Aggressive\_v1 | [bzfelipe/freqtrade-strategies](https://github.com/bzfelipe/freqtrade-strategies/blob/3b4eee4ff859cd6f369f4ce34c1a3ff71298f0db/strategies/BTCRegimeAligned_Aggressive_v1.py) | 15m | 3x | 0 | $1,002 | $1,003 | 5 | 0.5% | 1 |
+| WTDMIPRICEDCAStrategyFuture | [LazyPigPig/freqtrade-grid](https://github.com/LazyPigPig/freqtrade-grid/blob/d09269e25df6096c0f48133265fa1db91a9b9310/user_data/strategies/ADX_PRICE_WTDCA_Strategy_Future.py) | 5m | 5x | 0 | $1,002 | $1,001 | 5 | 0.4% | 1 |
+| BTCRegimeAligned\_Aggressive\_v2 | [bzfelipe/freqtrade-strategies](https://github.com/bzfelipe/freqtrade-strategies/blob/3b4eee4ff859cd6f369f4ce34c1a3ff71298f0db/strategies/BTCRegimeAligned_Aggressive_v2.py) | 15m | 3x | 0 | $1,002 | $991 | 21 | 1.4% | 1 |
+| EMACrossDetAlignTP15SL20 | [Germoso/freqtrade-strategy-research](https://github.com/Germoso/freqtrade-strategy-research/blob/9456a672c2a5da9132710f69a907424d7eaa537b/strategies/EMACrossDetAlignTP15SL20.py) | 5m | 1x | 0 | $1,001 | $1,000 | 36 | 2.7% | 2 |
+| TASEmaMacdRsiLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASEmaMacdRsiLS1h.py) | 1h | 1x | 0 | $1,001 | $992 | 29 | 2.6% | 3 |
+| AJ\_SMC\_FVG\_OB\_V44\_SWEEP\_BREAKDOWN\_VARIANT\_B | [afjabarin/ALGO\_BOT\_FREQTRADE](https://github.com/afjabarin/ALGO_BOT_FREQTRADE/blob/e4d34506ba5d02f5939c35d3f497175d44effb14/ALGO_BOT_FREQTRADE/strategies/AJ_SMC_FVG_OB_V44_SWEEP_BREAKDOWN_VARIANT_B.py) | 5m | 1x | 0 | $1,001 | $1,001 | 1 | 0.1% | 2 |
+| MultiChannelSwingV1 | [BigGift/freqtrade-bot](https://github.com/BigGift/freqtrade-bot/blob/1966af45322404870f4060e240da592e3a773341/user_data/strategies/MultiChannelSwingV1.py) | 1m | 1x | 0 | $1,001 | $1,000 | 1 | 0.0% | 2 |
+| GRIDDMIPRICEStrategyFutureV2Both | [LazyPigPig/freqtrade-grid](https://github.com/LazyPigPig/freqtrade-grid/blob/d09269e25df6096c0f48133265fa1db91a9b9310/user_data/strategies/ADX_PRICE_DCA_Strategy_Future_Both.py) | 4h | 2x | 0 | $1,001 | $1,001 | 3 | 0.0% | 1 |
+| KimiK3StrategyV2 | [frank-quant/ai-trading-videos](https://github.com/frank-quant/ai-trading-videos/blob/87da5d96c72a16ef7ff95513c308de13a4fb3bab/EP003_kimi-k3-strategy/strategy/KimiK3StrategyV2.py) | 30m | 1x | 0 | $1,000 | $1,000 | 11 | 2.1% | 2 |
+| TASOpeningRangeBreakLS5m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASOpeningRangeBreakLS5m.py) | 5m | 1x | 0 | $1,000 | $1,000 | 11 | 0.3% | 2 |
+| ApexDualAlpha\_HighVelocity | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_HighVelocity.py) | 1h | 3x | 0 | $1,000 | $1,000 | 1 | 2.1% | 2 |
+| ShortStrategy | [KhalilGibrotha/freqtrade-antigravity-bot](https://github.com/KhalilGibrotha/freqtrade-antigravity-bot/blob/2409486bd2544ec3c89445f2dbe19ab11b0a89d2/freqtrade/user_data/strategies/ShortStrategy.py) | 5m | 1x | 0 | $1,000 | $998 | 18 | 2.3% | 2 |
+| DualTrend | [frank-quant/ai-trading-videos](https://github.com/frank-quant/ai-trading-videos/blob/87da5d96c72a16ef7ff95513c308de13a4fb3bab/EP013_sixteen-llm-quant-benchmark/submissions/gpt-6.1-terra/strategies/DualTrend.py) | 1d | 1x | 0 | $1,000 | $1,000 | 5 | 0.0% | 2 |
+| Candidate07ParticipationMomentum15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/07_participation_momentum.py) | 15m | 1x | 0 | $999 | $978 | 82 | 2.0% | 2 |
+| MTF\_Hybrid | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/mtf_hybrid_strategy.py) | 15m | 1x | 0 | $999 | $1,001 | 16 | 2.9% | 1 |
+| ThursdayStrategy | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260120/ThursdayStrategy.py) | 15m | 1x | 0 | $998 | $998 | 2 | 0.2% | 1 |
+| StandaloneBreakoutTrend | [jcd1991/market-behavior-lab](https://github.com/jcd1991/market-behavior-lab/blob/5611c3a8eef82439963d38c2c147ccc64e2d7e14/user_data/strategies/StandaloneBreakoutTrend.py) | 4h | 1x | 0 | $998 | $998 | 1 | 0.5% | 1 |
+| HuntV6\_TrendATR | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 1x | 0 | $997 | $999 | 17 | 3.1% | 1 |
+| BtcEth1hDualBB | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/btc_eth_strategies.py) | 1h | 1x | 0 | $995 | $995 | 11 | 2.5% | 1 |
+| HuntV1\_Winner15m | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 1x | 0 | $995 | $993 | 21 | 3.6% | 1 |
+| HuntV8\_DualTF | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 1x | 0 | $995 | $993 | 21 | 3.6% | 1 |
+| FactorStrategy | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/factor_strat.py) | 15m | 1x | 0 | $994 | $994 | 1 | 0.6% | 1 |
+| Donchian\_EMA\_ADX\_CHOP | [sisxmax/Freqtrade-Strategy-Library](https://github.com/sisxmax/Freqtrade-Strategy-Library/blob/e1315c78f00c4d813217ced1e7bc9f8364d3a06d/Donchian_EMA_ADX_CHOP.py) | 1h | 1x | 0 | $993 | $993 | 4 | 1.2% | 1 |
+| HuntV2\_Strict | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 1x | 0 | $993 | $998 | 25 | 2.3% | 1 |
+| TASBbRsiMidBandLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASBbRsiMidBandLS1h.py) | 1h | 1x | 0 | $992 | $992 | 5 | 1.9% | 1 |
+| TASSupertrendRegimeTp4h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASSupertrendRegimeTp4h.py) | 4h | 1x | 0 | $988 | $988 | 1 | 1.3% | 3 |
+| TASPullbackRiderShortRsi3x4h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASPullbackRiderShortRsi3x4h.py) | 4h | 1x | 0 | $987 | $987 | 7 | 1.8% | 1 |
+| Candidate01PullbackReclaim15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/01_pullback_reclaim.py) | 15m | 1x | 0 | $987 | $986 | 18 | 2.6% | 2 |
+| WILLR\_RSI\_MACD | [sisxmax/Freqtrade-Strategy-Library](https://github.com/sisxmax/Freqtrade-Strategy-Library/blob/e1315c78f00c4d813217ced1e7bc9f8364d3a06d/WILLR_RSI_MACD.py) | 1h | 1x | 0 | $987 | $987 | 5 | 1.5% | 1 |
+| HuntV7\_Adaptive | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_v7_adaptive.py) | 15m | 1x | 0 | $985 | $982 | 24 | 2.7% | 1 |
+| Candidate02AtrTrendBreakout15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/02_atr_trend_breakout.py) | 15m | 1x | 0 | $984 | $983 | 19 | 1.8% | 2 |
+| VWMAStrategyShort | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/VWMAStrategyShort.py) | 15m | 1x | 0 | $983 | $983 | 3 | 1.7% | 1 |
+| AdxSmasS | [MelvynClark/Freqtrade-Strategy](https://github.com/MelvynClark/Freqtrade-Strategy/blob/b67cf5eaae87205b6851b232cc5c8bd4923fbcc1/AdxSmas%20-%20S.py) | 1h | 1x | 0 | $982 | $982 | 6 | 3.2% | 1 |
+| HuntV5\_Breakout | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 1x | 0 | $982 | $989 | 24 | 2.9% | 1 |
+| ZaratustraV17 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ZaratustraV17.py) | 5m | 10x | 0 | $982 | $927 | 62 | 14.3% | 2 |
+| EMACrossDetTrendFilterTP15SL20 | [Germoso/freqtrade-strategy-research](https://github.com/Germoso/freqtrade-strategy-research/blob/9456a672c2a5da9132710f69a907424d7eaa537b/strategies/EMACrossDetTrendFilterTP15SL20.py) | 5m | 1x | 0 | $980 | $978 | 30 | 2.4% | 2 |
+| TASRsiSupertrendLS15m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASRsiSupertrendLS15m.py) | 15m | 1x | 0 | $979 | $975 | 22 | 2.4% | 2 |
+| OrnsteinUhlenbeckStrategyShort | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/OrnsteinUhlenbeckStrategyShort.py) | 15m | 1x | 0 | $978 | $980 | 9 | 3.6% | 1 |
+| momentum | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/momentum/momentum.py) | 5m | 1x | 0 | $978 | $980 | 11 | 4.9% | 2 |
+| Candidate05FastEmaContinuation15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/05_fast_ema_continuation.py) | 15m | 1x | 0 | $977 | $972 | 33 | 4.5% | 2 |
+| Candidate09AtrVolumeMomentum15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/09_atr_volume_momentum.py) | 15m | 1x | 0 | $976 | $974 | 19 | 3.4% | 2 |
+| GnF | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/moving-average/GnF.py) | 1h | 1x | 0 | $975 | $974 | 24 | 4.1% | 2 |
+| momentum\_rsi | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/momentum/momentum_rsi.py) | 5m | 1x | 0 | $975 | $975 | 6 | 4.0% | 2 |
+| ApexDualAlpha\_15m\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_15m_Strategy.py) | 15m | 3x | 0 | $975 | $970 | 12 | 10.5% | 2 |
+| SupertrendBFutures | [viktors1982/trading](https://github.com/viktors1982/trading/blob/e572140b1b8cb550cb244c67d363087b81bd4ab8/freqtrade/strategies/SupertrendBFutures.py) | 5m | 1x | 0 | $967 | $971 | 15 | 3.7% | 1 |
+| AlphaRegime\_Futures\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/AlphaRegime_Futures_Strategy.py) | 1h | 2x | 0 | $966 | $973 | 5 | 3.5% | 2 |
+| mk4 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/rsi-momentum/mk4.py) | 15m | 5x | 0 | $964 | $964 | 3 | 6.4% | 2 |
+| Candidate04VolumeRsiImpulse15M | [He1met/freqtrade-ai](https://github.com/He1met/freqtrade-ai/blob/70c23dcadf559e1b4a13097b9c50d29ceb557e00/research/strategy_candidates/15m/04_volume_rsi_impulse.py) | 15m | 1x | 0 | $960 | $956 | 67 | 4.5% | 2 |
+| TASFlowFadeDynamic1m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_flow_fade.py) | 1m | 1x | 0 | $957 | $948 | 223 | 4.3% | 27 |
+| TASFirstCandleFalseBreakLS5m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASFirstCandleFalseBreakLS5m.py) | 5m | 1x | 0 | $956 | $956 | 16 | 5.7% | 2 |
+| FDonchianStrategy | [CatConnect/janostrader](https://github.com/CatConnect/janostrader/blob/2403058ad8f9faaf12e1cab030523b7a05890920/strategies/candidates/FDonchianStrategy.py) | 1h | 3x | 0 | $956 | $943 | 15 | 10.3% | 2 |
+| BandtasticFiboHyper\_opt490 | [0xkl/freqtrade-strategies-load](https://github.com/0xkl/freqtrade-strategies-load/blob/8c1ae59a721abf7cd693130980ba513b75e60d4b/BandtasticFiboHyper_v3/BandtasticFiboHyper_opt490.py) | 5m | 1.134x | 0 | $956 | $959 | 33 | 6.2% | 2 |
+| TASSupertrendEma200LS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASSupertrendEma200LS1h.py) | 1h | 1x | 0 | $955 | $954 | 9 | 5.1% | 2 |
+| TASSessionBtcReversalLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASSessionBtcReversalLS1h.py) | 1h | 1x | 0 | $946 | $946 | 4 | 7.7% | 3 |
+| ZaratustraV13 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ZaratustraV13.py) | 5m | 10x | 0 | $940 | $867 | 37 | 31.8% | 2 |
+| BandtasticFiboHyper\_opt102 | [0xkl/freqtrade-strategies-load](https://github.com/0xkl/freqtrade-strategies-load/blob/8c1ae59a721abf7cd693130980ba513b75e60d4b/BandtasticFiboHyper_v3/BandtasticFiboHyper_opt102.py) | 5m | 2.295x | 0 | $931 | $912 | 30 | 12.6% | 2 |
+| gpt\_scalp\_hr | [Yodolescrypto/yodostrats](https://github.com/Yodolescrypto/yodostrats/blob/9d15234fe91b130d9723b5b1ceca51f9b48d01c1/momentum/gpt_scalp_hr.py) | 1m | 10x | 0 | $931 | $925 | 27 | 12.3% | 2 |
+| BandtasticFiboHyper\_opt314 | [0xkl/freqtrade-strategies-load](https://github.com/0xkl/freqtrade-strategies-load/blob/8c1ae59a721abf7cd693130980ba513b75e60d4b/BandtasticFiboHyper_v3/BandtasticFiboHyper_opt314.py) | 5m | 2.295x | 0 | $926 | $907 | 27 | 12.7% | 2 |
+| FDualMacdStrategy | [CatConnect/janostrader](https://github.com/CatConnect/janostrader/blob/2403058ad8f9faaf12e1cab030523b7a05890920/strategies/candidates/FDualMacdStrategy.py) | 1h | 3x | 0 | $915 | $893 | 34 | 12.9% | 2 |
+| TRIX | [djienne/YOUTUBE\_STRATEGIES\_FREQTRADE](https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE/blob/31ba6ef01a27d119a00b3544125d0cc73d711a13/Strategies/TRIX_LS/user_data/strategies/TRIX.py) | 1h | 1x | 0 | $912 | $911 | 50 | 9.4% | 3 |
+| TASBtcEvening1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_btc_evening.py) | 1h | 1x | 0 | $911 | $908 | 27 | 13.4% | 27 |
+| TASBtcEveningHighVol1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_btc_evening.py) | 1h | 1x | 0 | $911 | $908 | 27 | 13.4% | 27 |
+| TASFlowFadeRegime1m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_flow_fade.py) | 1m | 1x | 0 | $905 | $897 | 502 | 9.5% | 27 |
+| TASCrossMomLS1d | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_cross_momentum_ls.py) | 1d | 1x | 0 | $875 | $875 | 14 | 14.2% | 27 |
+| TASFlowFade1m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_flow_fade.py) | 1m | 1x | 0 | $867 | $844 | 705 | 13.9% | 27 |
+| TWAPStrategy | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/TWAPStrategy.py) | 15m | 1x | 0 | $835 | $822 | 484 | 21.4% | 23 |
+| FSupertrendStrategy | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/futures/FSupertrendStrategy.py) | 1h | 1x | 0 | $817 | $800 | 135 | 20.9% | 45 |
+| FSampleStrategy | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/futures/FSampleStrategy.py) | 1h | 1x | 0 | $776 | $782 | 43 | 32.9% | 45 |
+| AlmgrenChrissStrategy | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/AlmgrenChrissStrategy.py) | 15m | 1x | 0 | $774 | $754 | 136 | 28.9% | 23 |
+| TASLevRsiDip1h1x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 1x | 0 | $770 | $770 | 63 | 32.8% | 45 |
+| ZaratustraV11 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ZaratustraV11.py) | 5m | 10x | 0 | $682 | $695 | 31 | 33.6% | 2 |
+| TASLevHoldBTC1x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 1x | 0 | $661 | $661 | 1 | 43.9% | 45 |
+| TASLevRsiDip1h3x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 3x | 0 | $358 | $358 | 63 | 81.1% | 45 |
+| TASLevHoldBTC2x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 2x | 0 | $322 | $322 | 1 | 87.7% | 45 |
+| TASLevHoldBTC10x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 10x | 1 | $135 | $135 | 2 | 94.2% | 45 |
+| TASLevHoldBTC5x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 5x | 1 | $102 | $102 | 2 | 93.5% | 45 |
+| TASLevHoldBTC3x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 3x | 1 | $82 | $82 | 2 | 93.6% | 45 |
+| TASLevRsiDip1h5x | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines-futures/tas_leverage.py) | 1h | 5x | 6 | $36 | $36 | 69 | 98.3% | 45 |
 
-## No trade yet (14)
+## No trade yet (30)
 
 Running, but its rules haven't bought anything.
 
 | Strategy | Code from | Candles | Joined |
 |---|---|---|---|
 | AdaptiveRegime | [Kureshi25/cryptobot](https://github.com/Kureshi25/cryptobot/blob/c8ffbaabee9f63630e179c698c53df4916b93f8e/user_data/strategies/AdaptiveRegime.py) | 1d | 2026-12-23 |
-| AJ\_SMC\_FVG\_OB\_V44\_SWEEP\_BREAKDOWN\_VARIANT\_B | [afjabarin/ALGO\_BOT\_FREQTRADE](https://github.com/afjabarin/ALGO_BOT_FREQTRADE/blob/e4d34506ba5d02f5939c35d3f497175d44effb14/ALGO_BOT_FREQTRADE/strategies/AJ_SMC_FVG_OB_V44_SWEEP_BREAKDOWN_VARIANT_B.py) | 5m | 2026-12-23 |
 | ApexDualAlpha\_Omni\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_Strategy.py) | 1h | 2026-12-23 |
 | ApexDualAlpha\_Omni\_V11\_OptionB | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V11_OptionB.py) | 1h | 2026-12-23 |
+| BBStochRSIMeanReversion | [CatConnect/janostrader](https://github.com/CatConnect/janostrader/blob/2403058ad8f9faaf12e1cab030523b7a05890920/strategies/candidates/BBStochRSIMeanReversion.py) | 4h | 2026-12-24 |
+| BtcBearMarketShortV3 | [LoLoSenPai/freqtrade-hl-bot](https://github.com/LoLoSenPai/freqtrade-hl-bot/blob/11a5d3238922a0376470e2096cb27b52c83df4e6/user_data/strategies/BtcBearMarketShortV3.py) | 15m | 2026-12-24 |
+| BtcBearMarketShortV3RallyOnly | [LoLoSenPai/freqtrade-hl-bot](https://github.com/LoLoSenPai/freqtrade-hl-bot/blob/11a5d3238922a0376470e2096cb27b52c83df4e6/user_data/strategies/BtcBearMarketShortV3.py) | 15m | 2026-12-24 |
 | BtcBearRallyFadeV1 | [LoLoSenPai/freqtrade-hl-bot](https://github.com/LoLoSenPai/freqtrade-hl-bot/blob/11a5d3238922a0376470e2096cb27b52c83df4e6/user_data/strategies/BtcBearRallyFadeV1.py) | 15m | 2026-12-23 |
+| BtcEth1hBB2 | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/btc_eth_strategies.py) | 1h | 2026-12-24 |
+| BtcEth30mBB | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/btc_eth_strategies.py) | 30m | 2026-12-24 |
 | CausalDonchian | [frank-quant/ai-trading-videos](https://github.com/frank-quant/ai-trading-videos/blob/87da5d96c72a16ef7ff95513c308de13a4fb3bab/EP007_fourteen-llm-quant-benchmark/submissions/gpt-6-astra-ultra/strategies/CausalDonchian.py) | 4h | 2026-12-23 |
-| DualTrend | [frank-quant/ai-trading-videos](https://github.com/frank-quant/ai-trading-videos/blob/87da5d96c72a16ef7ff95513c308de13a4fb3bab/EP013_sixteen-llm-quant-benchmark/submissions/gpt-6.1-terra/strategies/DualTrend.py) | 1d | 2026-12-23 |
-| FDonchianStrategy | [CatConnect/janostrader](https://github.com/CatConnect/janostrader/blob/2403058ad8f9faaf12e1cab030523b7a05890920/strategies/candidates/FDonchianStrategy.py) | 1h | 2026-12-23 |
-| MultiChannelSwingV1 | [BigGift/freqtrade-bot](https://github.com/BigGift/freqtrade-bot/blob/1966af45322404870f4060e240da592e3a773341/user_data/strategies/MultiChannelSwingV1.py) | 1m | 2026-12-23 |
+| CointPairsStrategy\_V01 | [jtscwhitney/freqtrade-strategy-lab](https://github.com/jtscwhitney/freqtrade-strategy-lab/blob/ede704948fd9b9ee41517e882cc587cd905cdba4/user_data/strategies/CointPairsStrategy_V01.py) | 1h | 2026-12-24 |
+| CrossoverStrategy | [timgrob/i-like-big-bots](https://github.com/timgrob/i-like-big-bots/blob/2fb48e79f63c13f069f097f095bba0d89baa5654/user_data/strategies/crossover_strategy.py) | 1d | 2026-12-24 |
+| DailyTrendStrategy | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/DailyTrendStrategy.py) | 1d | 2026-12-24 |
+| FridayStrategy | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260120/FridayStrategy.py) | 15m | 2026-12-24 |
+| GRIDDMIPRICEStrategyFutureV2Short | [LazyPigPig/freqtrade-grid](https://github.com/LazyPigPig/freqtrade-grid/blob/d09269e25df6096c0f48133265fa1db91a9b9310/user_data/strategies/ADX_PRICE_DCA_Strategy_Future_Short.py) | 4h | 2026-12-24 |
+| Macro1D\_Aggressive | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/macro_1d_strategies.py) | 1d | 2026-12-24 |
+| Macro1D\_Breakout | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/macro_1d_strategies.py) | 1d | 2026-12-24 |
+| Macro1D\_RegimeSwitch | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/macro_1d_strategies.py) | 1d | 2026-12-24 |
+| Macro1D\_Trend | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/macro_1d_strategies.py) | 1d | 2026-12-24 |
+| nfl | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/nfl.py) | 5m | 2026-12-24 |
 | RSI\_Futures | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/rsi-momentum/RSI_Futures__3.py) | 4h | 2026-12-23 |
-| StarterStrategyLS | [NicolaeRotaru/Tradingbot](https://github.com/NicolaeRotaru/Tradingbot/blob/67ee37df9a9a6f53fca21b5598b34bb5003e4d68/user_data/strategies/StarterStrategyLS.py) | 1h | 2026-12-23 |
+| SimpleHopt1Ashort | [MelvynClark/Freqtrade-Strategy](https://github.com/MelvynClark/Freqtrade-Strategy/blob/b67cf5eaae87205b6851b232cc5c8bd4923fbcc1/Simple%20Strategy/SimpleHopt1Ashort.py) | 1d | 2026-12-24 |
 | TASKeltnerAdxTp4h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASKeltnerAdxTp4h.py) | 4h | 2026-12-22 |
 | TrendFutures | [Kureshi25/cryptobot](https://github.com/Kureshi25/cryptobot/blob/c8ffbaabee9f63630e179c698c53df4916b93f8e/user_data/strategies/TrendFutures.py) | 1d | 2026-12-23 |
+| TuesdayStrategy | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260120/TuesdayStrategy.py) | 15m | 2026-12-24 |
+| VolatilitySystemV2 | [kristenmo20/freqtrade-strategies](https://github.com/kristenmo20/freqtrade-strategies/blob/5ff5fa01de9a70b431152ed6800d8eceb8fce1a7/VolatilitySystemV2.py) | 1h | 2026-12-24 |
 | VolatilityTrend | [frank-quant/ai-trading-videos](https://github.com/frank-quant/ai-trading-videos/blob/87da5d96c72a16ef7ff95513c308de13a4fb3bab/EP013_sixteen-llm-quant-benchmark/submissions/gpt-6.1-sol/strategies/VolatilityTrend.py) | 4h | 2026-12-23 |
+| VWMAStrategyTrendRegimeShort | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/VWMAStrategyTrendRegimeShort.py) | 15m | 2026-12-24 |
+| VWMAStrategyV2Short | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/VWMAStrategyV2Short.py) | 15m | 2026-12-24 |
+| VWMAStrategyVolumeRegimeShort | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/VWMAStrategyVolumeRegimeShort.py) | 15m | 2026-12-24 |
 
 ## Joining now (64)
 
@@ -109,72 +166,72 @@ Waiting for its first daily result.
 
 | Strategy | Code from | Candles | Joined |
 |---|---|---|---|
-| AdxSmasS | [MelvynClark/Freqtrade-Strategy](https://github.com/MelvynClark/Freqtrade-Strategy/blob/b67cf5eaae87205b6851b232cc5c8bd4923fbcc1/AdxSmas%20-%20S.py) | 1h | 2026-12-24 |
-| BBStochRSIMeanReversion | [CatConnect/janostrader](https://github.com/CatConnect/janostrader/blob/2403058ad8f9faaf12e1cab030523b7a05890920/strategies/candidates/BBStochRSIMeanReversion.py) | 4h | 2026-12-24 |
-| BtcBearMarketShortV3 | [LoLoSenPai/freqtrade-hl-bot](https://github.com/LoLoSenPai/freqtrade-hl-bot/blob/11a5d3238922a0376470e2096cb27b52c83df4e6/user_data/strategies/BtcBearMarketShortV3.py) | 15m | 2026-12-24 |
-| BtcBearMarketShortV3RallyOnly | [LoLoSenPai/freqtrade-hl-bot](https://github.com/LoLoSenPai/freqtrade-hl-bot/blob/11a5d3238922a0376470e2096cb27b52c83df4e6/user_data/strategies/BtcBearMarketShortV3.py) | 15m | 2026-12-24 |
-| BtcEth1hBB2 | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/btc_eth_strategies.py) | 1h | 2026-12-24 |
-| BtcEth1hDualBB | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/btc_eth_strategies.py) | 1h | 2026-12-24 |
-| BtcEth30mBB | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/btc_eth_strategies.py) | 30m | 2026-12-24 |
-| BTCRegimeAligned\_Aggressive\_v1 | [bzfelipe/freqtrade-strategies](https://github.com/bzfelipe/freqtrade-strategies/blob/3b4eee4ff859cd6f369f4ce34c1a3ff71298f0db/strategies/BTCRegimeAligned_Aggressive_v1.py) | 15m | 2026-12-24 |
-| BTCRegimeAligned\_Aggressive\_v2 | [bzfelipe/freqtrade-strategies](https://github.com/bzfelipe/freqtrade-strategies/blob/3b4eee4ff859cd6f369f4ce34c1a3ff71298f0db/strategies/BTCRegimeAligned_Aggressive_v2.py) | 15m | 2026-12-24 |
-| CointPairsStrategy\_V01 | [jtscwhitney/freqtrade-strategy-lab](https://github.com/jtscwhitney/freqtrade-strategy-lab/blob/ede704948fd9b9ee41517e882cc587cd905cdba4/user_data/strategies/CointPairsStrategy_V01.py) | 1h | 2026-12-24 |
-| CointPairsStrategy\_V02 | [jtscwhitney/freqtrade-strategy-lab](https://github.com/jtscwhitney/freqtrade-strategy-lab/blob/ede704948fd9b9ee41517e882cc587cd905cdba4/user_data/strategies/CointPairsStrategy_V02.py) | 4h | 2026-12-24 |
-| CrossoverStrategy | [timgrob/i-like-big-bots](https://github.com/timgrob/i-like-big-bots/blob/2fb48e79f63c13f069f097f095bba0d89baa5654/user_data/strategies/crossover_strategy.py) | 1d | 2026-12-24 |
-| DailyTrendStrategy | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/DailyTrendStrategy.py) | 1d | 2026-12-24 |
-| dip\_catcher | [viktors1982/trading](https://github.com/viktors1982/trading/blob/e572140b1b8cb550cb244c67d363087b81bd4ab8/freqtrade/strategies/dip_catcher.py) | 5m | 2026-12-24 |
-| Donchian\_EMA\_ADX\_CHOP | [sisxmax/Freqtrade-Strategy-Library](https://github.com/sisxmax/Freqtrade-Strategy-Library/blob/e1315c78f00c4d813217ced1e7bc9f8364d3a06d/Donchian_EMA_ADX_CHOP.py) | 1h | 2026-12-24 |
-| EnhancedCointPairsStrategy\_V02 | [jtscwhitney/freqtrade-strategy-lab](https://github.com/jtscwhitney/freqtrade-strategy-lab/blob/ede704948fd9b9ee41517e882cc587cd905cdba4/user_data/strategies/EnhancedCointPairsStrategy_V02.py) | 4h | 2026-12-24 |
-| FactorStrategy | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/factor_strat.py) | 15m | 2026-12-24 |
-| FakeoutStrategy | [flaviosiotto/freqtrade-strategy](https://github.com/flaviosiotto/freqtrade-strategy/blob/11ae1802f5bcaad50eb9e0c871c406478da27766/user_data/strategies/fakeout-strategy.py) | 1m | 2026-12-24 |
-| FractalStrategyV1 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260113/FractalStrategyV1.py) | 15m | 2026-12-24 |
-| FractalStrategyV2 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260114/FractalStrategyV2.py) | 15m | 2026-12-24 |
-| FractalStrategyV5 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260117/FractalStrategyV5.py) | 15m | 2026-12-24 |
-| FridayStrategy | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260120/FridayStrategy.py) | 15m | 2026-12-24 |
-| GRIDDMIPRICEStrategyFutureV2 | [LazyPigPig/freqtrade-grid](https://github.com/LazyPigPig/freqtrade-grid/blob/d09269e25df6096c0f48133265fa1db91a9b9310/user_data/strategies/ADX_PRICE_GRID_Strategy_Future_v2.py) | 4h | 2026-12-24 |
-| GRIDDMIPRICEStrategyFutureV2Both | [LazyPigPig/freqtrade-grid](https://github.com/LazyPigPig/freqtrade-grid/blob/d09269e25df6096c0f48133265fa1db91a9b9310/user_data/strategies/ADX_PRICE_DCA_Strategy_Future_Both.py) | 4h | 2026-12-24 |
-| GRIDDMIPRICEStrategyFutureV2Short | [LazyPigPig/freqtrade-grid](https://github.com/LazyPigPig/freqtrade-grid/blob/d09269e25df6096c0f48133265fa1db91a9b9310/user_data/strategies/ADX_PRICE_DCA_Strategy_Future_Short.py) | 4h | 2026-12-24 |
-| HuntV1\_Winner15m | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 2026-12-24 |
-| HuntV2\_Strict | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 2026-12-24 |
-| HuntV3\_Aggressive | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 2026-12-24 |
-| HuntV5\_Breakout | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 2026-12-24 |
-| HuntV6\_TrendATR | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 2026-12-24 |
-| HuntV7\_Adaptive | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_v7_adaptive.py) | 15m | 2026-12-24 |
-| HuntV7\_Hybrid | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 2026-12-24 |
-| HuntV8\_DualTF | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/hunt_strategies.py) | 15m | 2026-12-24 |
+| ApexDualAlpha\_30M\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_30M_Strategy.py) | 30m | 2026-12-25 |
+| ApexDualAlpha\_Omni\_V10\_Masterpiece | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V10_Masterpiece.py) | 1h | 2026-12-25 |
+| ApexDualAlpha\_Omni\_V11\_Resolved | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V11_Resolved.py) | 1h | 2026-12-25 |
+| ApexDualAlpha\_Omni\_V2 | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V2.py) | 1h | 2026-12-25 |
+| ApexDualAlpha\_Omni\_V3 | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V3.py) | 1h | 2026-12-25 |
+| ApexDualAlpha\_Omni\_V4 | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V4.py) | 1h | 2026-12-25 |
+| ApexDualAlpha\_Omni\_V9\_Candidate | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V9_Candidate.py) | 1h | 2026-12-25 |
+| ApexDualAlpha\_Omni\_V9\_Supreme | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/ApexDualAlpha_Omni_V9_Supreme.py) | 1h | 2026-12-25 |
+| AtenMomentum | [MilkFoam-L/aten](https://github.com/MilkFoam-L/aten/blob/9ab8504ecbdd2d855e502feb4e1807effabde51a/user_data/strategies/research.py) | 1d | 2026-12-25 |
+| Btc1hDualStrategy | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/btc_1h_dual.py) | 1h | 2026-12-25 |
+| BTCTrendATR | [MiltiadesLefk/freqtrade-bot](https://github.com/MiltiadesLefk/freqtrade-bot/blob/7d2d8acf50673773873b5fa5b1abbd80669c967a/user_data/strategies/BTCTrendATR.py) | 1d | 2026-12-25 |
+| BTCTriMA1h | [MiltiadesLefk/freqtrade-bot](https://github.com/MiltiadesLefk/freqtrade-bot/blob/7d2d8acf50673773873b5fa5b1abbd80669c967a/user_data/strategies/BTCTriMA1h.py) | 1h | 2026-12-25 |
+| DCAScalping | [devknowscode/freqtrade-strategies](https://github.com/devknowscode/freqtrade-strategies/blob/8c6a1cd2dbcf0b42b8254e057b3b5a07d946ca43/user_data/strategies/DCAScalping.py) | 5m | 2026-12-25 |
+| DonchianTrend | [MilkFoam-L/aten](https://github.com/MilkFoam-L/aten/blob/9ab8504ecbdd2d855e502feb4e1807effabde51a/user_data/strategies/research.py) | 4h | 2026-12-25 |
+| DRIDR\_V15 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260126/DRIDR_V15.py) | 5m | 2026-12-25 |
+| DualAlpha\_Futures\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/DualAlpha_Futures_Strategy.py) | 1h | 2026-12-25 |
+| EmaCross4h | [MilkFoam-L/aten](https://github.com/MilkFoam-L/aten/blob/9ab8504ecbdd2d855e502feb4e1807effabde51a/user_data/strategies/research.py) | 4h | 2026-12-25 |
+| EnhancedCointPairsStrategy\_V01 | [jtscwhitney/freqtrade-strategy-lab](https://github.com/jtscwhitney/freqtrade-strategy-lab/blob/ede704948fd9b9ee41517e882cc587cd905cdba4/user_data/strategies/EnhancedCointPairsStrategy_V01.py) | 4h | 2026-12-25 |
+| FractalStrategyV7 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260130/FractalStrategyV7.py) | 1h | 2026-12-25 |
+| GKD\_FisherTransformV4 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/gkd/GKD_FisherTransformV4.py) | 4h | 2026-12-25 |
+| GnF\_V2 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/moving-average/GnF_V2.py) | 1h | 2026-12-25 |
 | HurstCycleV5 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-repo/hurst-cycle/HurstCycleV5.py) | 1h | 2026-12-23 |
-| Ichimoku | [sisxmax/Freqtrade-Strategy-Library](https://github.com/sisxmax/Freqtrade-Strategy-Library/blob/e1315c78f00c4d813217ced1e7bc9f8364d3a06d/Ichimoku.py) | 4h | 2026-12-24 |
-| Macro1D\_Aggressive | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/macro_1d_strategies.py) | 1d | 2026-12-24 |
-| Macro1D\_Breakout | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/macro_1d_strategies.py) | 1d | 2026-12-24 |
-| Macro1D\_RegimeSwitch | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/macro_1d_strategies.py) | 1d | 2026-12-24 |
-| Macro1D\_Trend | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/macro_1d_strategies.py) | 1d | 2026-12-24 |
-| MTF\_Hybrid | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/mtf_hybrid_strategy.py) | 15m | 2026-12-24 |
-| nfl | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/nfl.py) | 5m | 2026-12-24 |
-| NOTankAi\_15 | [devknowscode/freqtrade-strategies](https://github.com/devknowscode/freqtrade-strategies/blob/8c6a1cd2dbcf0b42b8254e057b3b5a07d946ca43/user_data/strategies/NOTankAi_15.py) | 15m | 2026-12-24 |
-| OrnsteinUhlenbeckStrategyShort | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/OrnsteinUhlenbeckStrategyShort.py) | 15m | 2026-12-24 |
-| Rule123And2BStrategy | [henghasaint/freqtrade\_user\_data](https://github.com/henghasaint/freqtrade_user_data/blob/aed1fe5708f0c4a1dffc47909b858677738cc65a/strategies/Rule123And2BStrategy.py) | 5m | 2026-12-24 |
-| SimpleHopt1Ashort | [MelvynClark/Freqtrade-Strategy](https://github.com/MelvynClark/Freqtrade-Strategy/blob/b67cf5eaae87205b6851b232cc5c8bd4923fbcc1/Simple%20Strategy/SimpleHopt1Ashort.py) | 1d | 2026-12-24 |
-| StandaloneBreakoutTrend | [jcd1991/market-behavior-lab](https://github.com/jcd1991/market-behavior-lab/blob/5611c3a8eef82439963d38c2c147ccc64e2d7e14/user_data/strategies/StandaloneBreakoutTrend.py) | 4h | 2026-12-24 |
-| SupertrendBFutures | [viktors1982/trading](https://github.com/viktors1982/trading/blob/e572140b1b8cb550cb244c67d363087b81bd4ab8/freqtrade/strategies/SupertrendBFutures.py) | 5m | 2026-12-24 |
-| SymmetricTrendVeto | [jcd1991/market-behavior-lab](https://github.com/jcd1991/market-behavior-lab/blob/5611c3a8eef82439963d38c2c147ccc64e2d7e14/user_data/strategies/SymmetricTrendVeto.py) | 1h | 2026-12-24 |
-| TASBbRsiMidBandLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASBbRsiMidBandLS1h.py) | 1h | 2026-12-24 |
-| TASEmaPullbackNineTwentyLS15m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASEmaPullbackNineTwentyLS15m.py) | 15m | 2026-12-24 |
-| TASPullbackRiderShortRsi3x4h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASPullbackRiderShortRsi3x4h.py) | 4h | 2026-12-24 |
-| ThursdayStrategy | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260120/ThursdayStrategy.py) | 15m | 2026-12-24 |
-| TrendLines5x10 | [zmomz/freq\_strategies](https://github.com/zmomz/freq_strategies/blob/aa90bf660cbf1ae763ba58945f066293f8116081/strategies/TrendLines.py) | 1h | 2026-12-24 |
-| TuesdayStrategy | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260120/TuesdayStrategy.py) | 15m | 2026-12-24 |
-| VolatilitySystemV2 | [kristenmo20/freqtrade-strategies](https://github.com/kristenmo20/freqtrade-strategies/blob/5ff5fa01de9a70b431152ed6800d8eceb8fce1a7/VolatilitySystemV2.py) | 1h | 2026-12-24 |
-| VWAP\_MACD | [sisxmax/Freqtrade-Strategy-Library](https://github.com/sisxmax/Freqtrade-Strategy-Library/blob/e1315c78f00c4d813217ced1e7bc9f8364d3a06d/VWAP_MACD.py) | 1h | 2026-12-24 |
-| VWMAStrategyShort | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/VWMAStrategyShort.py) | 15m | 2026-12-24 |
-| VWMAStrategyTrendRegimeShort | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/VWMAStrategyTrendRegimeShort.py) | 15m | 2026-12-24 |
-| VWMAStrategyV2Short | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/VWMAStrategyV2Short.py) | 15m | 2026-12-24 |
-| VWMAStrategyVolumeRegimeShort | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/VWMAStrategyVolumeRegimeShort.py) | 15m | 2026-12-24 |
-| WILLR\_RSI\_MACD | [sisxmax/Freqtrade-Strategy-Library](https://github.com/sisxmax/Freqtrade-Strategy-Library/blob/e1315c78f00c4d813217ced1e7bc9f8364d3a06d/WILLR_RSI_MACD.py) | 1h | 2026-12-24 |
-| WinnerMacro | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/w15_macro.py) | 15m | 2026-12-24 |
-| WTDMIPRICEDCAStrategyFuture | [LazyPigPig/freqtrade-grid](https://github.com/LazyPigPig/freqtrade-grid/blob/d09269e25df6096c0f48133265fa1db91a9b9310/user_data/strategies/ADX_PRICE_WTDCA_Strategy_Future.py) | 5m | 2026-12-24 |
-| X1Strategy | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/x1_strategy.py) | 15m | 2026-12-24 |
+| IchiKeltnerWaaagh | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260104/IchiKeltnerWaaagh.py) | 15m | 2026-12-25 |
+| ICT\_SMC\_Strategy | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/ict_smc_strategy.py) | 15m | 2026-12-25 |
+| ImpulseMACD | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/rsi-momentum/ImpulseMACD.py) | 1h | 2026-12-25 |
+| KeltnerATRBreakout\_10\_Modified | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260129/KeltnerATRBreakout_10_Modified.py) | 15m | 2026-12-25 |
+| MarketNeutralCointegrationBook | [jcd1991/market-behavior-lab](https://github.com/jcd1991/market-behavior-lab/blob/5611c3a8eef82439963d38c2c147ccc64e2d7e14/user_data/strategies/MarketNeutralCointegrationBook.py) | 1h | 2026-12-25 |
+| MasterDualAlpha\_Futures\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/MasterDualAlpha_Futures_Strategy.py) | 1h | 2026-12-25 |
+| MeanReversionV1 | [BigGift/freqtrade-bot](https://github.com/BigGift/freqtrade-bot/blob/1966af45322404870f4060e240da592e3a773341/user_data/strategies/MeanReversionV1.py) | 15m | 2026-12-25 |
+| MultiHorizonTrendReversal | [jcd1991/market-behavior-lab](https://github.com/jcd1991/market-behavior-lab/blob/5611c3a8eef82439963d38c2c147ccc64e2d7e14/user_data/strategies/MultiHorizonTrendReversal.py) | 1h | 2026-12-25 |
+| MultiWmaMacd | [sisxmax/Freqtrade-Strategy-Library](https://github.com/sisxmax/Freqtrade-Strategy-Library/blob/e1315c78f00c4d813217ced1e7bc9f8364d3a06d/MultiWmaMacd.py) | 1h | 2026-12-25 |
+| Omni\_V6\_ROIFloor\_12 | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/Omni_V6_ROIFloor_12.py) | 1h | 2026-12-25 |
+| Omni\_V6\_ROIFloor\_15 | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/Omni_V6_ROIFloor_15.py) | 1h | 2026-12-25 |
+| Omni\_V6\_ROIFloor\_20 | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/Omni_V6_ROIFloor_20.py) | 1h | 2026-12-25 |
+| QMR | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/orderbook-volume/QMR.py) | 15m | 2026-12-25 |
+| RegimeExclusive\_Futures\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/RegimeExclusive_Futures_Strategy.py) | 1h | 2026-12-25 |
+| RegimeLongShortStrategy | [AiBotCoder-dev/crypto-trader](https://github.com/AiBotCoder-dev/crypto-trader/blob/452fb7c8268d2b7a59e140ad77f25da707a0a35c/user_data/strategies/RegimeLongShortStrategy.py) | 1d | 2026-12-25 |
+| RmiTrendSniperStrategy | [hermes-agent-chovy/freqtrade-strategies](https://github.com/hermes-agent-chovy/freqtrade-strategies/blob/74ad0fed6b9297922f5eb15dc1a26c38b925f3a1/strategies/rmi_trend_sniper.py) | 15m | 2026-12-25 |
+| RPSExitSignalShort | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/RPSExitSignalShort.py) | 15m | 2026-12-25 |
+| Scalp\_RSI\_BB\_Short | [nickfloman/Ai-Crypto-Scalping-Agent](https://github.com/nickfloman/Ai-Crypto-Scalping-Agent/blob/eea8a21f11c52aab054aaadeba2240a6374e35f5/strategies/Scalp_RSI_BB_Short.py) | 5m | 2026-12-25 |
+| Scalp\_RSI\_BB\_Short\_1m | [nickfloman/Ai-Crypto-Scalping-Agent](https://github.com/nickfloman/Ai-Crypto-Scalping-Agent/blob/eea8a21f11c52aab054aaadeba2240a6374e35f5/strategies/Scalp_RSI_BB_Short_1m.py) | 1m | 2026-12-25 |
+| SOL\_EMA\_Ribbon | [Giuseppescaffid1/freqtrade-bot](https://github.com/Giuseppescaffid1/freqtrade-bot/blob/f3654c2cd479ef9ed7dff82134f7b9f862827522/user_data/strategies/SOL_EMA_Ribbon.py) | 15m | 2026-12-25 |
+| StochEMABounce\_03 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260102/StochEMABounce_03.py) | 15m | 2026-12-25 |
+| Strategy10012026\_1\_Modified | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260129/Strategy10012026_1_Modified.py) | 1h | 2026-12-25 |
+| SuperReversal\_mtf | [Mounik/Sample\_Scalping](https://github.com/Mounik/Sample_Scalping/blob/02eb2ba5215c8424e31d2c9a344d932fbd4f0897/user_data/strategies/SuperReversal_mtf.py) | 15m | 2026-12-25 |
+| SuperReversal\_mtf\_5min | [Mounik/Sample\_Scalping](https://github.com/Mounik/Sample_Scalping/blob/02eb2ba5215c8424e31d2c9a344d932fbd4f0897/user_data/strategies/SuperReversal_mtf.py) | 5m | 2026-12-25 |
+| SuperTrend\_MOM\_CHOP | [sisxmax/Freqtrade-Strategy-Library](https://github.com/sisxmax/Freqtrade-Strategy-Library/blob/e1315c78f00c4d813217ced1e7bc9f8364d3a06d/SuperTrend_MOM_CHOP.py) | 1h | 2026-12-25 |
+| TASAtrBreakoutTrendLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASAtrBreakoutTrendLS1h.py) | 1h | 2026-12-25 |
+| TASEmaHeikinAshiPullbackLS1h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASEmaHeikinAshiPullbackLS1h.py) | 1h | 2026-12-25 |
+| TASStochPullbackEma200LS15m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASStochPullbackEma200LS15m.py) | 15m | 2026-12-25 |
+| TrendFollowCore | [1chance-git/FF](https://github.com/1chance-git/FF/blob/55f0c5e8af0e92b95967d22438423ec754325124/user_data/strategies/TrendFollowCore.py) | 4h | 2026-12-25 |
+| TrendMaestroStrategy | [hermes-agent-chovy/freqtrade-strategies](https://github.com/hermes-agent-chovy/freqtrade-strategies/blob/74ad0fed6b9297922f5eb15dc1a26c38b925f3a1/strategies/trend_maestro.py) | 15m | 2026-12-25 |
+| TrendRegimeV2 | [LoLoSenPai/freqtrade-hl-bot](https://github.com/LoLoSenPai/freqtrade-hl-bot/blob/11a5d3238922a0376470e2096cb27b52c83df4e6/user_data/strategies/TrendRegimeV2.py) | 15m | 2026-12-25 |
+| TripleEMATrend\_09 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260102/TripleEMATrend_09.py) | 15m | 2026-12-25 |
+| TRIX\_LS | [Mounik/Sample\_Scalping](https://github.com/Mounik/Sample_Scalping/blob/02eb2ba5215c8424e31d2c9a344d932fbd4f0897/user_data/strategies/TRIX_LS.py) | 1h | 2026-12-25 |
+| TsMomentum | [MilkFoam-L/aten](https://github.com/MilkFoam-L/aten/blob/9ab8504ecbdd2d855e502feb4e1807effabde51a/user_data/strategies/research.py) | 1d | 2026-12-25 |
+| TsMomentumLong | [MilkFoam-L/aten](https://github.com/MilkFoam-L/aten/blob/9ab8504ecbdd2d855e502feb4e1807effabde51a/user_data/strategies/research.py) | 1d | 2026-12-25 |
+| TsMomentumLongBtc | [MilkFoam-L/aten](https://github.com/MilkFoam-L/aten/blob/9ab8504ecbdd2d855e502feb4e1807effabde51a/user_data/strategies/research.py) | 1d | 2026-12-25 |
+| TsMomentumLongBtcVol | [MilkFoam-L/aten](https://github.com/MilkFoam-L/aten/blob/9ab8504ecbdd2d855e502feb4e1807effabde51a/user_data/strategies/research.py) | 1d | 2026-12-25 |
+| VolatilityBreakoutRegime | [Abu-Ishak/systematic-regime-backtesting](https://github.com/Abu-Ishak/systematic-regime-backtesting/blob/f9bc94cfd725a1636f9b0c2c8ec0a8938d7dd1e1/strategies/freqtrade/volatility_breakout_regime.py) | 1h | 2026-12-25 |
+| VWAPReversion\_06 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260102/VWAPReversion_06.py) | 15m | 2026-12-25 |
+| WednesdayStrategy | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260120/WednesdayStrategy.py) | 15m | 2026-12-25 |
+| WhaleWallHunter | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/bbw1h.py) | 5m | 2026-12-25 |
+| ZaratustraDCA2\_07 | [bustillo/freqtrade-strategies](https://github.com/bustillo/freqtrade-strategies/blob/4734aa619a460347f22607de9e3018ec24a7890d/ZaratustraDCA/ZaratustraDCA2_07.py) | 5m | 2026-12-25 |
 
-## Flagged: uses future data (14)
+## Flagged: uses future data (22)
 
 The code reads prices it couldn't have known at the time, so its results can't be trusted. Never ranked.
 
@@ -184,25 +241,31 @@ The code reads prices it couldn't have known at the time, so its results can't b
 | NOTankAi\_15\_ali | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/notankai/NOTankAi_15_ali.py) | 15m | 5x | 0 | $1,857 | $1,836 | 24 | 5.4% | 1 |
 | mk1 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/rsi-momentum/mk1.py) | 5m | 5x | 0 | $1,195 | $1,086 | 82 | 7.1% | 1 |
 | mk2 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/rsi-momentum/mk2.py) | 5m | 5x | 0 | $1,079 | $1,039 | 53 | 9.4% | 1 |
+| NOTankAi\_15 | [devknowscode/freqtrade-strategies](https://github.com/devknowscode/freqtrade-strategies/blob/8c6a1cd2dbcf0b42b8254e057b3b5a07d946ca43/user_data/strategies/NOTankAi_15.py) | 15m | 7.5x | 0 | $1,060 | $1,051 | 51 | 0.7% | 1 |
+| FakeoutStrategy | [flaviosiotto/freqtrade-strategy](https://github.com/flaviosiotto/freqtrade-strategy/blob/11ae1802f5bcaad50eb9e0c871c406478da27766/user_data/strategies/fakeout-strategy.py) | 1m | 1x | 0 | $1,036 | $1,007 | 22 | 0.3% | 1 |
 | el\_extrema\_rsiqui | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-AIRA/rsi-momentum/el_extrema_rsiqui.py) | 5m | 10x | 0 | $1,023 | $1,002 | 42 | 13.1% | 1 |
 | mk3 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/rsi-momentum/mk3.py) | 15m | 5x | 0 | $1,020 | $1,020 | 4 | 3.9% | 1 |
+| FractalStrategyV5 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260117/FractalStrategyV5.py) | 15m | 3x | 0 | $1,011 | $983 | 35 | 3.6% | 1 |
 | RsiquiV5 | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/rsiqui/RsiquiV5.py) | 5m | 10x | 0 | $1,011 | $888 | 39 | 28.1% | 1 |
+| FractalStrategyV2 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260114/FractalStrategyV2.py) | 15m | 3x | 0 | $1,009 | $997 | 37 | 1.0% | 1 |
 | MCMC\_Markov\_V1 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/arima-statistical/MCMC.py) | 1h | 1x | 0 | $1,008 | $1,008 | 5 | 0.1% | 1 |
+| EnhancedCointPairsStrategy\_V02 | [jtscwhitney/freqtrade-strategy-lab](https://github.com/jtscwhitney/freqtrade-strategy-lab/blob/ede704948fd9b9ee41517e882cc587cd905cdba4/user_data/strategies/EnhancedCointPairsStrategy_V02.py) | 4h | 2x | 0 | $1,008 | $1,008 | 3 | 0.6% | 1 |
 | XSTrendCarry | [frank-quant/ai-trading-videos](https://github.com/frank-quant/ai-trading-videos/blob/87da5d96c72a16ef7ff95513c308de13a4fb3bab/EP013_sixteen-llm-quant-benchmark/submissions/claude-fable-5.2/strategies/XSTrendCarry.py) | 1h | 1x | 0 | $1,003 | $1,003 | 5 | 0.3% | 1 |
+| Rule123And2BStrategy | [henghasaint/freqtrade\_user\_data](https://github.com/henghasaint/freqtrade_user_data/blob/aed1fe5708f0c4a1dffc47909b858677738cc65a/strategies/Rule123And2BStrategy.py) | 5m | 1x | 0 | $1,002 | $1,002 | 2 | 0.1% | 1 |
+| TrendLines5x10 | [zmomz/freq\_strategies](https://github.com/zmomz/freq_strategies/blob/aa90bf660cbf1ae763ba58945f066293f8116081/strategies/TrendLines.py) | 1h | 10x | 0 | $996 | $996 | 1 | 2.1% | 1 |
 | IchiVwapAdx | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-repo/ichimoku/IchiVwapAdx.py) | 15m | 2x | 0 | $991 | $991 | 16 | 2.8% | 1 |
+| FractalStrategyV1 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260113/FractalStrategyV1.py) | 15m | 3x | 0 | $878 | $796 | 236 | 13.3% | 1 |
 | RsiquiV2 | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/rsiqui/RsiquiV2.py) | 5m | 10x | 0 | $739 | $439 | 249 | 49.6% | 1 |
 | RsiquiV2\_protections | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/rsiqui/RsiquiV2_protections.py) | 5m | 10x | 0 | $739 | $439 | 249 | 49.6% | 1 |
 | FTPv5 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-AIRA/ichimoku/FTPv5_20250630_opt_btc_bnb.py) | 5m | 1x | 0 | $1,000 | $1,000 | 0 | 0.0% | 1 |
 | RelativeStrengthRotation | [frank-quant/ai-trading-videos](https://github.com/frank-quant/ai-trading-videos/blob/87da5d96c72a16ef7ff95513c308de13a4fb3bab/EP013_sixteen-llm-quant-benchmark/submissions/gpt-6.2-sol/strategies/RelativeStrengthRotation.py) | 1d | 1x | 0 | $1,000 | $1,000 | 0 | 0.0% | 1 |
 
-## Parked (113)
+## Parked (122)
 
 Below our bar, or too few trades, in its first 45-day backtest or later in its forward record. The bar is -15%, or what its coins did over the same days when they fell further. Stopped for now and tested again later.
 
 | Strategy | Code from | Candles | Leverage | Liquidations | $1,000 became | After order costs | Trades | Worst drop | Days |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| FSupertrendStrategy | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/futures/FSupertrendStrategy.py) | 1h | 1x | 0 | $838 | $820 | 126 | 20.2% | 43 |
-| FSampleStrategy | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/futures/FSampleStrategy.py) | 1h | 1x | 0 | $733 | $740 | 43 | 32.9% | 42 |
 | TrendFollowingStrategy | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/futures/TrendFollowingStrategy.py) | 5m | 1x | 0 | $671 | $662 | 28 | 38.2% | 42 |
 | AdaptiveETH | [Giuseppescaffid1/freqtrade-bot](https://github.com/Giuseppescaffid1/freqtrade-bot/blob/f3654c2cd479ef9ed7dff82134f7b9f862827522/user_data/strategies/AdaptiveETH.py) | 1h | 1x |  |  |  |  |  | 0 |
 | AdaptiveETHv5 | [Giuseppescaffid1/freqtrade-bot](https://github.com/Giuseppescaffid1/freqtrade-bot/blob/f3654c2cd479ef9ed7dff82134f7b9f862827522/user_data/strategies/AdaptiveETHv5.py) | 15m | 3x |  |  |  |  |  | 0 |
@@ -218,6 +281,7 @@ Below our bar, or too few trades, in its first 45-day backtest or later in its f
 | BandtasticFiboHyper\_opt79\_885 | [0xkl/freqtrade-strategies-load](https://github.com/0xkl/freqtrade-strategies-load/blob/8c1ae59a721abf7cd693130980ba513b75e60d4b/BandtasticFiboHyper_v3/BandtasticFiboHyper_opt79_885.py) | 5m | 3.67x |  |  |  |  |  | 0 |
 | BandtasticFiboHyper\_v4\_opt319 | [0xkl/freqtrade-strategies-load](https://github.com/0xkl/freqtrade-strategies-load/blob/8c1ae59a721abf7cd693130980ba513b75e60d4b/BandtasticFiboHyper_v3/BandtasticFiboHyper_v4_opt319.py) | 5m | 2.062x |  |  |  |  |  | 0 |
 | BaselineEMAADXSpot | [jcd1991/market-behavior-lab](https://github.com/jcd1991/market-behavior-lab/blob/5611c3a8eef82439963d38c2c147ccc64e2d7e14/user_data/strategies/BaselineEMAADX.py) | 1h | 1x |  |  |  |  |  | 0 |
+| basic\_unicorn | [deQ8G/freqtrade\_strategies](https://github.com/deQ8G/freqtrade_strategies/blob/b9124ec625e9223114182339ca144ee0d90e24f0/basic_unicorn.py) | 1d | 3x |  |  |  |  |  | 0 |
 | BBMeanReversion\_04 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260102/BBMeanReversion_04.py) | 15m | 1x |  |  |  |  |  | 0 |
 | BBTimeWindowBreakout | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260128/BBTimeWindowBreakout.py) | 1m | 1x |  |  |  |  |  | 0 |
 | BearMarketShortV2 | [LoLoSenPai/freqtrade-hl-bot](https://github.com/LoLoSenPai/freqtrade-hl-bot/blob/11a5d3238922a0376470e2096cb27b52c83df4e6/user_data/strategies/BearMarketShortV2.py) | 15m | 1x |  |  |  |  |  | 0 |
@@ -233,12 +297,17 @@ Below our bar, or too few trades, in its first 45-day backtest or later in its f
 | compactedFUOPT | [zmomz/freq\_strategies](https://github.com/zmomz/freq_strategies/blob/aa90bf660cbf1ae763ba58945f066293f8116081/strategies/compactedFUOPT.py) | 1h | 5x |  |  |  |  |  | 0 |
 | ConsolidationBreakout\_05 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260102/ConsolidationBreakout_05.py) | 15m | 1x |  |  |  |  |  | 0 |
 | DivergencyStrategy | [breez7/freqtrade\_strategy](https://github.com/breez7/freqtrade_strategy/blob/26937a98cf8c81398d5764dfa7e1c5673e8fb484/user_data/strategies/divergency_strategy.py) | 15m | 5x |  |  |  |  |  | 0 |
+| DonchianLong | [MilkFoam-L/aten](https://github.com/MilkFoam-L/aten/blob/9ab8504ecbdd2d855e502feb4e1807effabde51a/user_data/strategies/research.py) | 4h | 1x |  |  |  |  |  | 0 |
+| DonchianLongBtc | [MilkFoam-L/aten](https://github.com/MilkFoam-L/aten/blob/9ab8504ecbdd2d855e502feb4e1807effabde51a/user_data/strategies/research.py) | 4h | 1x |  |  |  |  |  | 0 |
 | DRIDR\_V15\_Modified | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260129/DRIDR_V15_Modified.py) | 5m | 1x |  |  |  |  |  | 0 |
+| DualConvergence | [James7zy/freqtrade-quant-strategies](https://github.com/James7zy/freqtrade-quant-strategies/blob/6ee5089a9265522cddd0176b0b3c998cc9cd6485/strategies/EMA/DualMovingAverageSystem/DualMovingAverageSystem.py) | 15m | 1x |  |  |  |  |  | 0 |
 | E0V1E\_LongShort | [sweetheart-dev/freqtrade-strategies-lab](https://github.com/sweetheart-dev/freqtrade-strategies-lab/blob/ed75eb14fd9d8a8491e5629a5b06087ac5120054/user_data/strategies/E0V1E_LongShort.py) | 5m | 1x |  |  |  |  |  | 0 |
 | ECRV2 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ECRV2.py) | 5m | 1x |  |  |  |  |  | 0 |
 | ECRV3 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/bollinger/ECRV3.py) | 5m | 1x |  |  |  |  |  | 0 |
 | ECRV32 | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/Alex/ECRV32.py) | 5m | 1x |  |  |  |  |  | 0 |
 | el | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/cycle-oscillators/el.py) | 5m | 10x |  |  |  |  |  | 0 |
+| EmaCross4hLong | [MilkFoam-L/aten](https://github.com/MilkFoam-L/aten/blob/9ab8504ecbdd2d855e502feb4e1807effabde51a/user_data/strategies/research.py) | 4h | 1x |  |  |  |  |  | 0 |
+| EmaCross4hLongBtc | [MilkFoam-L/aten](https://github.com/MilkFoam-L/aten/blob/9ab8504ecbdd2d855e502feb4e1807effabde51a/user_data/strategies/research.py) | 4h | 1x |  |  |  |  |  | 0 |
 | EmaSlopeStrategy | [timgrob/i-like-big-bots](https://github.com/timgrob/i-like-big-bots/blob/2fb48e79f63c13f069f097f095bba0d89baa5654/user_data/strategies/ema_slope_strategy.py) | 15m | 5x |  |  |  |  |  | 0 |
 | EMATrendRSIPullback\_01 | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260102/EMATrendRSIPullback_01.py) | 15m | 1x |  |  |  |  |  | 0 |
 | EMAVWAPStrategy\_V01 | [jtscwhitney/freqtrade-strategy-lab](https://github.com/jtscwhitney/freqtrade-strategy-lab/blob/ede704948fd9b9ee41517e882cc587cd905cdba4/user_data/strategies/EMAVWAPStrategy_V01.py) | 4h | 1x |  |  |  |  |  | 0 |
@@ -246,6 +315,7 @@ Below our bar, or too few trades, in its first 45-day backtest or later in its f
 | EnsembleRegimeStrategy | [NicolaeRotaru/Tradingbot](https://github.com/NicolaeRotaru/Tradingbot/blob/67ee37df9a9a6f53fca21b5598b34bb5003e4d68/user_data/strategies/EnsembleRegimeStrategy.py) | 15m | 1x |  |  |  |  |  | 0 |
 | EveryMinuteStrategy | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/every_minute_strategy.py) | 1m | 1x |  |  |  |  |  | 0 |
 | FOBVTrendStrategy | [CatConnect/janostrader](https://github.com/CatConnect/janostrader/blob/2403058ad8f9faaf12e1cab030523b7a05890920/strategies/candidates/FOBVTrendStrategy.py) | 1h | 3x |  |  |  |  |  | 0 |
+| FoundationStrategy | [1chance-git/FF](https://github.com/1chance-git/FF/blob/55f0c5e8af0e92b95967d22438423ec754325124/user_data/strategies/FoundationStrategy.py) | 5m | 1x |  |  |  |  |  | 0 |
 | FractalStrategyV2\_Modified | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260129/FractalStrategyV2_Modified.py) | 15m | 3x |  |  |  |  |  | 0 |
 | FractalStrategyV5\_Modified | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260129/FractalStrategyV5_Modified.py) | 15m | 1x |  |  |  |  |  | 0 |
 | FundingRateEnhancedStrategy | [realm520/FreqBot](https://github.com/realm520/FreqBot/blob/e02a2ee08aa3b939973dd4ae15f21ff2dbb2e9de/user_data/strategies/FundingRateEnhancedStrategy.py) | 15m | 1x |  |  |  |  |  | 0 |
@@ -279,6 +349,8 @@ Below our bar, or too few trades, in its first 45-day backtest or later in its f
 | multi\_rsi\_degen | [Yodolescrypto/yodostrats](https://github.com/Yodolescrypto/yodostrats/blob/9d15234fe91b130d9723b5b1ceca51f9b48d01c1/momentum/multi_rsi_degen.py) | 1m | 10x |  |  |  |  |  | 0 |
 | MultiIndicatorMomentum | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260105/MultiIndicatorMomentum.py) | 15m | 1x |  |  |  |  |  | 0 |
 | NOTankAi\_19\_2 | [TheoBrigitte/freqtrade](https://github.com/TheoBrigitte/freqtrade/blob/c9def379b1036064d592c3a0518a07811f5a9a76/strategies/Alex/NoTankAi_19_2.py) | 15m | 4.5x |  |  |  |  |  | 0 |
+| OdelfPulse | [Odelf18/odelf-bot](https://github.com/Odelf18/odelf-bot/blob/05e911c6aa77246843f84cc3f411a8d6743ef089/bot/user_data/strategies/OdelfPulse.py) | 5m | 2x |  |  |  |  |  | 0 |
+| OdelfTrend | [Odelf18/odelf-bot](https://github.com/Odelf18/odelf-bot/blob/05e911c6aa77246843f84cc3f411a8d6743ef089/bot/user_data/strategies/OdelfTrend.py) | 5m | 2x |  |  |  |  |  | 0 |
 | POCStrategy | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/orderbook-volume/POC.py) | 15m | 8x |  |  |  |  |  | 0 |
 | PrecisionDualAlpha\_Futures\_Strategy | [geovanybramanthya/AzuraAzureQuant](https://github.com/geovanybramanthya/AzuraAzureQuant/blob/e1bf89a38ad1433a75a774a60e5c5c3758aed812/user_data/strategies/PrecisionDualAlpha_Futures_Strategy.py) | 1h | 3x |  |  |  |  |  | 0 |
 | QuantSOL | [Giuseppescaffid1/freqtrade-bot](https://github.com/Giuseppescaffid1/freqtrade-bot/blob/f3654c2cd479ef9ed7dff82134f7b9f862827522/user_data/strategies/QuantSOL.py) | 5m | 3x |  |  |  |  |  | 0 |
@@ -287,6 +359,7 @@ Below our bar, or too few trades, in its first 45-day backtest or later in its f
 | RSIBB\_V3 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/rsi-momentum/RSIBB_V3.py) | 15m | 1x |  |  |  |  |  | 0 |
 | RSIBB\_V4 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/AIRA%20-%20open%20code%20v2/strategies/rsi-momentum/RSIBB_V4.py) | 15m | 3x |  |  |  |  |  | 0 |
 | S1h | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/xgb_simple.py) | 1h | 1x |  |  |  |  |  | 0 |
+| ShortPrecisionStrategy | [Xeeshanmalik/FREQTRADE](https://github.com/Xeeshanmalik/FREQTRADE/blob/93ee5b95709435afcd4a4ef20a908eb6426d2a36/freqtrade/user_data/strategies/ShortPrecisionStrategy.py) | 5m | 1x |  |  |  |  |  | 0 |
 | SimpleHoptS | [MelvynClark/Freqtrade-Strategy](https://github.com/MelvynClark/Freqtrade-Strategy/blob/b67cf5eaae87205b6851b232cc5c8bd4923fbcc1/SimpleHopt%20-%20S.py) | 5m | 1x |  |  |  |  |  | 0 |
 | SimpleMomentumStrategy | [win-boom/BTCquant](https://github.com/win-boom/BTCquant/blob/82c6955a15f80196d1e0ae8320b2c41432980b40/user_data/strategies/simple_momentum.py) | 5m | 1x |  |  |  |  |  | 0 |
 | SimpleRSIStrategy | [breez7/freqtrade\_strategy](https://github.com/breez7/freqtrade_strategy/blob/26937a98cf8c81398d5764dfa7e1c5673e8fb484/user_data/strategies/simpleRSI_strategy.py) | 1m | 5x |  |  |  |  |  | 0 |
@@ -303,6 +376,7 @@ Below our bar, or too few trades, in its first 45-day backtest or later in its f
 | SwingTradingStrategy | [timgrob/i-like-big-bots](https://github.com/timgrob/i-like-big-bots/blob/2fb48e79f63c13f069f097f095bba0d89baa5654/user_data/strategies/swing_trading_strategy.py) | 5m | 5x |  |  |  |  |  | 0 |
 | TASFractalEmaStackLS1m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASFractalEmaStackLS1m.py) | 1m | 1x |  |  |  |  |  | 0 |
 | TASGrokBreakout5m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASGrokBreakout5m.py) | 5m | 20x |  |  |  |  |  | 0 |
+| TASVwapRsiCrossLS15m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASVwapRsiCrossLS15m.py) | 15m | 1x |  |  |  |  |  | 0 |
 | ThreeCandlePatternStrategy | [timgrob/i-like-big-bots](https://github.com/timgrob/i-like-big-bots/blob/2fb48e79f63c13f069f097f095bba0d89baa5654/user_data/strategies/three_candle_pattern_strategy.py) | 5m | 5x |  |  |  |  |  | 0 |
 | TrendRegimeBtcCycleV1 | [LoLoSenPai/freqtrade-hl-bot](https://github.com/LoLoSenPai/freqtrade-hl-bot/blob/11a5d3238922a0376470e2096cb27b52c83df4e6/user_data/strategies/TrendRegimeBtcCycleV1.py) | 15m | 1x |  |  |  |  |  | 0 |
 | VolatilityConditionedReversal | [jcd1991/market-behavior-lab](https://github.com/jcd1991/market-behavior-lab/blob/5611c3a8eef82439963d38c2c147ccc64e2d7e14/user_data/strategies/VolatilityConditionedReversal.py) | 15m | 1x |  |  |  |  |  | 0 |
@@ -321,4 +395,4 @@ Freqtrade's own examples, not meant to make money. Never ranked.
 
 | Strategy | Code from | Candles | Leverage | Liquidations | $1,000 became | After order costs | Trades | Worst drop | Days |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| SampleStrategy |  | 5m | 1x | 0 | $682 | $694 | 172 | 35.4% | 42 |
+| SampleStrategy |  | 5m | 1x | 0 | $704 | $718 | 191 | 35.4% | 45 |

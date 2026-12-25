@@ -1,27 +1,27 @@
 # DoubleEMACrossoverWithTrend: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $890** after 44 days and 55 trades, as of December 24, 2026.
+**$1,000 of paper money became $906** after 45 days and 58 trades, as of December 25, 2026.
 
 An open-source Freqtrade strategy from [paulcpk/freqtrade-strategies-that-work](https://github.com/paulcpk/freqtrade-strategies-that-work/blob/1e154a2f6b9aeecbaacb7db5ed6b866603daee2c/DoubleEMACrossoverWithTrend.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$890** |
-| After order costs, without orders that may not have filled | $882 |
-| Days on record | 44 |
-| Trades | 55 |
-| Worst drop from a peak | 11.5% |
-| Money in coins, on average | 11.3% |
+| $1,000 became | **$906** |
+| After order costs, without orders that may not have filled | $898 |
+| Days on record | 45 |
+| Trades | 58 |
+| Worst drop from a peak | 11.2% |
+| Money in coins, on average | 13% |
 | Candles | 1h |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 93 on the board |
+| Where it stands | Number 120 on the board |
 | 45-day backtest (old prices, not a track record) | -10.9% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 7.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $946. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $930. The strategy did worse.
+- **Against random entries:** it beat 20.2% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $944. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $948. The strategy did worse.
 
 ## The code
 
