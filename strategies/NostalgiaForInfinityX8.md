@@ -1,6 +1,6 @@
 # NostalgiaForInfinityX8: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,047** after 45 days and 13 trades, as of December 25, 2026.
+**$1,000 of paper money became $1,047** after 46 days and 13 trades, as of December 26, 2026.
 
 An open-source Freqtrade strategy from [iterativv/NostalgiaForInfinity](https://github.com/iterativv/NostalgiaForInfinity/blob/75790918caac247449993f37fca94b9eeea07235/NostalgiaForInfinityX8.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,21 +8,21 @@ An open-source Freqtrade strategy from [iterativv/NostalgiaForInfinity](https://
 |---|---|
 | $1,000 became | **$1,047** |
 | After order costs, without orders that may not have filled | $1,012 |
-| Days on record | 45 |
+| Days on record | 46 |
 | Trades | 13 |
 | Worst drop from a peak | 3.3% |
-| Money in coins, on average | 7.9% |
+| Money in coins, on average | 8% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 9 on the board |
+| Where it stands | Number 12 on the board |
 | 45-day backtest (old prices, not a track record) | +5.3% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 100% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $966. That clears our 95% mark. With this many strategies some do so by luck.
-- **Against holding:** the same coins, with the same average amount invested, ended with $1,007. The strategy did better.
-- **Without its best day:** $1,031. Without its best week: $1,002.
+- **Against random entries:** it beat 100% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $967. That clears our 95% mark. With this many strategies some do so by luck.
+- **Against holding:** the same coins, with the same average amount invested, ended with $1,008. The strategy did better.
+- **Without its best day:** $1,032. Without its best week: $1,002.
 
 ## The code
 

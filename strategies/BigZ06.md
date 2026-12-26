@@ -1,6 +1,6 @@
 # BigZ06: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,019** after 45 days and 90 trades, as of December 25, 2026.
+**$1,000 of paper money became $1,019** after 46 days and 90 trades, as of December 26, 2026.
 
 An open-source Freqtrade strategy from [i1ya/freqtrade-strategies](https://github.com/i1ya/freqtrade-strategies/blob/4bf648ce0251225ba2237e343ba3f692b761f964/BigZ06/BigZ06.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,14 +8,14 @@ An open-source Freqtrade strategy from [i1ya/freqtrade-strategies](https://githu
 |---|---|
 | $1,000 became | **$1,019** |
 | After order costs, without orders that may not have filled | $1,011 |
-| Days on record | 45 |
+| Days on record | 46 |
 | Trades | 90 |
 | Worst drop from a peak | 3.7% |
-| Money in coins, on average | 17.7% |
+| Money in coins, on average | 17.8% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 21 on the board |
+| Where it stands | Number 22 on the board |
 | 45-day backtest (old prices, not a track record) | +1.9% |
 
 ## Skill or luck?

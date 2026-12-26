@@ -1,6 +1,6 @@
 # E0V1EN: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $998** after 45 days and 1 trade, as of December 25, 2026.
+**$1,000 of paper money became $998** after 46 days and 1 trade, as of December 26, 2026.
 
 An open-source Freqtrade strategy from [ssssi/freqtrade\_strs](https://github.com/ssssi/freqtrade_strs/blob/3ed699f6773bd3db4526eb31bd6d459b95fd2bc2/binance/dry_run/E0V1EN.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,14 +8,14 @@ An open-source Freqtrade strategy from [ssssi/freqtrade\_strs](https://github.co
 |---|---|
 | $1,000 became | **$998** |
 | After order costs, without orders that may not have filled | $997 |
-| Days on record | 45 |
+| Days on record | 46 |
 | Trades | 1 |
 | Worst drop from a peak | 0.4% |
 | Money in coins, on average | 0.1% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 65 on the board |
+| Where it stands | Number 78 on the board |
 | 45-day backtest (old prices, not a track record) | -0.2% |
 
 ## Skill or luck?

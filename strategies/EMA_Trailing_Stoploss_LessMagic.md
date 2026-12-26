@@ -1,6 +1,6 @@
 # EMA\_Trailing\_Stoploss\_LessMagic: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $457** after 41 days and 1522 trades, as of December 25, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
+**$1,000 of paper money became $457** after 41 days and 1522 trades, as of December 26, 2026. We stopped running it on December 21, 2026, because it fell more than 30% from its own peak. Its record stays here.
 
 An open-source Freqtrade strategy from [brookmiles/freqtrade-stuff](https://github.com/brookmiles/freqtrade-stuff/blob/1f52e1feb037b0f1851ce85c8471e7b3e6969bd4/strategies/examples/EMA_Trailing_Stoploss_LessMagic.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

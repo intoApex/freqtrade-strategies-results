@@ -1,6 +1,6 @@
 # Low\_BB: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $991** after 48 days and 29 trades, as of December 25, 2026.
+**$1,000 of paper money became $991** after 49 days and 29 trades, as of December 26, 2026.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/Low_BB.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,19 +8,19 @@ An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://
 |---|---|
 | $1,000 became | **$991** |
 | After order costs, without orders that may not have filled | $943 |
-| Days on record | 48 |
+| Days on record | 49 |
 | Trades | 29 |
 | Worst drop from a peak | 1.8% |
 | Money in coins, on average | 0.5% |
 | Candles | 1m |
 | Type | Dip buying |
 | Joined | November 7, 2026 |
-| Where it stands | Number 82 on the board |
+| Where it stands | Number 90 on the board |
 | 45-day backtest (old prices, not a track record) | -0.9% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 84.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $989. We look for 95% or more.
+- **Against random entries:** it beat 87.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $989. We look for 95% or more.
 - **Against holding:** the same coins, with the same average amount invested, ended with $936. The strategy did better.
 
 ## The code

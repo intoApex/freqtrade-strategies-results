@@ -1,27 +1,27 @@
 # ReinforcedSmoothScalp: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $719** after 48 days and 690 trades, as of December 25, 2026.
+**$1,000 of paper money became $719** after 49 days and 716 trades, as of December 26, 2026.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/ReinforcedSmoothScalp.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
 | $1,000 became | **$719** |
-| After order costs, without orders that may not have filled | $839 |
-| Days on record | 48 |
-| Trades | 690 |
-| Worst drop from a peak | 29.1% |
-| Money in coins, on average | 24.6% |
+| After order costs, without orders that may not have filled | $834 |
+| Days on record | 49 |
+| Trades | 716 |
+| Worst drop from a peak | 28.6% |
+| Money in coins, on average | 24.7% |
 | Candles | 1m |
 | Type | Scalping |
 | Joined | November 7, 2026 |
-| Where it stands | Number 149 on the board |
+| Where it stands | Number 161 on the board |
 | 45-day backtest (old prices, not a track record) | -25.2% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 45.3% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $724. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $880. The strategy did worse.
+- **Against random entries:** it beat 53.4% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $713. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $883. The strategy did worse.
 
 ## The code
 

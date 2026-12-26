@@ -1,6 +1,6 @@
 # TASWeeklyBuyBTC: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $972** after 45 days and 1 trade, as of December 25, 2026.
+**$1,000 of paper money became $975** after 46 days and 1 trade, as of December 26, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,9 +8,9 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$972** |
-| After order costs, without orders that may not have filled | $972 |
-| Days on record | 45 |
+| $1,000 became | **$975** |
+| After order costs, without orders that may not have filled | $975 |
+| Days on record | 46 |
 | Trades | 1 |
 | Worst drop from a peak | 5.7% |
 | Money in coins, on average | 26.2% |

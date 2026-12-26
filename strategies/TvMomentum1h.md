@@ -1,6 +1,6 @@
 # TvMomentum1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $755** after 42 days and 174 trades, as of December 25, 2026.
+**$1,000 of paper money became $746** after 43 days and 178 trades, as of December 26, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,22 +8,22 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$755** |
-| After order costs, without orders that may not have filled | $738 |
-| Days on record | 42 |
-| Trades | 174 |
+| $1,000 became | **$746** |
+| After order costs, without orders that may not have filled | $727 |
+| Days on record | 43 |
+| Trades | 178 |
 | Worst drop from a peak | 27.7% |
-| Money in coins, on average | 52.6% |
+| Money in coins, on average | 52.7% |
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 13, 2026 |
-| Where it stands | Number 145 on the board |
-| 45-day backtest (old prices, not a track record) | -29.2% |
+| Where it stands | Number 159 on the board |
+| 45-day backtest (old prices, not a track record) | -25.9% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 24.8% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $815. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $878. The strategy did worse.
+- **Against random entries:** it beat 19.3% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $821. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $877. The strategy did worse.
 
 ## The code
 

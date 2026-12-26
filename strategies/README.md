@@ -1,47 +1,48 @@
 # Freqtrade strategies by type
 
-One page for each of the 171 spot strategies with at least 14 days on record and a trade, as of December 25, 2026. Best first within each type. The type is our own rough label.
+One page for each of the 172 spot strategies with at least 14 days on record and a trade, as of December 26, 2026. Best first within each type. The type is our own rough label.
 
 [Back to the summary](../README.md)
 
-## Indicator mix (62)
+## Indicator mix (63)
 
-12 of 62 are up. Middle result: $810.
+12 of 63 are up. Middle result: $820.
 
 | Strategy | $1,000 became | Trades | Days | Worst drop |
 |---|---:|---:|---:|---:|
-| [VWAP](VWAP.md) | $1,112 | 27 | 45 | 1.8% |
-| [TASSessionEth1h](TASSessionEth1h.md) | $1,111 | 7 | 16 | 10.6% |
-| [HansenSmaOffsetV1](HansenSmaOffsetV1.md) | $1,107 | 5 | 45 | 7.2% |
-| [KC\_BB](KC_BB.md) | $1,068 | 26 | 45 | 3.7% |
-| [adaptive](adaptive.md) | $1,065 | 16 | 45 | 0.9% |
-| [NostalgiaForInfinityX8](NostalgiaForInfinityX8.md) | $1,047 | 13 | 45 | 3.3% |
-| [NostalgiaForInfinityX6](NostalgiaForInfinityX6.md) | $1,044 | 16 | 45 | 5.3% |
-| [BB\_RTR](BB_RTR.md) | $1,036 | 19 | 45 | 5.4% |
-| [NostalgiaForInfinityX7](NostalgiaForInfinityX7.md) | $1,032 | 13 | 45 | 3.3% |
-| [BigZ06](BigZ06.md) | $1,019 | 90 | 45 | 3.7% |
-| [true\_lambo](true_lambo.md) | $1,009 | 18 | 45 | 2.2% |
-| [StarRise](StarRise.md) | $1,006 | 2 | 45 | 0.0% |
-| [E0V1E](E0V1E.md) | $1,000 | 2 | 45 | 0.4% |
-| [BB\_RPB\_TSL\_RNG](BB_RPB_TSL_RNG.md) | $1,000 | 12 | 45 | 5.3% |
-| [E0V1EN](E0V1EN.md) | $998 | 1 | 45 | 0.4% |
-| [ElliotV8\_original\_ichiv3](ElliotV8_original_ichiv3.md) | $994 | 5 | 45 | 0.8% |
-| [Lateralus\_Slow](Lateralus_Slow.md) | $994 | 66 | 45 | 4.5% |
-| [NASOSv5](NASOSv5.md) | $992 | 16 | 45 | 4.0% |
-| [NFI5MOHO\_WIP](NFI5MOHO_WIP.md) | $992 | 9 | 45 | 3.3% |
-| [Combined\_NFIv7\_SMA](Combined_NFIv7_SMA.md) | $989 | 10 | 45 | 3.6% |
-| [BigZ04](BigZ04.md) | $988 | 84 | 45 | 4.6% |
-| [BigZ03](BigZ03.md) | $984 | 54 | 45 | 8.1% |
-| [BBMod](BBMod.md) | $974 | 131 | 45 | 4.8% |
-| [Fakebuy](Fakebuy.md) | $966 | 12 | 45 | 3.8% |
-| [EMAPriceCrossoverWithThreshold](EMAPriceCrossoverWithThreshold.md) | $959 | 11 | 45 | 4.4% |
-| [BigZ04\_TSL4](BigZ04_TSL4.md) | $958 | 75 | 45 | 10.9% |
-| [ObeliskIM\_v1\_1](ObeliskIM_v1_1.md) | $939 | 160 | 45 | 8.0% |
-| [DoubleEMACrossoverWithTrend](DoubleEMACrossoverWithTrend.md) | $906 | 58 | 45 | 11.2% |
-| [ichi](ichi.md) | $874 | 204 | 45 | 13.9% |
-| [conny](conny.md) | $873 | 280 | 45 | 13.9% |
-| [WaveTrendStra](WaveTrendStra.md) | $817 | 132 | 45 | 24.2% |
-| [TvOutsideBar1h](TvOutsideBar1h.md) | $802 | 173 | 42 | 29.0% |
+| [TASSessionEth1h](TASSessionEth1h.md) | $1,119 | 8 | 17 | 10.6% |
+| [VWAP](VWAP.md) | $1,112 | 27 | 46 | 1.8% |
+| [HansenSmaOffsetV1](HansenSmaOffsetV1.md) | $1,107 | 5 | 46 | 7.2% |
+| [KC\_BB](KC_BB.md) | $1,068 | 26 | 46 | 3.7% |
+| [adaptive](adaptive.md) | $1,065 | 16 | 46 | 0.9% |
+| [NostalgiaForInfinityX8](NostalgiaForInfinityX8.md) | $1,047 | 13 | 46 | 3.3% |
+| [NostalgiaForInfinityX6](NostalgiaForInfinityX6.md) | $1,044 | 16 | 46 | 5.3% |
+| [BB\_RTR](BB_RTR.md) | $1,036 | 19 | 46 | 5.4% |
+| [NostalgiaForInfinityX7](NostalgiaForInfinityX7.md) | $1,032 | 13 | 46 | 3.3% |
+| [BigZ06](BigZ06.md) | $1,019 | 90 | 46 | 3.7% |
+| [true\_lambo](true_lambo.md) | $1,009 | 18 | 46 | 2.2% |
+| [StarRise](StarRise.md) | $1,006 | 2 | 46 | 0.0% |
+| [E0V1E](E0V1E.md) | $1,000 | 2 | 46 | 0.4% |
+| [BB\_RPB\_TSL\_RNG](BB_RPB_TSL_RNG.md) | $1,000 | 12 | 46 | 5.3% |
+| [TASPreHoliday1d](TASPreHoliday1d.md) | $999 | 1 | 17 | 0.1% |
+| [Lateralus\_Slow](Lateralus_Slow.md) | $998 | 67 | 46 | 4.5% |
+| [E0V1EN](E0V1EN.md) | $998 | 1 | 46 | 0.4% |
+| [ElliotV8\_original\_ichiv3](ElliotV8_original_ichiv3.md) | $994 | 5 | 46 | 0.8% |
+| [NASOSv5](NASOSv5.md) | $992 | 16 | 46 | 4.0% |
+| [NFI5MOHO\_WIP](NFI5MOHO_WIP.md) | $992 | 9 | 46 | 3.3% |
+| [Combined\_NFIv7\_SMA](Combined_NFIv7_SMA.md) | $989 | 10 | 46 | 3.6% |
+| [BigZ04](BigZ04.md) | $988 | 84 | 46 | 4.6% |
+| [BigZ03](BigZ03.md) | $985 | 54 | 46 | 8.1% |
+| [BBMod](BBMod.md) | $974 | 131 | 46 | 4.8% |
+| [Fakebuy](Fakebuy.md) | $966 | 12 | 46 | 3.8% |
+| [BigZ04\_TSL4](BigZ04_TSL4.md) | $958 | 75 | 46 | 10.9% |
+| [EMAPriceCrossoverWithThreshold](EMAPriceCrossoverWithThreshold.md) | $947 | 14 | 46 | 5.3% |
+| [ObeliskIM\_v1\_1](ObeliskIM_v1_1.md) | $936 | 165 | 46 | 8.0% |
+| [DoubleEMACrossoverWithTrend](DoubleEMACrossoverWithTrend.md) | $907 | 59 | 46 | 11.2% |
+| [conny](conny.md) | $874 | 285 | 46 | 13.9% |
+| [ichi](ichi.md) | $870 | 210 | 46 | 13.9% |
+| [WaveTrendStra](WaveTrendStra.md) | $820 | 134 | 46 | 24.2% |
+| [TvOutsideBar1h](TvOutsideBar1h.md) | $805 | 176 | 43 | 29.0% |
 | [BB\_RPB\_3c](BB_RPB_3c.md) | $799 | 25 | 41 | 32.8% |
 | [Hacklemore2](Hacklemore2.md) | $763 | 17 | 41 | 34.9% |
 | [hansencandlepatternV1](hansencandlepatternV1.md) | $730 | 349 | 41 | 32.3% |
@@ -75,60 +76,60 @@ One page for each of the 171 spot strategies with at least 14 days on record and
 
 ## Dip buying (54)
 
-15 of 54 are up. Middle result: $975.
+16 of 54 are up. Middle result: $977.
 
 | Strategy | $1,000 became | Trades | Days | Worst drop |
 |---|---:|---:|---:|---:|
-| [ClucMay72018](ClucMay72018.md) | $1,127 | 89 | 48 | 0.8% |
-| [Cluc5werk](Cluc5werk.md) | $1,058 | 22 | 45 | 12.1% |
-| [TASRsi2Pedma1d](TASRsi2Pedma1d.md) | $1,039 | 4 | 16 | 3.8% |
-| [CombinedBinHAndCluc](CombinedBinHAndCluc.md) | $1,026 | 55 | 48 | 2.3% |
-| [CombinedBinHClucAndMADV5](CombinedBinHClucAndMADV5.md) | $1,025 | 33 | 45 | 2.1% |
-| [ClucDCA](ClucDCA.md) | $1,024 | 26 | 45 | 1.8% |
-| [ClucHAnix\_hhll](ClucHAnix_hhll.md) | $1,021 | 45 | 45 | 2.2% |
-| [CombinedBinHClucAndMADV3](CombinedBinHClucAndMADV3.md) | $1,018 | 18 | 45 | 2.3% |
-| [Cluc5werk\_USD](Cluc5werk_USD.md) | $1,016 | 7 | 45 | 7.1% |
-| [CombinedBinHClucAndMADV6](CombinedBinHClucAndMADV6.md) | $1,016 | 29 | 45 | 2.1% |
-| [Cluc5werk\_ETH](Cluc5werk_ETH.md) | $1,015 | 7 | 45 | 7.1% |
-| [CombinedBinHAndClucV8XH](CombinedBinHAndClucV8XH.md) | $1,011 | 12 | 45 | 0.8% |
-| [Cluc5mDCA](Cluc5mDCA.md) | $1,009 | 37 | 45 | 4.8% |
-| [RSIDirectionalWithTrendSlow](RSIDirectionalWithTrendSlow.md) | $1,002 | 1 | 45 | 1.0% |
-| [ClucHAwerk\_USD](ClucHAwerk_USD.md) | $1,001 | 5 | 45 | 4.7% |
-| [Cluckie](Cluckie.md) | $997 | 1 | 45 | 0.3% |
-| [Low\_BB](Low_BB.md) | $991 | 29 | 48 | 1.8% |
-| [TASIctFvg15m](TASIctFvg15m.md) | $991 | 56 | 16 | 2.8% |
-| [BBRSITV1](BBRSITV1.md) | $990 | 2 | 45 | 1.4% |
-| [BBRSITV2](BBRSITV2.md) | $990 | 2 | 45 | 1.3% |
-| [ClucHAnix\_5m1](ClucHAnix_5m1.md) | $988 | 79 | 45 | 11.3% |
-| [BBRSITV4](BBRSITV4.md) | $988 | 3 | 45 | 1.9% |
-| [Cluc5werk\_BTC](Cluc5werk_BTC.md) | $986 | 20 | 45 | 5.8% |
-| [ClucHAnix](ClucHAnix.md) | $986 | 26 | 45 | 5.6% |
-| [BBRSITV](BBRSITV.md) | $986 | 3 | 45 | 1.9% |
-| [BBRSITV3](BBRSITV3.md) | $986 | 3 | 45 | 1.9% |
-| [CombinedBinHClucAndMADV9](CombinedBinHClucAndMADV9.md) | $976 | 107 | 45 | 4.9% |
-| [ClucHAnix\_5m](ClucHAnix_5m.md) | $975 | 37 | 45 | 9.8% |
-| [RSIDirectionalWithTrend](RSIDirectionalWithTrend.md) | $968 | 23 | 45 | 3.3% |
-| [KAMACCIRSI\_new](KAMACCIRSI_new.md) | $968 | 9 | 45 | 3.2% |
-| [BinHV45](BinHV45.md) | $966 | 12 | 48 | 3.8% |
-| [ClucHAwerk\_BTC](ClucHAwerk_BTC.md) | $934 | 22 | 45 | 9.7% |
-| [TASDipBuyer1h](TASDipBuyer1h.md) | $874 | 33 | 45 | 25.2% |
-| [Cluc4](Cluc4.md) | $873 | 114 | 45 | 12.8% |
-| [TvRsi1h](TvRsi1h.md) | $864 | 31 | 42 | 28.2% |
-| [Cluc7werk](Cluc7werk.md) | $834 | 71 | 45 | 16.7% |
-| [BinHV27](BinHV27.md) | $833 | 386 | 48 | 19.7% |
-| [BinHV27F](BinHV27F.md) | $821 | 361 | 45 | 19.6% |
-| [CMCWinner](CMCWinner.md) | $818 | 295 | 48 | 19.1% |
-| [ClucHAwerk\_ETH](ClucHAwerk_ETH.md) | $817 | 96 | 45 | 18.4% |
-| [StochRSITEMA](StochRSITEMA.md) | $817 | 220 | 45 | 19.2% |
+| [ClucMay72018](ClucMay72018.md) | $1,127 | 89 | 49 | 0.8% |
+| [Cluc5werk](Cluc5werk.md) | $1,058 | 22 | 46 | 12.1% |
+| [TASRsi2Pedma1d](TASRsi2Pedma1d.md) | $1,039 | 4 | 17 | 3.8% |
+| [CombinedBinHClucAndMADV5](CombinedBinHClucAndMADV5.md) | $1,029 | 37 | 46 | 2.1% |
+| [CombinedBinHAndCluc](CombinedBinHAndCluc.md) | $1,026 | 55 | 49 | 2.3% |
+| [ClucDCA](ClucDCA.md) | $1,024 | 26 | 46 | 1.8% |
+| [ClucHAnix\_hhll](ClucHAnix_hhll.md) | $1,021 | 45 | 46 | 2.2% |
+| [CombinedBinHClucAndMADV6](CombinedBinHClucAndMADV6.md) | $1,020 | 33 | 46 | 2.1% |
+| [CombinedBinHClucAndMADV3](CombinedBinHClucAndMADV3.md) | $1,018 | 18 | 46 | 2.3% |
+| [Cluc5werk\_USD](Cluc5werk_USD.md) | $1,016 | 7 | 46 | 7.1% |
+| [Cluc5werk\_ETH](Cluc5werk_ETH.md) | $1,015 | 7 | 46 | 7.1% |
+| [CombinedBinHAndClucV8XH](CombinedBinHAndClucV8XH.md) | $1,011 | 12 | 46 | 0.8% |
+| [Cluc5mDCA](Cluc5mDCA.md) | $1,009 | 37 | 46 | 4.8% |
+| [RSIDirectionalWithTrendSlow](RSIDirectionalWithTrendSlow.md) | $1,001 | 1 | 46 | 1.0% |
+| [ClucHAwerk\_USD](ClucHAwerk_USD.md) | $1,001 | 5 | 46 | 4.7% |
+| [TASIctFvg15m](TASIctFvg15m.md) | $1,000 | 71 | 17 | 2.8% |
+| [Cluckie](Cluckie.md) | $997 | 1 | 46 | 0.3% |
+| [Low\_BB](Low_BB.md) | $991 | 29 | 49 | 1.8% |
+| [BBRSITV1](BBRSITV1.md) | $990 | 2 | 46 | 1.4% |
+| [BBRSITV2](BBRSITV2.md) | $990 | 2 | 46 | 1.3% |
+| [ClucHAnix\_5m1](ClucHAnix_5m1.md) | $988 | 79 | 46 | 11.3% |
+| [BBRSITV4](BBRSITV4.md) | $988 | 3 | 46 | 1.9% |
+| [Cluc5werk\_BTC](Cluc5werk_BTC.md) | $986 | 20 | 46 | 5.8% |
+| [ClucHAnix](ClucHAnix.md) | $986 | 26 | 46 | 5.6% |
+| [BBRSITV](BBRSITV.md) | $986 | 3 | 46 | 1.9% |
+| [BBRSITV3](BBRSITV3.md) | $986 | 3 | 46 | 1.9% |
+| [CombinedBinHClucAndMADV9](CombinedBinHClucAndMADV9.md) | $979 | 111 | 46 | 4.9% |
+| [ClucHAnix\_5m](ClucHAnix_5m.md) | $975 | 37 | 46 | 9.8% |
+| [RSIDirectionalWithTrend](RSIDirectionalWithTrend.md) | $974 | 28 | 46 | 3.3% |
+| [KAMACCIRSI\_new](KAMACCIRSI_new.md) | $968 | 9 | 46 | 3.2% |
+| [BinHV45](BinHV45.md) | $966 | 12 | 49 | 3.8% |
+| [ClucHAwerk\_BTC](ClucHAwerk_BTC.md) | $934 | 22 | 46 | 9.7% |
+| [TASDipBuyer1h](TASDipBuyer1h.md) | $874 | 33 | 46 | 25.2% |
+| [Cluc4](Cluc4.md) | $873 | 114 | 46 | 12.8% |
+| [TvRsi1h](TvRsi1h.md) | $864 | 31 | 43 | 28.2% |
+| [BinHV27](BinHV27.md) | $836 | 402 | 49 | 19.3% |
+| [Cluc7werk](Cluc7werk.md) | $834 | 71 | 46 | 16.7% |
+| [BinHV27F](BinHV27F.md) | $822 | 368 | 46 | 19.6% |
+| [CMCWinner](CMCWinner.md) | $819 | 296 | 49 | 19.1% |
+| [StochRSITEMA](StochRSITEMA.md) | $818 | 221 | 46 | 19.1% |
+| [ClucHAwerk\_ETH](ClucHAwerk_ETH.md) | $817 | 96 | 46 | 18.4% |
 | [TvStochSlow1h](TvStochSlow1h.md) | $779 | 79 | 38 | 33.2% |
-| [TASBollinger1h](TASBollinger1h.md) | $770 | 170 | 45 | 28.4% |
-| [Cluc4werk](Cluc4werk.md) | $768 | 93 | 45 | 23.4% |
+| [TASBollinger1h](TASBollinger1h.md) | $775 | 172 | 46 | 28.4% |
+| [Cluc4werk](Cluc4werk.md) | $768 | 93 | 46 | 23.4% |
 | [BbandRsi](BbandRsi.md) | $758 | 30 | 44 | 32.8% |
 | [TvBollinger1h](TvBollinger1h.md) | $755 | 65 | 38 | 35.0% |
 | [TASRsiDip1h](TASRsiDip1h.md) | $740 | 56 | 41 | 33.8% |
-| [ClucHAwerk](ClucHAwerk.md) | $731 | 230 | 45 | 27.8% |
-| [ObeliskRSI\_v6\_1](ObeliskRSI_v6_1.md) | $721 | 520 | 45 | 28.6% |
+| [ClucHAwerk](ClucHAwerk.md) | $731 | 230 | 46 | 27.8% |
 | [ClucFiatROI](ClucFiatROI.md) | $716 | 78 | 41 | 37.0% |
+| [ObeliskRSI\_v6\_1](ObeliskRSI_v6_1.md) | $715 | 525 | 46 | 29.3% |
 | [bbandrsi](bbandrsi-2.md) | $709 | 103 | 41 | 34.4% |
 | [TDSequentialStrategy](TDSequentialStrategy.md) | $680 | 132 | 44 | 37.6% |
 | [MultiRSI](MultiRSI.md) | $675 | 596 | 44 | 32.7% |
@@ -140,30 +141,30 @@ One page for each of the 171 spot strategies with at least 14 days on record and
 
 | Strategy | $1,000 became | Trades | Days | Worst drop |
 |---|---:|---:|---:|---:|
-| [TASTrendEnsemble1d](TASTrendEnsemble1d.md) | $994 | 14 | 27 | 0.7% |
-| [TASMtfMacd1h](TASMtfMacd1h.md) | $994 | 8 | 16 | 1.8% |
-| [UniversalMACD](UniversalMACD.md) | $990 | 37 | 48 | 7.9% |
-| [TASHmmRegime1d](TASHmmRegime1d.md) | $989 | 6 | 25 | 3.2% |
-| [TASRsiUpside4h](TASRsiUpside4h.md) | $986 | 1 | 27 | 3.9% |
-| [ReinforcedAverageStrategy](ReinforcedAverageStrategy.md) | $976 | 2 | 48 | 2.7% |
-| [hlhb](hlhb.md) | $952 | 32 | 48 | 17.7% |
-| [TASFableOnePass1h](TASFableOnePass1h.md) | $941 | 47 | 44 | 7.9% |
-| [MACDCrossoverWithTrend](MACDCrossoverWithTrend.md) | $925 | 32 | 45 | 7.5% |
-| [TASUtBot1h](TASUtBot1h.md) | $904 | 254 | 27 | 15.0% |
-| [TASTrendFilter1d](TASTrendFilter1d.md) | $901 | 14 | 45 | 13.9% |
-| [TrendRiderStrategy](TrendRiderStrategy.md) | $841 | 200 | 48 | 16.3% |
-| [TASCrossMom1d](TASCrossMom1d.md) | $822 | 13 | 27 | 23.4% |
-| [ADXMomentum](ADXMomentum.md) | $813 | 199 | 48 | 26.3% |
-| [TASSmaCross4h](TASSmaCross4h.md) | $808 | 38 | 45 | 24.1% |
-| [TvSupertrend1h](TvSupertrend1h.md) | $796 | 95 | 42 | 24.3% |
-| [TvMacd1h](TvMacd1h.md) | $795 | 291 | 42 | 29.8% |
-| [SwingHighToSky](SwingHighToSky.md) | $790 | 89 | 48 | 29.4% |
-| [AverageStrategy](AverageStrategy.md) | $787 | 51 | 48 | 23.4% |
-| [TvMa2Cross1h](TvMa2Cross1h.md) | $781 | 233 | 42 | 25.3% |
-| [Supertrend](Supertrend.md) | $776 | 115 | 48 | 26.3% |
-| [TASEmaCross1h](TASEmaCross1h.md) | $768 | 208 | 45 | 29.2% |
-| [TvMomentum1h](TvMomentum1h.md) | $755 | 174 | 42 | 27.7% |
-| [TvParabolicSar1h](TvParabolicSar1h.md) | $754 | 316 | 42 | 28.2% |
+| [TASRsiUpside4h](TASRsiUpside4h.md) | $999 | 1 | 28 | 3.9% |
+| [TASMtfMacd1h](TASMtfMacd1h.md) | $998 | 10 | 17 | 2.4% |
+| [TASTrendEnsemble1d](TASTrendEnsemble1d.md) | $997 | 15 | 28 | 0.7% |
+| [UniversalMACD](UniversalMACD.md) | $990 | 37 | 49 | 7.9% |
+| [TASHmmRegime1d](TASHmmRegime1d.md) | $989 | 6 | 26 | 3.2% |
+| [ReinforcedAverageStrategy](ReinforcedAverageStrategy.md) | $976 | 2 | 49 | 2.7% |
+| [hlhb](hlhb.md) | $956 | 32 | 49 | 17.7% |
+| [TASFableOnePass1h](TASFableOnePass1h.md) | $947 | 52 | 45 | 7.9% |
+| [MACDCrossoverWithTrend](MACDCrossoverWithTrend.md) | $924 | 34 | 46 | 7.6% |
+| [TASTrendFilter1d](TASTrendFilter1d.md) | $917 | 14 | 46 | 13.9% |
+| [TASUtBot1h](TASUtBot1h.md) | $910 | 260 | 28 | 15.0% |
+| [TrendRiderStrategy](TrendRiderStrategy.md) | $839 | 212 | 49 | 16.3% |
+| [TASCrossMom1d](TASCrossMom1d.md) | $830 | 13 | 28 | 23.4% |
+| [TASSmaCross4h](TASSmaCross4h.md) | $823 | 38 | 46 | 24.1% |
+| [ADXMomentum](ADXMomentum.md) | $817 | 203 | 49 | 26.3% |
+| [AverageStrategy](AverageStrategy.md) | $799 | 51 | 49 | 23.4% |
+| [TvSupertrend1h](TvSupertrend1h.md) | $794 | 96 | 43 | 24.3% |
+| [SwingHighToSky](SwingHighToSky.md) | $791 | 91 | 49 | 29.4% |
+| [TvMacd1h](TvMacd1h.md) | $789 | 300 | 43 | 29.8% |
+| [Supertrend](Supertrend.md) | $783 | 117 | 49 | 26.3% |
+| [TASEmaCross1h](TASEmaCross1h.md) | $774 | 209 | 46 | 29.0% |
+| [TvMa2Cross1h](TvMa2Cross1h.md) | $771 | 238 | 43 | 25.3% |
+| [TvParabolicSar1h](TvParabolicSar1h.md) | $751 | 324 | 43 | 28.2% |
+| [TvMomentum1h](TvMomentum1h.md) | $746 | 178 | 43 | 27.7% |
 | [TASMacd1h](TASMacd1h.md) | $741 | 288 | 41 | 33.6% |
 | [MACDStrategy\_crossed](MACDStrategy_crossed.md) | $736 | 70 | 44 | 34.6% |
 | [AdxSmas](AdxSmas.md) | $718 | 124 | 44 | 35.2% |
@@ -177,26 +178,26 @@ One page for each of the 171 spot strategies with at least 14 days on record and
 
 ## Averaging in (DCA) (6)
 
-2 of 6 are up. Middle result: $981.
+2 of 6 are up. Middle result: $983.
 
 | Strategy | $1,000 became | Trades | Days | Worst drop |
 |---|---:|---:|---:|---:|
-| [BB\_RTR\_dca](BB_RTR_dca.md) | $1,010 | 19 | 45 | 1.5% |
-| [StarRise\_dca](StarRise_dca.md) | $1,000 | 2 | 45 | 0.0% |
-| [BB\_RPB\_3c\_dca](BB_RPB_3c_dca.md) | $990 | 25 | 45 | 1.7% |
-| [TASWeeklyBuyBTC](TASWeeklyBuyBTC.md) | $972 | 1 | 45 | 5.7% |
+| [BB\_RTR\_dca](BB_RTR_dca.md) | $1,010 | 19 | 46 | 1.5% |
+| [StarRise\_dca](StarRise_dca.md) | $1,000 | 2 | 46 | 0.0% |
+| [BB\_RPB\_3c\_dca](BB_RPB_3c_dca.md) | $990 | 25 | 46 | 1.7% |
+| [TASWeeklyBuyBTC](TASWeeklyBuyBTC.md) | $975 | 1 | 46 | 5.7% |
 | [TASDca15m](TASDca15m.md) | $761 | 12 | 41 | 31.1% |
 | [TASDcaFlat15m](TASDcaFlat15m.md) | $719 | 5 | 41 | 34.9% |
 
 ## Breakout (5)
 
-0 of 5 are up. Middle result: $733.
+0 of 5 are up. Middle result: $742.
 
 | Strategy | $1,000 became | Trades | Days | Worst drop |
 |---|---:|---:|---:|---:|
-| [TASVolBreakout1h](TASVolBreakout1h.md) | $966 | 49 | 27 | 5.9% |
-| [TvPriceChannel1h](TvPriceChannel1h.md) | $838 | 78 | 42 | 20.2% |
-| [TASBreakout4h](TASBreakout4h.md) | $733 | 35 | 45 | 27.0% |
+| [TASVolBreakout1h](TASVolBreakout1h.md) | $963 | 50 | 28 | 5.5% |
+| [TvPriceChannel1h](TvPriceChannel1h.md) | $836 | 80 | 43 | 20.2% |
+| [TASBreakout4h](TASBreakout4h.md) | $742 | 35 | 46 | 27.0% |
 | [TvVoltyExpan1h](TvVoltyExpan1h.md) | $690 | 371 | 38 | 34.9% |
 | [TvChannelBreakout1h](TvChannelBreakout1h.md) | $661 | 228 | 38 | 37.7% |
 
@@ -206,8 +207,8 @@ One page for each of the 171 spot strategies with at least 14 days on record and
 
 | Strategy | $1,000 became | Trades | Days | Worst drop |
 |---|---:|---:|---:|---:|
-| [TASFlowFadeLong1m](TASFlowFadeLong1m.md) | $988 | 27 | 27 | 1.4% |
-| [ReinforcedSmoothScalp](ReinforcedSmoothScalp.md) | $719 | 690 | 48 | 29.1% |
+| [TASFlowFadeLong1m](TASFlowFadeLong1m.md) | $988 | 27 | 28 | 1.4% |
+| [ReinforcedSmoothScalp](ReinforcedSmoothScalp.md) | $719 | 716 | 49 | 28.6% |
 | [Quickie](Quickie.md) | $681 | 111 | 44 | 36.2% |
 | [SmoothScalp](SmoothScalp.md) | $562 | 1405 | 44 | 43.8% |
 | [Scalp](Scalp.md) | $66 | 7195 | 44 | 93.4% |

@@ -1,6 +1,6 @@
 # TASMtfMacd1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $994** after 16 days and 8 trades, as of December 25, 2026.
+**$1,000 of paper money became $998** after 17 days and 10 trades, as of December 26, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,12 +8,12 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$994** |
-| After order costs, without orders that may not have filled | $994 |
-| Days on record | 16 |
-| Trades | 8 |
-| Worst drop from a peak | 1.8% |
-| Money in coins, on average | 3.9% |
+| $1,000 became | **$998** |
+| After order costs, without orders that may not have filled | $998 |
+| Days on record | 17 |
+| Trades | 10 |
+| Worst drop from a peak | 2.4% |
+| Money in coins, on average | 5.1% |
 | Candles | 1h |
 | Type | Trend following |
 | Joined | December 9, 2026 |
@@ -22,8 +22,8 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 64.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $984. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $1,021. The strategy did worse.
+- **Against random entries:** it beat 70.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $982. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $1,027. The strategy did worse.
 
 ## The code
 
