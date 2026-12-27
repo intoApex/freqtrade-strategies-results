@@ -1,6 +1,6 @@
 # CombinedBinHAndCluc: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,026** after 49 days and 55 trades, as of December 26, 2026.
+**$1,000 of paper money became $1,026** after 50 days and 55 trades, as of December 27, 2026.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/CombinedBinHAndCluc.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,7 +8,7 @@ An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://
 |---|---|
 | $1,000 became | **$1,026** |
 | After order costs, without orders that may not have filled | $998 |
-| Days on record | 49 |
+| Days on record | 50 |
 | Trades | 55 |
 | Worst drop from a peak | 2.3% |
 | Money in coins, on average | 2.5% |
@@ -16,7 +16,7 @@ An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://
 | Type | Dip buying |
 | Joined | November 7, 2026 |
 | Where it stands | Number 18 on the board |
-| 45-day backtest (old prices, not a track record) | +3.5% |
+| 45-day backtest (old prices, not a track record) | +1.9% |
 
 ## Skill or luck?
 

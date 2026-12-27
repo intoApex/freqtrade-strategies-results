@@ -1,6 +1,6 @@
 # TASEmaCross1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $774** after 46 days and 209 trades, as of December 26, 2026.
+**$1,000 of paper money became $759** after 47 days and 218 trades, as of December 27, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,12 +8,12 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$774** |
-| After order costs, without orders that may not have filled | $761 |
-| Days on record | 46 |
-| Trades | 209 |
+| $1,000 became | **$759** |
+| After order costs, without orders that may not have filled | $748 |
+| Days on record | 47 |
+| Trades | 218 |
 | Worst drop from a peak | 29% |
-| Money in coins, on average | 53.4% |
+| Money in coins, on average | 53.3% |
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 10, 2026 |
@@ -22,8 +22,8 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 47.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $778. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $866. The strategy did worse.
+- **Against random entries:** it beat 43.8% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $774. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $853. The strategy did worse.
 
 ## The code
 

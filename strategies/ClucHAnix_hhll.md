@@ -1,17 +1,17 @@
 # ClucHAnix\_hhll: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,021** after 46 days and 45 trades, as of December 26, 2026.
+**$1,000 of paper money became $1,021** after 47 days and 45 trades, as of December 27, 2026.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/ClucHAnix_hhll.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
 | $1,000 became | **$1,021** |
-| After order costs, without orders that may not have filled | $1,017 |
-| Days on record | 46 |
+| After order costs, without orders that may not have filled | $1,016 |
+| Days on record | 47 |
 | Trades | 45 |
 | Worst drop from a peak | 2.2% |
-| Money in coins, on average | 1.6% |
+| Money in coins, on average | 1.5% |
 | Candles | 5m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
