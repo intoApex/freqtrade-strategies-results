@@ -1435,7 +1435,7 @@ Freqtrade's own examples, not meant to make money. Never ranked.
 
 ## Taken off the board (11)
 
-Exact copies of another strategy, or files that aren't strategies.
+Exact copies of another strategy, files that aren't strategies, or bots that use future prices in a way Freqtrade's check couldn't finish.
 
 | Strategy | Code from | Candles | $1,000 became | After order costs | Trades | Worst drop | Days |
 |---|---|---|---:|---:|---:|---:|---:|
