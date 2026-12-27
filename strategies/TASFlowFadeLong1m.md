@@ -17,7 +17,7 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 | Candles | 1m |
 | Type | Scalping |
 | Joined | November 28, 2026 |
-| Where it stands | Number 170 on the board |
+| Where it stands | Number 167 on the board |
 | 45-day backtest (old prices, not a track record) | -1.7% |
 
 ## Skill or luck?

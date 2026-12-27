@@ -15,7 +15,7 @@ An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 9 on the board |
+| Where it stands | Number 6 on the board |
 | 45-day backtest (old prices, not a track record) | +6.5% |
 
 ## Skill or luck?

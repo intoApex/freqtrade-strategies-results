@@ -17,7 +17,7 @@ An open-source Freqtrade strategy from [paulcpk/freqtrade-strategies-that-work](
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 10, 2026 |
-| Where it stands | Number 212 on the board |
+| Where it stands | Number 209 on the board |
 | 45-day backtest (old prices, not a track record) | -7.5% |
 
 ## Skill or luck?

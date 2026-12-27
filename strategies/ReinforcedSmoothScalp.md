@@ -15,7 +15,7 @@ An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://
 | Candles | 1m |
 | Type | Scalping |
 | Joined | November 7, 2026 |
-| Where it stands | Number 242 on the board |
+| Where it stands | Number 239 on the board |
 | 45-day backtest (old prices, not a track record) | -25.2% |
 
 ## Skill or luck?

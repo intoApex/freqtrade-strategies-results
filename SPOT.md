@@ -4,7 +4,7 @@ As of December 27, 2026. Each one started with $1,000 of paper money on the day 
 
 [Back to the summary](README.md)
 
-## Ranked (242)
+## Ranked (239)
 
 Has traded, and nothing is wrong with its code or its record.
 
@@ -14,10 +14,7 @@ Has traded, and nothing is wrong with its code or its record.
 | [VWAP](https://tradingagentstack.com/algo-strategies/vwap/) | [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/VWAP.py) | 5m | $1,112 | $1,091 | 27 | 1.8% | 47 |
 | [TASSessionEth1h](https://tradingagentstack.com/algo-strategies/tassessioneth1h/) | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/baselines/tas_session_eth.py) | 1h | $1,097 | $1,100 | 9 | 10.6% | 18 |
 | [HansenSmaOffsetV1](https://tradingagentstack.com/algo-strategies/hansensmaoffsetv1/) | [hansen1015/freqtrade\_strategy](https://github.com/hansen1015/freqtrade_strategy/blob/4b7d342c2a5c6664c00b6a1855e7354a2ffd8225/HansenSmaOffsetV1.py) | 15m | $1,084 | $1,084 | 5 | 7.2% | 47 |
-| [HurstCycleV5](https://tradingagentstack.com/algo-strategies/hurstcyclev5/) | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-repo/hurst-cycle/HurstCycleV5__2.py) | 15m | $1,076 | $1,067 | 33 | 1.0% | 3 |
-| [HurstCycle7](https://tradingagentstack.com/algo-strategies/hurstcycle7/) | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-repo/hurst-cycle/HurstCycle7.py) | 15m | $1,072 | $1,063 | 35 | 0.9% | 3 |
 | [KC\_BB](https://tradingagentstack.com/algo-strategies/kc-bb/) | [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/KC_BB.py) | 5m | $1,068 | $1,062 | 26 | 3.7% | 47 |
-| [HurstCycleV6](https://tradingagentstack.com/algo-strategies/hurstcyclev6/) | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-repo/hurst-cycle/HurstCycleV6.py) | 15m | $1,068 | $1,049 | 22 | 0.5% | 3 |
 | [adaptive](https://tradingagentstack.com/algo-strategies/adaptive/) | [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/adaptive.py) | 5m | $1,065 | $1,061 | 16 | 0.9% | 47 |
 | [Cluc5werk](https://tradingagentstack.com/algo-strategies/cluc5werk/) | [werkkrew/freqtrade-strategies](https://github.com/werkkrew/freqtrade-strategies/blob/582e9649a88623b6f85f03a63bfa68410cd8ad8a/strategies/archived/Cluc5werk.py) | 1m | $1,058 | $1,049 | 22 | 12.1% | 47 |
 | [Market\_Making](https://tradingagentstack.com/algo-strategies/market-making/) | [djienne/YOUTUBE\_STRATEGIES\_FREQTRADE](https://github.com/djienne/YOUTUBE_STRATEGIES_FREQTRADE/blob/31ba6ef01a27d119a00b3544125d0cc73d711a13/Strategies/Market_Making/user_data/strategies/Market_Making.py) | 1m | $1,052 | $986 | 103 | 0.2% | 5 |
@@ -1433,12 +1430,15 @@ Freqtrade's own examples, not meant to make money. Never ranked.
 | [Strategy001](https://tradingagentstack.com/algo-strategies/strategy001/) | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/Strategy001.py) | 5m | $639 | $712 | 199 | 39.1% | 44 |
 | [TechnicalExampleStrategy](https://tradingagentstack.com/algo-strategies/technicalexamplestrategy/) | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/TechnicalExampleStrategy.py) | 5m | $131 | $0 | 4761 | 86.9% | 44 |
 
-## Taken off the board (11)
+## Taken off the board (14)
 
 Exact copies of another strategy, files that aren't strategies, or bots that use future prices in a way Freqtrade's check couldn't finish.
 
 | Strategy | Code from | Candles | $1,000 became | After order costs | Trades | Worst drop | Days |
 |---|---|---|---:|---:|---:|---:|---:|
+| [HurstCycleV5](https://tradingagentstack.com/algo-strategies/hurstcyclev5/) | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-repo/hurst-cycle/HurstCycleV5__2.py) | 15m | $1,076 | $1,067 | 33 | 1.0% | 3 |
+| [HurstCycle7](https://tradingagentstack.com/algo-strategies/hurstcycle7/) | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-repo/hurst-cycle/HurstCycle7.py) | 15m | $1,072 | $1,063 | 35 | 0.9% | 3 |
+| [HurstCycleV6](https://tradingagentstack.com/algo-strategies/hurstcyclev6/) | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-repo/hurst-cycle/HurstCycleV6.py) | 15m | $1,068 | $1,049 | 22 | 0.5% | 3 |
 | [ClucHAnix\_hhll\_TB](https://tradingagentstack.com/algo-strategies/cluchanix-hhll-tb/) | [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/ClucHAnix_hhll.py) | 5m | $1,021 | $1,016 | 45 | 2.2% | 47 |
 | [BB\_RPB\_TSL\_RNG\_2](https://tradingagentstack.com/algo-strategies/bb-rpb-tsl-rng-2/) | [phuchust/freqtrade\_strategy](https://github.com/phuchust/freqtrade_strategy/blob/4a0176ed284379a060262d5943394f2ca056d3d7/BB_RPB_TSL_RNG_2.py) | 5m | $991 | $992 | 12 | 5.5% | 47 |
 | [NostalgiaForInfinityV7\_SMA](https://tradingagentstack.com/algo-strategies/nostalgiaforinfinityv7-sma/) | [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/NostalgiaForInfinityV7_SMA.py) | 5m | $989 | $989 | 11 | 3.6% | 47 |

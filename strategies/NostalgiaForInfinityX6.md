@@ -15,7 +15,7 @@ An open-source Freqtrade strategy from [iterativv/NostalgiaForInfinity](https://
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 13 on the board |
+| Where it stands | Number 10 on the board |
 | 45-day backtest (old prices, not a track record) | +4.4% |
 
 ## Skill or luck?

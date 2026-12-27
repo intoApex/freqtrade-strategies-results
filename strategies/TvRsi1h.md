@@ -17,7 +17,7 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 | Candles | 1h |
 | Type | Dip buying |
 | Joined | November 13, 2026 |
-| Where it stands | Number 218 on the board |
+| Where it stands | Number 215 on the board |
 | 45-day backtest (old prices, not a track record) | -24.9% |
 
 ## Skill or luck?

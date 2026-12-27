@@ -15,7 +15,7 @@ An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.
 | Candles | 5m |
 | Type | Averaging in (DCA) |
 | Joined | November 10, 2026 |
-| Where it stands | Number 162 on the board |
+| Where it stands | Number 159 on the board |
 | 45-day backtest (old prices, not a track record) | -1.4% |
 
 ## Skill or luck?

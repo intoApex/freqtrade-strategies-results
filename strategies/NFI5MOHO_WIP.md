@@ -15,7 +15,7 @@ An open-source Freqtrade strategy from [phuchust/freqtrade\_strategy](https://gi
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 147 on the board |
+| Where it stands | Number 144 on the board |
 | 45-day backtest (old prices, not a track record) | -0.8% |
 
 ## Skill or luck?

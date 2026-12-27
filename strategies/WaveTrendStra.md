@@ -15,7 +15,7 @@ An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.
 | Candles | 4h |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 227 on the board |
+| Where it stands | Number 224 on the board |
 | 45-day backtest (old prices, not a track record) | -14.5% |
 
 ## Skill or luck?

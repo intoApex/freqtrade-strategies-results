@@ -15,7 +15,7 @@ An open-source Freqtrade strategy from [brookmiles/freqtrade-stuff](https://gith
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 211 on the board |
+| Where it stands | Number 208 on the board |
 | 45-day backtest (old prices, not a track record) | -7.5% |
 
 ## Skill or luck?

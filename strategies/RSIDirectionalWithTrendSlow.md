@@ -17,7 +17,7 @@ An open-source Freqtrade strategy from [paulcpk/freqtrade-strategies-that-work](
 | Candles | 1h |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 63 on the board |
+| Where it stands | Number 60 on the board |
 | 45-day backtest (old prices, not a track record) | -0.3% |
 
 ## Skill or luck?

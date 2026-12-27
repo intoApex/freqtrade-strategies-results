@@ -17,7 +17,7 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 | Candles | 1d |
 | Type | Indicator mix |
 | Joined | December 9, 2026 |
-| Where it stands | Number 29 on the board |
+| Where it stands | Number 26 on the board |
 | 45-day backtest (old prices, not a track record) | +0% |
 
 ## Skill or luck?

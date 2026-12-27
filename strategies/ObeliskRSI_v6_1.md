@@ -17,7 +17,7 @@ An open-source Freqtrade strategy from [brookmiles/freqtrade-stuff](https://gith
 | Candles | 5m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 241 on the board |
+| Where it stands | Number 238 on the board |
 | 45-day backtest (old prices, not a track record) | -28.8% |
 
 ## Skill or luck?

@@ -279,7 +279,7 @@ Running, but its rules haven't bought anything.
 | VWMAStrategyVolumeRegimeShort | [marianolatorre/FT-QFLRSIPNR-HOPT](https://github.com/marianolatorre/FT-QFLRSIPNR-HOPT/blob/e306fd85bb24743124b8a90242d793831bf1b7c4/user_data/strategies/VWMAStrategyVolumeRegimeShort.py) | 15m | 2026-12-24 |
 | WednesdayStrategy | [krel99/SQX-Freqtrade-Strategies](https://github.com/krel99/SQX-Freqtrade-Strategies/blob/b4fd159c1a9227b723b9698f4e20809bf0969a72/strategies/20260120/WednesdayStrategy.py) | 15m | 2026-12-25 |
 
-## Joining now (17)
+## Joining now (16)
 
 Waiting for its first daily result.
 
@@ -292,7 +292,6 @@ Waiting for its first daily result.
 | FuturesHybridV6 | [pandusf1/freqtrade-bot](https://github.com/pandusf1/freqtrade-bot/blob/79e5fda4a65d4c091895c1fcf44406ba39be8cb5/user_data/strategies/FuturesHybridV6.py) | 4h | 2026-12-27 |
 | FuturesTrendV3 | [pandusf1/freqtrade-bot](https://github.com/pandusf1/freqtrade-bot/blob/79e5fda4a65d4c091895c1fcf44406ba39be8cb5/user_data/strategies/FuturesTrendV3.py) | 4h | 2026-12-27 |
 | FuturesTrendV4 | [pandusf1/freqtrade-bot](https://github.com/pandusf1/freqtrade-bot/blob/79e5fda4a65d4c091895c1fcf44406ba39be8cb5/user_data/strategies/FuturesTrendV4.py) | 15m | 2026-12-27 |
-| HurstCycleV5 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-repo/hurst-cycle/HurstCycleV5.py) | 1h | 2026-12-23 |
 | SimpleTrendOpt | [iralekseev-hub/freqtrade-bybit-bot](https://github.com/iralekseev-hub/freqtrade-bybit-bot/blob/f1ae314cf4fd11dcac48466a057fb8c6faf855ef/user_data/strategies/SimpleTrendOpt.py) | 4h | 2026-12-27 |
 | TASBollingerBreakoutRsiLS4h | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASBollingerBreakoutRsiLS4h.py) | 4h | 2026-12-27 |
 | TASEmaFiftyWickRejectLS15m | [ours](https://github.com/intoApex/tas-workers/blob/main/strategy-lab/scouted-futures/TASEmaFiftyWickRejectLS15m.py) | 15m | 2026-12-27 |
@@ -453,3 +452,11 @@ Freqtrade's own examples, not meant to make money. Never ranked.
 | Strategy | Code from | Candles | Leverage | Liquidations | $1,000 became | After order costs | Trades | Worst drop | Days |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
 | SampleStrategy |  | 5m | 1x | 0 | $698 | $712 | 196 | 35.4% | 47 |
+
+## Taken off the board (1)
+
+Exact copies of another strategy, files that aren't strategies, or bots that use future prices in a way Freqtrade's check couldn't finish.
+
+| Strategy | Code from | Candles | Joined |
+|---|---|---|---|
+| HurstCycleV5 | [RoboticAutomations/freqtradestrategies](https://github.com/RoboticAutomations/freqtradestrategies/blob/52c4bd40414645f079a980cf4486dc7af4061efb/dirty%20LA/from-repo/hurst-cycle/HurstCycleV5.py) | 1h | 2026-12-23 |
