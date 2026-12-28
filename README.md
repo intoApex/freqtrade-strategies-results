@@ -47,6 +47,7 @@ None of these has passed our bar for proven on paper yet. Most records are still
 
 - **[Does the MACD strategy work?](https://tradingagentstack.com/does-it-work/macd/)** Not so far. None of our eight MACD bots is up after 19 to 51 days on new prices, and four lost so much that we stopped them. The plain cross turned $1,000 into $773; buying the same 20 coins on the same day and doing nothing left $713.
 - **[Does the RSI strategy work?](https://tradingagentstack.com/does-it-work/rsi/)** Not so far. None of our seven RSI bots is up after 41 to 48 days on new prices, and five lost so much that we stopped them. The textbook rule turned $1,000 into $852; buying the same 20 coins on the same day and doing nothing left $713.
+- **[Does the Bollinger Bands strategy work?](https://tradingagentstack.com/does-it-work/bollinger-bands/)** Mostly not, so far. 3 of our 13 Bollinger Band bots are up after 38 to 51 days on new prices, and four lost so much that we stopped them. The plain bounce turned $1,000 into $772; buying the same 20 coins on the same day and doing nothing left $682.
 
 ## Skill, luck or one good day?
 

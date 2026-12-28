@@ -4,6 +4,8 @@
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/BB_RPB_3c_dca.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
+**What it does:** The six-signal dip buyer without a stop, with part of its money held back: it buys up to five more times while the price falls.
+
 |  |  |
 |---|---|
 | $1,000 became | **$988** |

@@ -4,6 +4,8 @@
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/BBRSITV.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
+**What it does:** The bands go around RSI instead of price: buy when RSI drops below its lower band while a momentum gauge is high. Sell above the upper band or at a profit of 10%; stop at a 25% loss. Five-minute candles.
+
 |  |  |
 |---|---|
 | $1,000 became | **$986** |

@@ -4,6 +4,8 @@
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/BB_RTR_dca.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
+**What it does:** The 23-signal dip buyer with part of its money held back: it buys up to two more times if the price keeps falling, first at an 8% loss.
+
 |  |  |
 |---|---|
 | $1,000 became | **$1,010** |

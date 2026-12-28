@@ -4,6 +4,8 @@
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/BB_RTR_dca.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
+**What it does:** Buys sharp drops on any of 23 signals; some need a close below the lower band, others don't use the bands. No fixed stop; from 1.9% up, a stop follows the price. Five-minute candles.
+
 |  |  |
 |---|---|
 | $1,000 became | **$1,036** |

@@ -4,6 +4,8 @@
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/Low_BB.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
+**What it does:** Buy when price is at least 2% below the lower band. Take a 4% to 5% profit if it comes within 15 minutes; stop at a 1.5% loss. One-minute candles.
+
 |  |  |
 |---|---|
 | $1,000 became | **$991** |

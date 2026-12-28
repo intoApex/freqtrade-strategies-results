@@ -4,6 +4,8 @@
 
 An open-source Freqtrade strategy from [ssssi/freqtrade\_strs](https://github.com/ssssi/freqtrade_strs/blob/3ed699f6773bd3db4526eb31bd6d459b95fd2bc2/binance/Archive/BBMod.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
+**What it does:** Any of 14 buy signals. The one it uses most buys well under the middle line while the bands are wide and the longer averages point down. Sells when a fast Stochastic turns up. Five-minute candles.
+
 |  |  |
 |---|---|
 | $1,000 became | **$974** |

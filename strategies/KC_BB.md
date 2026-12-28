@@ -4,6 +4,8 @@
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/KC_BB.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
+**What it does:** Buy a sharp drop when the lower band sits about 1% to 1.5% below the edge of a similar channel (Keltner) and price is near its recent low. Sell when the rebound fades above the middle line. No fixed stop; from 3% up, a stop follows the price. Five-minute candles.
+
 |  |  |
 |---|---|
 | $1,000 became | **$1,068** |
