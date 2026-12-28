@@ -35,6 +35,10 @@ Updated daily by [TradingAgentStack (tradingagentstack.com)](https://tradingagen
 
 None of these has passed our bar for proven on paper yet. Most records are still short, and a few good trades can put a strategy near the top. [See every strategy, including the ones that lost](SPOT.md).
 
+## Can you trust a backtest?
+
+**[What a backtest tells you about a free trading bot](backtest-study/README.md)**: it tells you what to throw away, not what to pick. We compared the backtest 108 bots had on the day they joined with what they did afterwards. Of the 57 whose backtest lost more than 10%, 1 was up. Of the 21 whose backtest made money, 13 were. The data is in the folder.
+
 ## Does it work? Popular strategies, one at a time
 
 - **[Does the MACD strategy work?](https://tradingagentstack.com/does-it-work/macd/)** Not so far. None of our eight MACD bots is up after 18 to 50 days on new prices, and four lost so much that we stopped them. The plain cross turned $1,000 into $775; buying the same 20 coins on the same day and doing nothing left $724.
@@ -84,6 +88,7 @@ Two cautions. Many of these files are versions of the same few ideas, so they ar
 | [results/spot.csv](results/spot.csv), [results/leverage.csv](results/leverage.csv) | The same tables for a spreadsheet or pandas |
 | [results/latest.json](results/latest.json) | Both boards in one file |
 | [results/history.csv](results/history.csv) | How many strategies were up on each day |
+| [backtest-study/](backtest-study/README.md) | The backtest study, with its data |
 
 Some columns in the CSVs need a word. `beats_random_entries_pct`: the share of 1,000 random versions it beats. `middle_random_usd`: what the middle random version ended with. `holding_same_exposure_usd`: holding the same coins with the same average amount invested, which is `average_invested_pct`. `without_best_day_usd` and `without_best_week_usd`: the result without the best day, or the best 7 days in a row. `median_day_usd`: what the middle day made. An empty cell means too few trades or days to say.
 
