@@ -1,27 +1,27 @@
 # BinHV27F: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $822** after 47 days and 376 trades, as of December 27, 2026.
+**$1,000 of paper money became $806** after 48 days and 383 trades, as of December 28, 2026.
 
 An open-source Freqtrade strategy from [ssssi/freqtrade\_strs](https://github.com/ssssi/freqtrade_strs/blob/3ed699f6773bd3db4526eb31bd6d459b95fd2bc2/binance/Archive/BinHV27F.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$822** |
-| After order costs, without orders that may not have filled | $790 |
-| Days on record | 47 |
-| Trades | 376 |
-| Worst drop from a peak | 19.6% |
-| Money in coins, on average | 34.8% |
+| $1,000 became | **$806** |
+| After order costs, without orders that may not have filled | $773 |
+| Days on record | 48 |
+| Trades | 383 |
+| Worst drop from a peak | 20.1% |
+| Money in coins, on average | 34.7% |
 | Candles | 5m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 221 on the board |
-| 45-day backtest (old prices, not a track record) | -15.8% |
+| Where it stands | Number 311 on the board |
+| 45-day backtest (old prices, not a track record) | -18.5% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 78.1% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $770. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $961. The strategy did worse.
+- **Against random entries:** it beat 72.1% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $764. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $944. The strategy did worse.
 
 ## The code
 

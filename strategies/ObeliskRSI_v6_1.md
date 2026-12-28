@@ -1,6 +1,6 @@
 # ObeliskRSI\_v6\_1: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $713** after 47 days and 536 trades, as of December 27, 2026.
+**$1,000 of paper money became $706** after 48 days and 547 trades, as of December 28, 2026. We stopped running it on December 28, 2026, because it fell more than 30% from its own peak. Its record stays here.
 
 An open-source Freqtrade strategy from [brookmiles/freqtrade-stuff](https://github.com/brookmiles/freqtrade-stuff/blob/1f52e1feb037b0f1851ce85c8471e7b3e6969bd4/strategies/archive/ObeliskRSI_v6_1.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,22 +8,22 @@ An open-source Freqtrade strategy from [brookmiles/freqtrade-stuff](https://gith
 
 |  |  |
 |---|---|
-| $1,000 became | **$713** |
-| After order costs, without orders that may not have filled | $707 |
-| Days on record | 47 |
-| Trades | 536 |
-| Worst drop from a peak | 29.7% |
+| $1,000 became | **$706** |
+| After order costs, without orders that may not have filled | $700 |
+| Days on record | 48 |
+| Trades | 547 |
+| Worst drop from a peak | 30.1% |
 | Money in coins, on average | 20.7% |
 | Candles | 5m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 238 on the board |
+| Where it stands | Graveyard |
 | 45-day backtest (old prices, not a track record) | -28.8% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 6.1% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $783. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $861. The strategy did worse.
+- **Against random entries:** it beat 5% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $776. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $857. The strategy did worse.
 
 ## The code
 

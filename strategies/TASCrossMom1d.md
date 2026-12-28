@@ -1,6 +1,6 @@
 # TASCrossMom1d: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $830** after 29 days and 13 trades, as of December 27, 2026.
+**$1,000 of paper money became $822** after 30 days and 13 trades, as of December 28, 2026. It is parked: its record fell below our bar (-15%, or what its coins did when they fell further), so we stopped running it for now. It gets another test later.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,22 +8,22 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$830** |
-| After order costs, without orders that may not have filled | $829 |
-| Days on record | 29 |
+| $1,000 became | **$822** |
+| After order costs, without orders that may not have filled | $821 |
+| Days on record | 30 |
 | Trades | 13 |
 | Worst drop from a peak | 23.4% |
 | Money in coins, on average | 81.3% |
 | Candles | 1d |
 | Type | Trend following |
 | Joined | November 28, 2026 |
-| Where it stands | Number 218 on the board |
+| Where it stands | Parked |
 | 45-day backtest (old prices, not a track record) | -22% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 11.8% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $919. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $893. The strategy did worse.
+- **Against random entries:** it beat 9.1% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $916. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $878. The strategy did worse.
 
 ## The code
 

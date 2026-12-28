@@ -1,26 +1,26 @@
 # CMCWinner: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $819** after 50 days and 299 trades, as of December 27, 2026.
+**$1,000 of paper money became $820** after 51 days and 300 trades, as of December 28, 2026.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/CMCWinner.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$819** |
-| After order costs, without orders that may not have filled | $790 |
-| Days on record | 50 |
-| Trades | 299 |
+| $1,000 became | **$820** |
+| After order costs, without orders that may not have filled | $791 |
+| Days on record | 51 |
+| Trades | 300 |
 | Worst drop from a peak | 19.1% |
-| Money in coins, on average | 17.1% |
+| Money in coins, on average | 16.8% |
 | Candles | 15m |
 | Type | Dip buying |
 | Joined | November 7, 2026 |
-| Where it stands | Number 222 on the board |
+| Where it stands | Number 304 on the board |
 | 45-day backtest (old prices, not a track record) | -18.1% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 19.4% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $854. We look for 95% or more.
+- **Against random entries:** it beat 21.4% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $851. We look for 95% or more.
 - **Against holding:** the same coins, with the same average amount invested, ended with $830. The strategy did worse.
 
 ## The code

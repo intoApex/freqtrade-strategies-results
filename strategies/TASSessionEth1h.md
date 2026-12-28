@@ -1,6 +1,6 @@
 # TASSessionEth1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,097** after 18 days and 9 trades, as of December 27, 2026.
+**$1,000 of paper money became $1,083** after 19 days and 10 trades, as of December 28, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,12 +8,12 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$1,097** |
-| After order costs, without orders that may not have filled | $1,100 |
-| Days on record | 18 |
-| Trades | 9 |
+| $1,000 became | **$1,083** |
+| After order costs, without orders that may not have filled | $1,085 |
+| Days on record | 19 |
+| Trades | 10 |
 | Worst drop from a peak | 10.6% |
-| Money in coins, on average | 80.4% |
+| Money in coins, on average | 79% |
 | Candles | 1h |
 | Type | Indicator mix |
 | Joined | December 9, 2026 |
@@ -22,9 +22,9 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 64.2% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $1,053. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $1,102. The strategy did worse.
-- **Without its best day:** $1,014. Without its best week: $990.
+- **Against random entries:** it beat 56.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $1,063. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $1,070. The strategy did better.
+- **Without its best day:** $999. Without its best week: $975.
 
 ## The code
 

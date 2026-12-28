@@ -1,27 +1,27 @@
 # ObeliskIM\_v1\_1: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $933** after 47 days and 169 trades, as of December 27, 2026.
+**$1,000 of paper money became $929** after 48 days and 174 trades, as of December 28, 2026.
 
 An open-source Freqtrade strategy from [brookmiles/freqtrade-stuff](https://github.com/brookmiles/freqtrade-stuff/blob/1f52e1feb037b0f1851ce85c8471e7b3e6969bd4/strategies/archive/ObeliskIM_v1_1.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$933** |
-| After order costs, without orders that may not have filled | $923 |
-| Days on record | 47 |
-| Trades | 169 |
+| $1,000 became | **$929** |
+| After order costs, without orders that may not have filled | $921 |
+| Days on record | 48 |
+| Trades | 174 |
 | Worst drop from a peak | 8% |
 | Money in coins, on average | 10.8% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 208 on the board |
-| 45-day backtest (old prices, not a track record) | -7.5% |
+| Where it stands | Number 294 on the board |
+| 45-day backtest (old prices, not a track record) | -6.9% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 72.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $913. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $992. The strategy did worse.
+- **Against random entries:** it beat 71.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $907. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $989. The strategy did worse.
 
 ## The code
 
