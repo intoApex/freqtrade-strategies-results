@@ -4,27 +4,16 @@ One wallet with $1,000 of paper money. Fixed rules pick up to 10 bots from this 
 
 It starts on January 1, 2027. The rules are fixed from its first picks on, the day before.
 
-If it started on December 29, 2026, the rules would pick these. The real picks can differ.
 
-| Bot | Board | Its record so far |
-|---|---|---|
-| ClucMay72018 | spot | Candidate, +8.1% after costs in 52 days and 89 trades |
-| ClucHAnix\_hhll | spot | Candidate, +1.5% after costs in 49 days and 45 trades |
-| KC\_BB | spot | +5.9% after costs in 49 days and 26 trades |
-| ClucDCA | spot | +2.3% after costs in 49 days and 26 trades |
-| CombinedBinHAndClucV8XH | spot | +0.6% after costs in 49 days and 13 trades |
-| Cluc5werk | spot | +4.6% after costs in 49 days and 22 trades |
-| BB\_RTR | spot | +3.3% after costs in 49 days and 19 trades |
-| TASUtBotLS1h | leverage | Candidate, +8.8% after costs in 31 days and 391 trades |
 
 ## The rules
 
-- **What can be picked.** Any bot running in the Strategy Lab with 30 days and 10 trades of forward record, spot or leverage (up to 3x). Not the AI league bots, not the yardsticks and not anybody's private code.
-- **What it has to pass.** The check for peeking at future prices and the warm-up check. It is up after fees and rough order costs, still up without its best day, and its timing beats 80% of 1,000 copies of its own trades moved to other hours.
-- **Who goes first.** Bots already in the portfolio keep their slot while they still pass. Then Candidates, then bots that traded in the last 14 days, then the best result after costs.
-- **No copies of the same bet.** A bot whose daily results move with one already picked (correlation above 0.7) is skipped.
+- **What can be picked.** Any public bot that has run in the Strategy Lab for 30 days and has a long record: at least 2 years and 50 trades on prices that are newer than its code. Spot or leverage (up to 3x). Not the AI league bots, not the yardsticks and not anybody's private code.
+- **What it has to pass.** Two tests, both run by us. The Lab: it is up since the day it joined, after fees and rough order costs, on prices nobody had seen. The years: it made money after fees and another 0.2% off every trade, settled minute by minute, both on today's 20 coins and on the 20 that were the most traded when each year began, coins that died included. It also passes the check for peeking at future prices and the warm-up check.
+- **Who goes first.** Bots already in the portfolio keep their slot. Then the steadiest long record: its average day, measured against how much its days swing, and how many days there are. Having the best last few weeks doesn't put a bot first, because picking that way did worse in our test.
+- **No copies of the same bet.** A bot whose daily results move with one already picked (correlation above 0.7, in the long record or in the Lab) is skipped.
 - **How much.** 10 slots of 10% each, at most 3 of them for leverage-board bots. A bot that trades with 2x leverage gets half a slot. A slot with no bot good enough stays in cash.
-- **When it changes.** On Mondays every bot has to pass all of this again, and empty slots are filled. On any day, a bot is dropped if the Lab stops it, it fails a check, or it is no longer up after costs.
+- **When it changes.** On Mondays every bot has to pass all of this again, except being up in the Lab, and empty slots are filled. On any day, a bot is dropped if the Lab stops it or it fails a check. A weak spell alone is no reason: dropping bots for that did worse in our test.
 - **When it cuts a loss.** A slot down 10% since it was filled is emptied, and that bot waits 30 days. If the whole portfolio falls 20% from its best value, everything is sold and this record ends. It stays public.
 - **What it pays.** Every bot's result is after a 0.1% fee and order costs on each trade. Joining or leaving a bot costs another 0.15% of what is bought or sold.
 - **No looking back.** Picks are written down and published the day before they take effect. A day that has been counted is never changed.

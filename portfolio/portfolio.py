@@ -31,11 +31,15 @@ RULES = {
     "start_usd": 1000.0,
     "slots": 10, "leverage_slots": 3,   # ten slots of 10% each, at most three for bots from the leverage board
     "slot_share": 0.10,
-    "min_days": 30, "min_trades": 10,
-    "min_beat_luck": 0.80,              # its timing beats this share of 1,000 copies of its own trades moved to other hours
+    # Before it started, on December 30, 2026, the entry rule got a second half: the long record (strategy-lab/long-records.json in
+    # tas-workers), every price since the file's author last changed it. The Lab's own days still decide who gets in; the years
+    # decide who may. Over 2023 to 2026 both together did as well as the years alone, with a smaller worst drop, and far better than
+    # recent weeks alone. Throwing a bot out for a weak spell cost money, so once in, only a stop or a failed check ends it.
+    # See growth-log growth/engine-audit-2026-12-29.md.
+    "min_long_days": 730, "min_long_trades": 50,
+    "min_days": 30,                     # days of forward record in the Lab, and up after costs over them
     "max_together": 0.70,               # daily results that move together more than this count as the same bet
     "max_leverage": 3.0,
-    "active_days": 14,                  # the window of the Lab's own trades_14d count
     "slot_stop": 0.10, "bench_days": 30,  # a slot down 10% since it was filled is emptied, and that bot waits 30 days
     "portfolio_stop": 0.20,             # the whole portfolio 20% below its best value: everything is sold and the record ends
     "switch_cost": 0.0015,              # 0.1% exchange fee and 0.05% for crossing the order book, on what is actually bought or sold
@@ -49,17 +53,18 @@ BOARDS = {"spot": "strategy-lab", "leverage": "strategy-lab-futures"}
 def rules_in_words(R=RULES):
     pct = lambda x: f"{x * 100:g}%"
     return [
-        ("What can be picked", f"Any bot running in the Strategy Lab with {R['min_days']} days and {R['min_trades']} trades of forward record, spot or leverage "
-                               f"(up to {R['max_leverage']:g}x). Not the AI league bots, not the yardsticks and not anybody's private code."),
-        ("What it has to pass", f"The check for peeking at future prices and the warm-up check. It is up after fees and rough order costs, still up without "
-                                f"its best day, and its timing beats {pct(R['min_beat_luck'])} of 1,000 copies of its own trades moved to other hours."),
-        ("Who goes first", f"Bots already in the portfolio keep their slot while they still pass. Then Candidates, then bots that traded in the last {R['active_days']} days, "
-                           "then the best result after costs."),
-        ("No copies of the same bet", f"A bot whose daily results move with one already picked (correlation above {R['max_together']:g}) is skipped."),
+        ("What can be picked", f"Any public bot that has run in the Strategy Lab for {R['min_days']} days and has a long record: at least {R['min_long_days'] // 365} years and {R['min_long_trades']} trades on prices "
+                               f"that are newer than its code. Spot or leverage (up to {R['max_leverage']:g}x). Not the AI league bots, not the yardsticks and not anybody's private code."),
+        ("What it has to pass", "Two tests, both run by us. The Lab: it is up since the day it joined, after fees and rough order costs, on prices nobody had seen. The years: it made money after fees and "
+                                "another 0.2% off every trade, settled minute by minute, both on today's 20 coins and on the 20 that were the most traded when each year began, coins that died included. "
+                                "It also passes the check for peeking at future prices and the warm-up check."),
+        ("Who goes first", "Bots already in the portfolio keep their slot. Then the steadiest long record: its average day, measured against how much its days swing, and how many days there are. "
+                           "Having the best last few weeks doesn't put a bot first, because picking that way did worse in our test."),
+        ("No copies of the same bet", f"A bot whose daily results move with one already picked (correlation above {R['max_together']:g}, in the long record or in the Lab) is skipped."),
         ("How much", f"{R['slots']} slots of {pct(R['slot_share'])} each, at most {R['leverage_slots']} of them for leverage-board bots. A bot that trades with 2x "
                      f"leverage gets half a slot. A slot with no bot good enough stays in cash."),
-        ("When it changes", "On Mondays every bot has to pass all of this again, and empty slots are filled. On any day, a bot is dropped if the Lab stops it, "
-                            "it fails a check, or it is no longer up after costs."),
+        ("When it changes", "On Mondays every bot has to pass all of this again, except being up in the Lab, and empty slots are filled. On any day, a bot is dropped if the Lab stops it "
+                            "or it fails a check. A weak spell alone is no reason: dropping bots for that did worse in our test."),
         ("When it cuts a loss", f"A slot down {pct(R['slot_stop'])} since it was filled is emptied, and that bot waits {R['bench_days']} days. If the whole portfolio falls "
                                 f"{pct(R['portfolio_stop'])} from its best value, everything is sold and this record ends. It stays public."),
         ("What it pays", f"Every bot's result is after a 0.1% fee and order costs on each trade. Joining or leaving a bot costs another {pct(R['switch_cost'])} of what is bought or sold."),
@@ -142,9 +147,6 @@ def together(x, y, upto):
 
 
 # ---- the rules -----------------------------------------------------------------------------------------------------------------
-def after_costs(r): return ((r.get("realism") or {}).get("after_costs") or {}).get("profit_total_stressed")
-
-
 def stopped(r): return bool(r is None or r.get("frozen") or r.get("parked") or r.get("status") in ("retired", "error"))
 
 
@@ -154,48 +156,57 @@ def failing(r):
     if stopped(r): return "the Lab stopped it"
     if r.get("lookahead_bias") is True: return "it failed the check for peeking at future prices"
     if r.get("recursive_ok") is False: return "it failed the warm-up check"
-    c = after_costs(r)
-    if c is not None and c <= 0: return "it is no longer up after costs"
     return None
 
 
-def not_good_enough(name, r, R=RULES):
-    """Why a bot can't be picked, or None: the full entry rules (all but the same-bet rule, which needs the other picks)."""
+def after_costs(r): return ((r.get("realism") or {}).get("after_costs") or {}).get("profit_total_stressed")
+
+
+def not_good_enough(name, r, R=RULES, held=False):
+    """Why a bot can't be picked, or None: the full entry rules (all but the same-bet rule, which needs the other picks). A bot
+    that already has a slot isn't asked for the Lab's result again."""
     src = str(r.get("source") or "")
     if NOT_PICKED.match(name) or src.startswith(("closed:", "sealed:")): return "not eligible"
     bad = failing(r)
     if bad: return bad
-    lv = r.get("live") or {}; sh = lv.get("shape") or {}
+    lv, lr = r.get("live") or {}, r.get("long_record") or {}
     if r.get("status") != "ok" or lv.get("status") != "ok": return "no result today"
-    if (r.get("days_live") or 0) < R["min_days"]: return f"{r.get('days_live') or 0} days of record"
-    if (lv.get("trades") or 0) < R["min_trades"]: return f"only {lv.get('trades') or 0} trades"
+    if lr.get("steady") is None or not lr.get("minute_by_minute"): return "no long record"
+    if (lr.get("days") or 0) < R["min_long_days"] or (lr.get("trades") or 0) < R["min_long_trades"]: return f"a long record of only {lr.get('days') or 0} days and {lr.get('trades') or 0} trades"
+    if lr["result"] <= 0: return "it lost money over the years since its code last changed"
+    then = lr.get("then") or {}
+    if then.get("result") is None or not then.get("minute_by_minute"): return "not run minute by minute on the coins that were big at the time"
+    if then["result"] <= 0: return "it lost money on the coins that were big at the time"
+    if lr.get("peeks") is True: return "it failed the check for peeking at future prices"
+    if not held:
+        if (r.get("days_live") or 0) < R["min_days"]: return f"in the Lab for only {r.get('days_live') or 0} days"
+        c = after_costs(r)
+        if c is None: return "no result after costs yet"
+        if c <= 0: return f"not up in the Lab yet ({c * 100:+.1f}% after costs in {r['days_live']} days)"
     if r.get("lookahead_bias") is not False: return "not checked for peeking yet"
     if r.get("recursive_ok") is not True: return "not checked for warm-up yet"
-    if after_costs(r) is None: return "no result after costs yet"
     if float(lv.get("leverage") or 1) > R["max_leverage"]: return f"{lv['leverage']:g}x leverage"
-    if sh.get("best_day_share") is None or sh["best_day_share"] >= 1: return "not up without its best day"
-    luck = (((r.get("realism") or {}).get("twins") or {}).get("shifted") or {}).get("beat_share")
-    if luck is None or luck < R["min_beat_luck"]: return "its timing could be luck"
     return None
+
+
+def why_in(r):
+    lr = r["long_record"]; y = round(lr["days"] / 365, 1)
+    c = after_costs(r); lab = f"{c * 100:+.1f}% after costs in {r['days_live']} days in the Lab. " if c is not None else ""
+    return f"{lab}{lr['result'] * 100:+.0f}% in the {y:g} years since its code last changed, {lr['then']['result'] * 100:+.0f}% on the coins that were big at the time"
 
 
 def choose(lab, held, benched, day, R=RULES):
     """The bots that should hold a slot from tomorrow: [(board, bot, why)], and the good ones passed over: [(board, bot, why)]."""
     picks, over = [], []
-    for board, room in (("spot", R["slots"] - R["leverage_slots"]), ("leverage", R["leverage_slots"])):
-        good = [(n, r) for n, r in lab.rows[board].items() if not_good_enough(n, r, R) is None]
-        rank = lambda x: (key(board, x[0]) not in held, x[1].get("stage") not in ("candidate", "proven_paper", "proven"),
-                          not (x[1]["live"].get("shape") or {}).get("trades_14d"), -after_costs(x[1]), x[0])
-        n = 0
-        for bot, r in sorted(good, key=rank):
-            k = key(board, bot)
-            if benched.get(k, "") > day: over.append((board, bot, f"waiting until {benched[k]} after a loss")); continue
-            if n >= room: over.append((board, bot, "no slot left")); continue
-            same = next((p for p in picks if together(lab.curve(board, bot), lab.curve(p[0], p[1]), day) > R["max_together"]), None)
-            if same: over.append((board, bot, f"moves with {same[1]}")); continue
-            stage = "Candidate, " if r.get("stage") == "candidate" else "Proven, " if r.get("stage") else ""
-            stage = "" if r.get("stage") in (None, "testing") else stage
-            picks.append((board, bot, f"{stage}{after_costs(r) * 100:+.1f}% after costs in {r['days_live']} days and {r['live']['trades']} trades")); n += 1
+    good = [(b, n, r) for b in BOARDS for n, r in lab.rows[b].items() if not_good_enough(n, r, R, key(b, n) in held) is None]
+    for board, bot, r in sorted(good, key=lambda x: (key(x[0], x[1]) not in held, -x[2]["long_record"]["steady"], x[1])):
+        k, fam = key(board, bot), r["long_record"].get("family")
+        if benched.get(k, "") > day: over.append((board, bot, f"waiting until {benched[k]} after a loss")); continue
+        if len(picks) >= R["slots"] or (board == "leverage" and sum(p[0] == board for p in picks) >= R["leverage_slots"]): over.append((board, bot, "no slot left")); continue
+        same = next((p for p in picks if (fam and fam == (lab.rows[p[0]][p[1]]["long_record"].get("family")))
+                     or together(lab.curve(board, bot), lab.curve(p[0], p[1]), day) > R["max_together"]), None)
+        if same: over.append((board, bot, f"moves with {same[1]}")); continue
+        picks.append((board, bot, why_in(r)))
     return picks, over
 
 
@@ -309,6 +320,7 @@ def decide(st, lab, day):
         gone = {x["key"] for x in out}
         held = {k for k in st["slots"] if k not in gone}
         picks, over = choose(lab, held, st["bench"], day, R)
+        if first and not picks: return None  # it starts on the first day at least one bot passes
         want = {key(b, n) for b, n, _ in picks}
         why_over = {key(b, n): w for b, n, w in over}
         for k in sorted(held - want):
