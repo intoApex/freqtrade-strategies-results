@@ -1,6 +1,6 @@
 # BinHV45: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $966** after 51 days and 12 trades, as of December 28, 2026.
+**$1,000 of paper money became $966** after 52 days and 12 trades, as of December 29, 2026.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/BinHV45.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,14 +8,14 @@ An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://
 |---|---|
 | $1,000 became | **$966** |
 | After order costs, without orders that may not have filled | $957 |
-| Days on record | 51 |
+| Days on record | 52 |
 | Trades | 12 |
 | Worst drop from a peak | 3.8% |
 | Money in coins, on average | 0.2% |
 | Candles | 1m |
 | Type | Dip buying |
 | Joined | November 7, 2026 |
-| Where it stands | Number 283 on the board |
+| Where it stands | Number 312 on the board |
 | 45-day backtest (old prices, not a track record) | -3.4% |
 
 ## Skill or luck?

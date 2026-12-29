@@ -1,27 +1,27 @@
 # CombinedBinHClucAndMADV9: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $984** after 48 days and 114 trades, as of December 28, 2026.
+**$1,000 of paper money became $985** after 49 days and 115 trades, as of December 29, 2026.
 
 An open-source Freqtrade strategy from [i1ya/freqtrade-strategies](https://github.com/i1ya/freqtrade-strategies/blob/4bf648ce0251225ba2237e343ba3f692b761f964/CombinedBinHClucAndMADV9/CombinedBinHClucAndMADV9.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$984** |
-| After order costs, without orders that may not have filled | $974 |
-| Days on record | 48 |
-| Trades | 114 |
+| $1,000 became | **$985** |
+| After order costs, without orders that may not have filled | $975 |
+| Days on record | 49 |
+| Trades | 115 |
 | Worst drop from a peak | 4.9% |
-| Money in coins, on average | 8.4% |
+| Money in coins, on average | 8.3% |
 | Candles | 5m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 243 on the board |
+| Where it stands | Number 250 on the board |
 | 45-day backtest (old prices, not a track record) | -2.4% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 93.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $943. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $1,030. The strategy did worse.
+- **Against random entries:** it beat 95.8% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $939. That clears our 95% mark. With this many strategies some do so by luck.
+- **Against holding:** the same coins, with the same average amount invested, ended with $1,031. The strategy did worse.
 
 ## The code
 

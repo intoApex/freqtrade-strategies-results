@@ -1,6 +1,6 @@
 # KC\_BB: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,068** after 48 days and 26 trades, as of December 28, 2026.
+**$1,000 of paper money became $1,068** after 49 days and 26 trades, as of December 29, 2026.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/KC_BB.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -10,15 +10,15 @@ An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.
 |---|---|
 | $1,000 became | **$1,068** |
 | After order costs, without orders that may not have filled | $1,062 |
-| Days on record | 48 |
+| Days on record | 49 |
 | Trades | 26 |
 | Worst drop from a peak | 3.7% |
 | Money in coins, on average | 2.4% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 5 on the board |
-| 45-day backtest (old prices, not a track record) | +8.4% |
+| Where it stands | Number 4 on the board |
+| 45-day backtest (old prices, not a track record) | +6.4% |
 
 ## Skill or luck?
 

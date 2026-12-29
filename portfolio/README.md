@@ -4,19 +4,18 @@ One wallet with $1,000 of paper money. Fixed rules pick up to 10 bots from this 
 
 It starts on January 1, 2027. The rules are fixed from its first picks on, the day before.
 
-If it started on December 28, 2026, the rules would pick these. The real picks can differ.
+If it started on December 29, 2026, the rules would pick these. The real picks can differ.
 
 | Bot | Board | Its record so far |
 |---|---|---|
-| ClucMay72018 | spot | Candidate, +8.1% after costs in 51 days and 89 trades |
-| ClucHAnix\_hhll | spot | Candidate, +1.5% after costs in 48 days and 45 trades |
-| KC\_BB | spot | +5.9% after costs in 48 days and 26 trades |
-| ClucDCA | spot | +2.3% after costs in 48 days and 26 trades |
-| CombinedBinHAndClucV8XH | spot | +0.6% after costs in 48 days and 13 trades |
-| Cluc5mDCA | spot | +0.5% after costs in 48 days and 37 trades |
-| Cluc5werk | spot | +4.6% after costs in 48 days and 22 trades |
-| TASUtBotLS1h | leverage | Candidate, +7.3% after costs in 30 days and 386 trades |
-| TASFundingCarry1h | leverage | +2.9% after costs in 30 days and 14 trades |
+| ClucMay72018 | spot | Candidate, +8.1% after costs in 52 days and 89 trades |
+| ClucHAnix\_hhll | spot | Candidate, +1.5% after costs in 49 days and 45 trades |
+| KC\_BB | spot | +5.9% after costs in 49 days and 26 trades |
+| ClucDCA | spot | +2.3% after costs in 49 days and 26 trades |
+| CombinedBinHAndClucV8XH | spot | +0.6% after costs in 49 days and 13 trades |
+| Cluc5werk | spot | +4.6% after costs in 49 days and 22 trades |
+| BB\_RTR | spot | +3.3% after costs in 49 days and 19 trades |
+| TASUtBotLS1h | leverage | Candidate, +8.8% after costs in 31 days and 391 trades |
 
 ## The rules
 

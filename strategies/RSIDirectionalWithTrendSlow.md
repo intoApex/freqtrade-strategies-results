@@ -1,6 +1,6 @@
 # RSIDirectionalWithTrendSlow: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $999** after 48 days and 1 trade, as of December 28, 2026.
+**$1,000 of paper money became $994** after 49 days and 2 trades, as of December 29, 2026.
 
 An open-source Freqtrade strategy from [paulcpk/freqtrade-strategies-that-work](https://github.com/paulcpk/freqtrade-strategies-that-work/blob/1e154a2f6b9aeecbaacb7db5ed6b866603daee2c/RSIDirectionalWithTrendSlow.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,21 +8,21 @@ An open-source Freqtrade strategy from [paulcpk/freqtrade-strategies-that-work](
 
 |  |  |
 |---|---|
-| $1,000 became | **$999** |
-| After order costs, without orders that may not have filled | $999 |
-| Days on record | 48 |
-| Trades | 1 |
-| Worst drop from a peak | 1% |
-| Money in coins, on average | 2.7% |
+| $1,000 became | **$994** |
+| After order costs, without orders that may not have filled | $994 |
+| Days on record | 49 |
+| Trades | 2 |
+| Worst drop from a peak | 1.3% |
+| Money in coins, on average | 2.9% |
 | Candles | 1h |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 112 on the board |
+| Where it stands | Number 161 on the board |
 | 45-day backtest (old prices, not a track record) | -0.3% |
 
 ## Skill or luck?
 
-- **Against holding:** the same coins, with the same average amount invested, ended with $1,002. The strategy did worse.
+- **Against holding:** the same coins, with the same average amount invested, ended with $995. The strategy did about the same.
 
 ## The code
 

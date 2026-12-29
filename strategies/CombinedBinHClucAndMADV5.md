@@ -1,6 +1,6 @@
 # CombinedBinHClucAndMADV5: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,031** after 48 days and 38 trades, as of December 28, 2026.
+**$1,000 of paper money became $1,031** after 49 days and 38 trades, as of December 29, 2026.
 
 An open-source Freqtrade strategy from [i1ya/freqtrade-strategies](https://github.com/i1ya/freqtrade-strategies/blob/4bf648ce0251225ba2237e343ba3f692b761f964/CombinedBinHClucAndMADV5/CombinedBinHClucAndMADV5.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,10 +8,10 @@ An open-source Freqtrade strategy from [i1ya/freqtrade-strategies](https://githu
 |---|---|
 | $1,000 became | **$1,031** |
 | After order costs, without orders that may not have filled | $1,011 |
-| Days on record | 48 |
+| Days on record | 49 |
 | Trades | 38 |
 | Worst drop from a peak | 2.1% |
-| Money in coins, on average | 2.5% |
+| Money in coins, on average | 2.4% |
 | Candles | 5m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |

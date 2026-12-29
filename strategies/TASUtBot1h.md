@@ -1,6 +1,6 @@
 # TASUtBot1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $888** after 30 days and 275 trades, as of December 28, 2026.
+**$1,000 of paper money became $898** after 31 days and 280 trades, as of December 29, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,22 +8,22 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$888** |
-| After order costs, without orders that may not have filled | $855 |
-| Days on record | 30 |
-| Trades | 275 |
+| $1,000 became | **$898** |
+| After order costs, without orders that may not have filled | $865 |
+| Days on record | 31 |
+| Trades | 280 |
 | Worst drop from a peak | 15% |
-| Money in coins, on average | 60.4% |
+| Money in coins, on average | 59.7% |
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 28, 2026 |
-| Where it stands | Number 297 on the board |
+| Where it stands | Number 333 on the board |
 | 45-day backtest (old prices, not a track record) | -24.7% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 76.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $828. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $863. The strategy did better.
+- **Against random entries:** it beat 87.9% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $812. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $872. The strategy did better.
 
 ## The code
 

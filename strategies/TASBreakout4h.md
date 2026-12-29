@@ -1,6 +1,6 @@
 # TASBreakout4h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $738** after 48 days and 36 trades, as of December 28, 2026.
+**$1,000 of paper money became $723** after 49 days and 36 trades, as of December 29, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,12 +8,12 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$738** |
-| After order costs, without orders that may not have filled | $735 |
-| Days on record | 48 |
+| $1,000 became | **$723** |
+| After order costs, without orders that may not have filled | $717 |
+| Days on record | 49 |
 | Trades | 36 |
-| Worst drop from a peak | 27% |
-| Money in coins, on average | 38.6% |
+| Worst drop from a peak | 27.9% |
+| Money in coins, on average | 38.5% |
 | Candles | 4h |
 | Type | Breakout |
 | Joined | November 10, 2026 |
@@ -22,8 +22,8 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 2% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $885. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $786. The strategy did worse.
+- **Against random entries:** it beat 1.2% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $882. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $772. The strategy did worse.
 
 ## The code
 

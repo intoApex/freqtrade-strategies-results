@@ -1,26 +1,26 @@
 # BigZ04\_TSL4: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $956** after 48 days and 77 trades, as of December 28, 2026.
+**$1,000 of paper money became $955** after 49 days and 78 trades, as of December 29, 2026.
 
 An open-source Freqtrade strategy from [phuchust/freqtrade\_strategy](https://github.com/phuchust/freqtrade_strategy/blob/4a0176ed284379a060262d5943394f2ca056d3d7/BigZ04_TSL4.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$956** |
-| After order costs, without orders that may not have filled | $949 |
-| Days on record | 48 |
-| Trades | 77 |
+| $1,000 became | **$955** |
+| After order costs, without orders that may not have filled | $948 |
+| Days on record | 49 |
+| Trades | 78 |
 | Worst drop from a peak | 10.9% |
 | Money in coins, on average | 23.3% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 288 on the board |
+| Where it stands | Number 324 on the board |
 | 45-day backtest (old prices, not a track record) | -4.2% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 80.4% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $920. We look for 95% or more.
+- **Against random entries:** it beat 78.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $918. We look for 95% or more.
 - **Against holding:** the same coins, with the same average amount invested, ended with $911. The strategy did better.
 
 ## The code

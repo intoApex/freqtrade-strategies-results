@@ -1,6 +1,6 @@
 # TASDipBuyer1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $874** after 48 days and 33 trades, as of December 28, 2026.
+**$1,000 of paper money became $874** after 49 days and 33 trades, as of December 29, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -10,19 +10,19 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 |---|---|
 | $1,000 became | **$874** |
 | After order costs, without orders that may not have filled | $873 |
-| Days on record | 48 |
+| Days on record | 49 |
 | Trades | 33 |
 | Worst drop from a peak | 25.2% |
-| Money in coins, on average | 25.1% |
+| Money in coins, on average | 24.6% |
 | Candles | 1h |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
 | Where it stands | Our reference bots |
-| 45-day backtest (old prices, not a track record) | -12.6% |
+| 45-day backtest (old prices, not a track record) | -10.8% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 33.1% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $900. We look for 95% or more.
+- **Against random entries:** it beat 34.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $896. We look for 95% or more.
 - **Against holding:** the same coins, with the same average amount invested, ended with $905. The strategy did worse.
 
 ## The code

@@ -1,6 +1,6 @@
 # ClucHAwerk\_USD: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,001** after 48 days and 5 trades, as of December 28, 2026.
+**$1,000 of paper money became $1,001** after 49 days and 5 trades, as of December 29, 2026.
 
 An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://github.com/werkkrew/freqtrade-strategies/blob/582e9649a88623b6f85f03a63bfa68410cd8ad8a/strategies/archived/ClucHAwerk.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,7 +8,7 @@ An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://g
 |---|---|
 | $1,000 became | **$1,001** |
 | After order costs, without orders that may not have filled | $1,001 |
-| Days on record | 48 |
+| Days on record | 49 |
 | Trades | 5 |
 | Worst drop from a peak | 4.7% |
 | Money in coins, on average | 1.8% |
@@ -20,7 +20,7 @@ An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://g
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 68.9% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $993. We look for 95% or more.
+- **Against random entries:** it beat 70.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $992. We look for 95% or more.
 - **Against holding:** the same coins, with the same average amount invested, ended with $1,004. The strategy did worse.
 - **Without its best day:** $1,000. Without its best week: $1,000.
 

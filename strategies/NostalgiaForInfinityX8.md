@@ -1,6 +1,6 @@
 # NostalgiaForInfinityX8: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,049** after 48 days and 13 trades, as of December 28, 2026.
+**$1,000 of paper money became $1,049** after 49 days and 13 trades, as of December 29, 2026.
 
 An open-source Freqtrade strategy from [iterativv/NostalgiaForInfinity](https://github.com/iterativv/NostalgiaForInfinity/blob/75790918caac247449993f37fca94b9eeea07235/NostalgiaForInfinityX8.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,10 +8,10 @@ An open-source Freqtrade strategy from [iterativv/NostalgiaForInfinity](https://
 |---|---|
 | $1,000 became | **$1,049** |
 | After order costs, without orders that may not have filled | $1,014 |
-| Days on record | 48 |
+| Days on record | 49 |
 | Trades | 13 |
 | Worst drop from a peak | 3.3% |
-| Money in coins, on average | 8.3% |
+| Money in coins, on average | 8.4% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
