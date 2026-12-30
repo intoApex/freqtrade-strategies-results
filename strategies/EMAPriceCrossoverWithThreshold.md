@@ -1,27 +1,27 @@
 # EMAPriceCrossoverWithThreshold: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $929** after 49 days and 18 trades, as of December 29, 2026.
+**$1,000 of paper money became $928** after 50 days and 18 trades, as of December 30, 2026.
 
 An open-source Freqtrade strategy from [paulcpk/freqtrade-strategies-that-work](https://github.com/paulcpk/freqtrade-strategies-that-work/blob/1e154a2f6b9aeecbaacb7db5ed6b866603daee2c/EMAPriceCrossoverWithThreshold.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$929** |
+| $1,000 became | **$928** |
 | After order costs, without orders that may not have filled | $928 |
-| Days on record | 49 |
+| Days on record | 50 |
 | Trades | 18 |
-| Worst drop from a peak | 7.1% |
-| Money in coins, on average | 4.8% |
+| Worst drop from a peak | 7.2% |
+| Money in coins, on average | 5.1% |
 | Candles | 1h |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 330 on the board |
+| Where it stands | Number 377 on the board |
 | 45-day backtest (old prices, not a track record) | -5.3% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 2.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $984. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $945. The strategy did worse.
+- **Against random entries:** it beat 4.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $983. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $943. The strategy did worse.
 
 ## The code
 

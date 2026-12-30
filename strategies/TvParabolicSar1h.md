@@ -1,6 +1,6 @@
 # TvParabolicSar1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $735** after 46 days and 344 trades, as of December 29, 2026.
+**$1,000 of paper money became $733** after 47 days and 350 trades, as of December 30, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,22 +8,22 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$735** |
-| After order costs, without orders that may not have filled | $700 |
-| Days on record | 46 |
-| Trades | 344 |
-| Worst drop from a peak | 28.2% |
-| Money in coins, on average | 51.6% |
+| $1,000 became | **$733** |
+| After order costs, without orders that may not have filled | $696 |
+| Days on record | 47 |
+| Trades | 350 |
+| Worst drop from a peak | 28.4% |
+| Money in coins, on average | 51.3% |
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 13, 2026 |
-| Where it stands | Number 358 on the board |
+| Where it stands | Number 405 on the board |
 | 45-day backtest (old prices, not a track record) | -25.4% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 48.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $737. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $916. The strategy did worse.
+- **Against random entries:** it beat 47.9% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $736. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $915. The strategy did worse.
 
 ## The code
 

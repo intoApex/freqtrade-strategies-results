@@ -1,27 +1,26 @@
 # StarRise: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,006** after 49 days and 2 trades, as of December 29, 2026.
+**$1,000 of paper money became $999** after 50 days and 3 trades, as of December 30, 2026.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/StarRise.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$1,006** |
-| After order costs, without orders that may not have filled | $1,003 |
-| Days on record | 49 |
-| Trades | 2 |
-| Worst drop from a peak | 0% |
-| Money in coins, on average | 0.1% |
+| $1,000 became | **$999** |
+| After order costs, without orders that may not have filled | $996 |
+| Days on record | 50 |
+| Trades | 3 |
+| Worst drop from a peak | 0.2% |
+| Money in coins, on average | 0.3% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 43 on the board |
+| Where it stands | Number 100 on the board |
 | 45-day backtest (old prices, not a track record) | +0.6% |
 
 ## Skill or luck?
 
-- **Against holding:** the same coins, with the same average amount invested, ended with $1,006. The strategy did about the same.
-- **Without its best day:** $1,000. Without its best week: $1,000.
+- **Against holding:** the same coins, with the same average amount invested, ended with $1,003. The strategy did worse.
 
 ## The code
 

@@ -1,27 +1,27 @@
 # Supertrend: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $753** after 52 days and 121 trades, as of December 29, 2026.
+**$1,000 of paper money became $750** after 53 days and 123 trades, as of December 30, 2026.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/Supertrend.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$753** |
-| After order costs, without orders that may not have filled | $755 |
-| Days on record | 52 |
-| Trades | 121 |
-| Worst drop from a peak | 26.3% |
-| Money in coins, on average | 51.5% |
+| $1,000 became | **$750** |
+| After order costs, without orders that may not have filled | $752 |
+| Days on record | 53 |
+| Trades | 123 |
+| Worst drop from a peak | 26.6% |
+| Money in coins, on average | 50.9% |
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 7, 2026 |
-| Where it stands | Number 356 on the board |
+| Where it stands | Number 404 on the board |
 | 45-day backtest (old prices, not a track record) | -21.1% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 33.9% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $786. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $782. The strategy did worse.
+- **Against random entries:** it beat 32.4% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $788. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $780. The strategy did worse.
 
 ## The code
 

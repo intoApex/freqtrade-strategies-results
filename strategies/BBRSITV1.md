@@ -1,6 +1,6 @@
 # BBRSITV1: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $990** after 49 days and 2 trades, as of December 29, 2026.
+**$1,000 of paper money became $990** after 50 days and 2 trades, as of December 30, 2026.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/BBRSITV.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,7 +8,7 @@ An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.
 |---|---|
 | $1,000 became | **$990** |
 | After order costs, without orders that may not have filled | $997 |
-| Days on record | 49 |
+| Days on record | 50 |
 | Trades | 2 |
 | Worst drop from a peak | 1.4% |
 | Money in coins, on average | 0.2% |

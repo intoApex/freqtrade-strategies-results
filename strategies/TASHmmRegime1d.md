@@ -1,6 +1,6 @@
 # TASHmmRegime1d: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $989** after 29 days and 6 trades, as of December 29, 2026.
+**$1,000 of paper money became $989** after 30 days and 6 trades, as of December 30, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -10,10 +10,10 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 |---|---|
 | $1,000 became | **$989** |
 | After order costs, without orders that may not have filled | $989 |
-| Days on record | 29 |
+| Days on record | 30 |
 | Trades | 6 |
 | Worst drop from a peak | 3.2% |
-| Money in coins, on average | 6.2% |
+| Money in coins, on average | 6% |
 | Candles | 1d |
 | Type | Trend following |
 | Joined | November 30, 2026 |
@@ -22,7 +22,7 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 43.3% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $993. We look for 95% or more.
+- **Against random entries:** it beat 44.5% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $992. We look for 95% or more.
 - **Against holding:** the same coins, with the same average amount invested, ended with $972. The strategy did better.
 
 ## The code
