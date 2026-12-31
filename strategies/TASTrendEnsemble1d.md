@@ -1,6 +1,6 @@
 # TASTrendEnsemble1d: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $995** after 32 days and 15 trades, as of December 30, 2026.
+**$1,000 of paper money became $994** after 33 days and 15 trades, as of December 31, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,22 +8,22 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$995** |
-| After order costs, without orders that may not have filled | $995 |
-| Days on record | 32 |
+| $1,000 became | **$994** |
+| After order costs, without orders that may not have filled | $994 |
+| Days on record | 33 |
 | Trades | 15 |
 | Worst drop from a peak | 0.7% |
-| Money in coins, on average | 3.6% |
+| Money in coins, on average | 3.7% |
 | Candles | 1d |
 | Type | Trend following |
 | Joined | November 28, 2026 |
-| Where it stands | Number 141 on the board |
-| 45-day backtest (old prices, not a track record) | -0.6% |
+| Where it stands | Number 254 on the board |
+| 45-day backtest (old prices, not a track record) | -0.7% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 47.8% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $995. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $993. The strategy did better.
+- **Against random entries:** it beat 39.3% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $995. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $993. The strategy did about the same.
 
 ## The code
 

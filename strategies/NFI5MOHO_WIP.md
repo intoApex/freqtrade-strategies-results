@@ -1,6 +1,6 @@
 # NFI5MOHO\_WIP: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $991** after 50 days and 11 trades, as of December 30, 2026.
+**$1,000 of paper money became $991** after 51 days and 11 trades, as of December 31, 2026.
 
 An open-source Freqtrade strategy from [phuchust/freqtrade\_strategy](https://github.com/phuchust/freqtrade_strategy/blob/4a0176ed284379a060262d5943394f2ca056d3d7/NFI5MOHO_WIP.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,19 +8,19 @@ An open-source Freqtrade strategy from [phuchust/freqtrade\_strategy](https://gi
 |---|---|
 | $1,000 became | **$991** |
 | After order costs, without orders that may not have filled | $990 |
-| Days on record | 50 |
+| Days on record | 51 |
 | Trades | 11 |
 | Worst drop from a peak | 3.3% |
-| Money in coins, on average | 1.2% |
+| Money in coins, on average | 1.1% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 178 on the board |
+| Where it stands | Number 274 on the board |
 | 45-day backtest (old prices, not a track record) | -0.9% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 46.9% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $993. We look for 95% or more.
+- **Against random entries:** it beat 47.4% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $992. We look for 95% or more.
 - **Against holding:** the same coins, with the same average amount invested, ended with $1,011. The strategy did worse.
 
 ## The code

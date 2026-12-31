@@ -1,6 +1,6 @@
 # TASRsiUpside4h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $985** after 32 days and 1 trade, as of December 30, 2026.
+**$1,000 of paper money became $994** after 33 days and 1 trade, as of December 31, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,21 +8,21 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$985** |
-| After order costs, without orders that may not have filled | $985 |
-| Days on record | 32 |
+| $1,000 became | **$994** |
+| After order costs, without orders that may not have filled | $994 |
+| Days on record | 33 |
 | Trades | 1 |
 | Worst drop from a peak | 3.9% |
-| Money in coins, on average | 16.3% |
+| Money in coins, on average | 17.3% |
 | Candles | 4h |
 | Type | Trend following |
 | Joined | November 28, 2026 |
-| Where it stands | Number 259 on the board |
+| Where it stands | Number 245 on the board |
 | 45-day backtest (old prices, not a track record) | -1.4% |
 
 ## Skill or luck?
 
-- **Against holding:** the same coins, with the same average amount invested, ended with $966. The strategy did better.
+- **Against holding:** the same coins, with the same average amount invested, ended with $970. The strategy did better.
 
 ## The code
 

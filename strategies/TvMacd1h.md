@@ -1,6 +1,6 @@
 # TvMacd1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $770** after 47 days and 323 trades, as of December 30, 2026.
+**$1,000 of paper money became $777** after 48 days and 331 trades, as of December 31, 2026.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,22 +8,22 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$770** |
-| After order costs, without orders that may not have filled | $722 |
-| Days on record | 47 |
-| Trades | 323 |
+| $1,000 became | **$777** |
+| After order costs, without orders that may not have filled | $723 |
+| Days on record | 48 |
+| Trades | 331 |
 | Worst drop from a peak | 29.8% |
-| Money in coins, on average | 50.8% |
+| Money in coins, on average | 51% |
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 13, 2026 |
-| Where it stands | Number 400 on the board |
+| Where it stands | Number 423 on the board |
 | 45-day backtest (old prices, not a track record) | -22.7% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 61% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $747. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $836. The strategy did worse.
+- **Against random entries:** it beat 58.3% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $759. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $846. The strategy did worse.
 
 ## The code
 
