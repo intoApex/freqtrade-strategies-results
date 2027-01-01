@@ -1,6 +1,6 @@
 # Our own strategies on paper
 
-We tested 30 trading ideas of our own on prices they had never seen, and 4 were good enough. 2 of them trade here together: twenty positions in crypto futures, ten coins up and ten down, changed once a week.
+We tested 50 trading ideas of our own on prices they had never seen, and 4 were good enough. 2 of them trade here together: twenty positions in crypto futures, ten coins up and ten down, changed once a week.
 
 It starts on January 2, 2027 with $10,000 of paper money.
 
@@ -12,7 +12,7 @@ It starts on January 2, 2027 with $10,000 of paper money.
 
 We don't publish the current list or the rules. [The page](https://tradingagentstack.com/our-strategies/) on TradingAgentStack (tradingagentstack.com) shows the same numbers.
 
-## All 30 ideas
+## All 50 ideas
 
 | Idea | Tries | In the exam | What happened |
 |---|---:|---|---|
@@ -30,6 +30,7 @@ We don't publish the current list or the rules. [The page](https://tradingagents
 | Sharp falls and the trend, half each | 1 | Failed: +6.6% | It beat 92 of 100 random versions. We ask for 95. |
 | Following the trend | 2 | Failed: +8.4% and −9.2% | Bitcoin alone, and the 20 most traded coins in both directions. The first beat only 81 of 100 random versions. |
 | Merged rules of public bots | 3 | Failed: +1.6%, −12.6% and −40.5% | We merged their rules in about 400,000 ways and took the best. The +1.6% fell 34% on the way. |
+| The best 20 of 228,000 calendar rules | 20 | Failed: 0 of 20 | Hold one of 160 US funds for a few days around a holiday, a dividend, an expiry day and so on. We took the 20 that did best up to 2013. From 2014 to 2026, 6 of them made money after costs, and the best made 1.6% a year. |
 | Weekends and option expiry days | 2 | Failed: −22.7% and −40.5% | On the older prices both had beaten at least 99% of their random versions. That proved nothing. |
 | Two coins that drift apart | 1 | Failed: −4.9% | The bet was that the gap keeps growing. |
 | Collecting funding payments | 2 | Failed: 0.0% and +3.0% a year | A trade that paid more than 20% in 2021. Now it earns less than idle dollars. |
