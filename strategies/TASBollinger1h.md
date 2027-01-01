@@ -1,6 +1,6 @@
 # TASBollinger1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $766** after 51 days and 193 trades, as of December 31, 2026.
+**$1,000 of paper money became $766** after 52 days and 198 trades, as of January 1, 2027.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -10,10 +10,10 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 |---|---|
 | $1,000 became | **$766** |
 | After order costs, without orders that may not have filled | $742 |
-| Days on record | 51 |
-| Trades | 193 |
+| Days on record | 52 |
+| Trades | 198 |
 | Worst drop from a peak | 28.4% |
-| Money in coins, on average | 42.9% |
+| Money in coins, on average | 42.5% |
 | Candles | 1h |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
@@ -22,7 +22,7 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 38.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $788. We look for 95% or more.
+- **Against random entries:** it beat 36.2% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $794. We look for 95% or more.
 - **Against holding:** the same coins, with the same average amount invested, ended with $800. The strategy did worse.
 
 ## The code

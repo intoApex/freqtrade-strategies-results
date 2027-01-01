@@ -1,6 +1,6 @@
 # TASCrossMom1d: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $822** after 30 days and 13 trades, as of December 31, 2026. It is parked: its record fell below our bar (-15%, or what its coins did when they fell further), so we stopped running it for now. It gets another test later.
+**$1,000 of paper money became $822** after 30 days and 13 trades, as of January 1, 2027. It is parked: its record fell below our bar (-15%, or what its coins did when they fell further), so we stopped running it for now. It gets another test later.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

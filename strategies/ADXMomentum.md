@@ -1,27 +1,27 @@
 # ADXMomentum: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $835** after 54 days and 230 trades, as of December 31, 2026.
+**$1,000 of paper money became $812** after 55 days and 236 trades, as of January 1, 2027.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/ADXMomentum.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$835** |
-| After order costs, without orders that may not have filled | $791 |
-| Days on record | 54 |
-| Trades | 230 |
+| $1,000 became | **$812** |
+| After order costs, without orders that may not have filled | $767 |
+| Days on record | 55 |
+| Trades | 236 |
 | Worst drop from a peak | 24.8% |
-| Money in coins, on average | 52.1% |
+| Money in coins, on average | 52.5% |
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 7, 2026 |
-| Where it stands | Number 407 on the board |
-| 45-day backtest (old prices, not a track record) | -13.1% |
+| Where it stands | Number 472 on the board |
+| 45-day backtest (old prices, not a track record) | -11.5% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 87.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $745. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $863. The strategy did worse.
+- **Against random entries:** it beat 79.2% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $744. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $840. The strategy did worse.
 
 ## The code
 

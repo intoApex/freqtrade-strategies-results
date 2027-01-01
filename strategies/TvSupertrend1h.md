@@ -1,6 +1,6 @@
 # TvSupertrend1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $809** after 48 days and 110 trades, as of December 31, 2026.
+**$1,000 of paper money became $792** after 49 days and 110 trades, as of January 1, 2027.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,22 +8,22 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$809** |
-| After order costs, without orders that may not have filled | $810 |
-| Days on record | 48 |
+| $1,000 became | **$792** |
+| After order costs, without orders that may not have filled | $793 |
+| Days on record | 49 |
 | Trades | 110 |
 | Worst drop from a peak | 24.3% |
 | Money in coins, on average | 52.9% |
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 13, 2026 |
-| Where it stands | Number 413 on the board |
+| Where it stands | Number 476 on the board |
 | 45-day backtest (old prices, not a track record) | -22.8% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 38.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $840. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $847. The strategy did worse.
+- **Against random entries:** it beat 29% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $843. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $826. The strategy did worse.
 
 ## The code
 

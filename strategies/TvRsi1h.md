@@ -1,6 +1,6 @@
 # TvRsi1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $853** after 48 days and 35 trades, as of December 31, 2026.
+**$1,000 of paper money became $846** after 49 days and 37 trades, as of January 1, 2027.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,22 +8,22 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$853** |
-| After order costs, without orders that may not have filled | $858 |
-| Days on record | 48 |
-| Trades | 35 |
+| $1,000 became | **$846** |
+| After order costs, without orders that may not have filled | $852 |
+| Days on record | 49 |
+| Trades | 37 |
 | Worst drop from a peak | 28.2% |
-| Money in coins, on average | 69.2% |
+| Money in coins, on average | 68.5% |
 | Candles | 1h |
 | Type | Dip buying |
 | Joined | November 13, 2026 |
-| Where it stands | Number 404 on the board |
+| Where it stands | Number 466 on the board |
 | 45-day backtest (old prices, not a track record) | -14.8% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 59.2% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $832. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $869. The strategy did worse.
+- **Against random entries:** it beat 57.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $830. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $866. The strategy did worse.
 
 ## The code
 

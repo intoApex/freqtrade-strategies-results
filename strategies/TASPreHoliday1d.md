@@ -1,6 +1,6 @@
 # TASPreHoliday1d: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,001** after 22 days and 1 trade, as of December 31, 2026.
+**$1,000 of paper money became $1,001** after 23 days and 1 trade, as of January 1, 2027.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -10,14 +10,14 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 |---|---|
 | $1,000 became | **$1,001** |
 | After order costs, without orders that may not have filled | $1,001 |
-| Days on record | 22 |
+| Days on record | 23 |
 | Trades | 1 |
 | Worst drop from a peak | 3.1% |
-| Money in coins, on average | 9.4% |
+| Money in coins, on average | 9% |
 | Candles | 1d |
 | Type | Indicator mix |
 | Joined | December 9, 2026 |
-| Where it stands | Number 156 on the board |
+| Where it stands | Number 129 on the board |
 | 45-day backtest (old prices, not a track record) | +0.1% |
 
 ## Skill or luck?

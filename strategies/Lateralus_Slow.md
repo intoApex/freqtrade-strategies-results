@@ -1,27 +1,27 @@
 # Lateralus\_Slow: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $996** after 51 days and 72 trades, as of December 31, 2026.
+**$1,000 of paper money became $981** after 52 days and 81 trades, as of January 1, 2027.
 
 An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://github.com/werkkrew/freqtrade-strategies/blob/582e9649a88623b6f85f03a63bfa68410cd8ad8a/strategies/archived/Lateralus.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$996** |
-| After order costs, without orders that may not have filled | $984 |
-| Days on record | 51 |
-| Trades | 72 |
-| Worst drop from a peak | 4.5% |
-| Money in coins, on average | 11.2% |
+| $1,000 became | **$981** |
+| After order costs, without orders that may not have filled | $967 |
+| Days on record | 52 |
+| Trades | 81 |
+| Worst drop from a peak | 4.6% |
+| Money in coins, on average | 12.8% |
 | Candles | 1h |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 222 on the board |
+| Where it stands | Number 347 on the board |
 | 45-day backtest (old prices, not a track record) | -1.6% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 91.4% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $932. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $1,005. The strategy did worse.
+- **Against random entries:** it beat 86.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $929. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $999. The strategy did worse.
 
 ## The code
 

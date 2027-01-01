@@ -2,14 +2,14 @@
 
 One wallet with $1,000 of paper money. Fixed rules pick up to 10 bots from this repo, follow them and drop the ones that fail. Nobody chooses by hand.
 
-It starts on January 1, 2027. The rules are fixed from its first picks on, the day before.
+It started on January 1, 2027. As of January 1, 2027 its $1,000 is **$1,000.00**; holding the same 20 coins would be $999.00.
 
-| Bot | Board | Its record so far |
-|---|---|---|
-| ClucHAnix\_hhll | spot | +1.6% after costs in 51 days in the Lab. +134% in the 4.9 years since its code last changed, +80% on the coins that were big at the time |
-| BB\_RTR | spot | +3.3% after costs in 51 days in the Lab. +151% in the 4.8 years since its code last changed, +64% on the coins that were big at the time |
-| Cluc5mDCA | spot | +0.5% after costs in 51 days in the Lab. +52% in the 3.9 years since its code last changed, +64% on the coins that were big at the time |
-| CombinedBinHClucAndMADV3 | spot | +1.0% after costs in 51 days in the Lab. +123% in the 4.9 years since its code last changed, +17% on the coins that were big at the time |
+| Bot | Board | Slot now | Put in | Since |
+|---|---|---:|---:|---|
+| ClucHAnix\_hhll | spot | $100.00 | $100.00 | 2027-01-01 |
+| BB\_RTR | spot | $100.00 | $100.00 | 2027-01-01 |
+| Cluc5mDCA | spot | $100.00 | $100.00 | 2027-01-01 |
+| CombinedBinHClucAndMADV3 | spot | $100.00 | $100.00 | 2027-01-01 |
 
 ## The rules
 
