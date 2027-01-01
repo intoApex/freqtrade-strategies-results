@@ -1,6 +1,6 @@
 # Our own strategies on paper
 
-We tested 29 trading ideas of our own on prices they had never seen, and 4 were good enough. 2 of them trade here together: twenty positions in crypto futures, ten coins up and ten down, changed once a week.
+We tested 30 trading ideas of our own on prices they had never seen, and 4 were good enough. 2 of them trade here together: twenty positions in crypto futures, ten coins up and ten down, changed once a week.
 
 It starts on January 2, 2027 with $10,000 of paper money.
 
@@ -12,7 +12,7 @@ It starts on January 2, 2027 with $10,000 of paper money.
 
 We don't publish the current list or the rules. [The page](https://tradingagentstack.com/our-strategies/) on TradingAgentStack (tradingagentstack.com) shows the same numbers.
 
-## All 29 ideas
+## All 30 ideas
 
 | Idea | Tries | In the exam | What happened |
 |---|---:|---|---|
@@ -34,5 +34,6 @@ We don't publish the current list or the rules. [The page](https://tradingagents
 | Two coins that drift apart | 1 | Failed: −4.9% | The bet was that the gap keeps growing. |
 | Collecting funding payments | 2 | Failed: 0.0% and +3.0% a year | A trade that paid more than 20% in 2021. Now it earns less than idle dollars. |
 | Betting against a coin after bad news | 2 | Failed: +5.5% and −3.0% a trade | After a delisting notice or a hack most coins kept falling. But a few shot up, and the worst trade lost almost twice its stake. |
+| Betting against a coin right after it jumps | 1 | Failed: −37.7% a year | Half an hour after a coin shot up 10% or more by itself, bet that it falls back within three days. 62% of 696 bets won. But three coins were worth more than six times as much by then, and $1,000 became $415. |
 
 Paper money, not financial advice.

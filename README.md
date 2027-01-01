@@ -41,7 +41,7 @@ None of these has passed our bar for proven on paper yet. Most records are still
 
 ## Our own strategies
 
-**[We tested 29 ideas of our own, and 4 were good enough](our-strategies/README.md).** They go on paper, and every list of picks gets a public fingerprint before it counts. It starts on January 2, 2027 with $10,000 of paper money.
+**[We tested 30 ideas of our own, and 4 were good enough](our-strategies/README.md).** They go on paper, and every list of picks gets a public fingerprint before it counts. It starts on January 2, 2027 with $10,000 of paper money.
 
 ## Can you trust a backtest?
 
