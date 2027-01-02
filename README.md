@@ -10,6 +10,8 @@ Updated daily by [TradingAgentStack (tradingagentstack.com)](https://tradingagen
 
 Use Claude? [Add TradingAgentStack](https://claude.ai/directory/connectors/tradingagentstack) and ask it there, for example: "Is ClucMay72018 still up after costs?" Free, no sign-in.
 
+Have an idea of your own? [Test it on five years of prices](https://tradingagentstack.com/test-my-idea/), after costs and next to random trades. Free, no sign-up.
+
 ## Top 20 today
 
 | # | Strategy | From | $1,000 became | After order costs | Trades | Worst drop | Days |
