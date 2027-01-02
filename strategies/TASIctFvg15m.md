@@ -1,6 +1,6 @@
 # TASIctFvg15m: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $956** after 23 days and 118 trades, as of January 1, 2027.
+**$1,000 of paper money became $952** after 24 days and 127 trades, as of January 2, 2027.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,22 +8,22 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$956** |
-| After order costs, without orders that may not have filled | $951 |
-| Days on record | 23 |
-| Trades | 118 |
+| $1,000 became | **$952** |
+| After order costs, without orders that may not have filled | $947 |
+| Days on record | 24 |
+| Trades | 127 |
 | Worst drop from a peak | 7.8% |
-| Money in coins, on average | 19.3% |
+| Money in coins, on average | 20.2% |
 | Candles | 15m |
 | Type | Dip buying |
 | Joined | December 9, 2026 |
-| Where it stands | Number 426 on the board |
-| 45-day backtest (old prices, not a track record) | -3% |
+| Where it stands | Number 461 on the board |
+| 45-day backtest (old prices, not a track record) | -7.5% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 42% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $961. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $953. The strategy did better.
+- **Against random entries:** it beat 44.1% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $955. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $937. The strategy did better.
 
 ## The code
 

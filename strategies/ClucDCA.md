@@ -1,6 +1,6 @@
 # ClucDCA: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,024** after 52 days and 26 trades, as of January 1, 2027.
+**$1,000 of paper money became $1,024** after 53 days and 26 trades, as of January 2, 2027.
 
 An open-source Freqtrade strategy from [ssssi/freqtrade\_strs](https://github.com/ssssi/freqtrade_strs/blob/3ed699f6773bd3db4526eb31bd6d459b95fd2bc2/ClucHAnix/ClucHAnix.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,14 +8,14 @@ An open-source Freqtrade strategy from [ssssi/freqtrade\_strs](https://github.co
 |---|---|
 | $1,000 became | **$1,024** |
 | After order costs, without orders that may not have filled | $1,024 |
-| Days on record | 52 |
+| Days on record | 53 |
 | Trades | 26 |
 | Worst drop from a peak | 1.8% |
 | Money in coins, on average | 0.5% |
 | Candles | 1m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 28 on the board |
+| Where it stands | Number 23 on the board |
 | 45-day backtest (old prices, not a track record) | +2.5% |
 
 ## Skill or luck?

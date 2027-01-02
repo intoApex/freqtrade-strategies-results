@@ -1,6 +1,6 @@
 # StarRise\_dca: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,000** after 52 days and 2 trades, as of January 1, 2027.
+**$1,000 of paper money became $1,000** after 53 days and 2 trades, as of January 2, 2027.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/StarRise.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,14 +8,14 @@ An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.
 |---|---|
 | $1,000 became | **$1,000** |
 | After order costs, without orders that may not have filled | $1,000 |
-| Days on record | 52 |
+| Days on record | 53 |
 | Trades | 2 |
 | Worst drop from a peak | 0% |
 | Money in coins, on average | 0% |
 | Candles | 5m |
 | Type | Averaging in (DCA) |
 | Joined | November 10, 2026 |
-| Where it stands | Number 133 on the board |
+| Where it stands | Number 137 on the board |
 | 45-day backtest (old prices, not a track record) | -0% |
 
 ## Skill or luck?

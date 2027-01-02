@@ -1,6 +1,6 @@
 # NASOSv5: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $992** after 52 days and 16 trades, as of January 1, 2027.
+**$1,000 of paper money became $992** after 53 days and 16 trades, as of January 2, 2027.
 
 An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.com/jilv220/freqtrade-stuff/blob/786f1e7cdea930dc7bfc4fe926e8a9629514e27d/NASOSv5.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,19 +8,19 @@ An open-source Freqtrade strategy from [jilv220/freqtrade-stuff](https://github.
 |---|---|
 | $1,000 became | **$992** |
 | After order costs, without orders that may not have filled | $989 |
-| Days on record | 52 |
+| Days on record | 53 |
 | Trades | 16 |
 | Worst drop from a peak | 4% |
-| Money in coins, on average | 1.4% |
+| Money in coins, on average | 1.3% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 258 on the board |
+| Where it stands | Number 240 on the board |
 | 45-day backtest (old prices, not a track record) | -0.8% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 53.4% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $990. We look for 95% or more.
+- **Against random entries:** it beat 52.7% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $991. We look for 95% or more.
 - **Against holding:** the same coins, with the same average amount invested, ended with $978. The strategy did better.
 
 ## The code

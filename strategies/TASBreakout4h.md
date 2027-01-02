@@ -1,6 +1,6 @@
 # TASBreakout4h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $722** after 52 days and 40 trades, as of January 1, 2027. We stopped running it on January 1, 2027, because it fell more than 30% from its own peak. Its record stays here.
+**$1,000 of paper money became $722** after 52 days and 40 trades, as of January 2, 2027. We stopped running it on January 1, 2027, because it fell more than 30% from its own peak. Its record stays here.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 

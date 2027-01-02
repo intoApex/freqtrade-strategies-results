@@ -2,7 +2,7 @@
 
 One wallet with $1,000 of paper money. Fixed rules pick up to 10 bots from this repo, follow them and drop the ones that fail. Nobody chooses by hand.
 
-It started on January 1, 2027. As of January 1, 2027 its $1,000 is **$1,000.00**; holding the same 20 coins would be $999.00.
+It started on January 1, 2027. As of January 2, 2027 its $1,000 is **$1,000.00**; holding the same 20 coins would be $973.54.
 
 | Bot | Board | Slot now | Put in | Since |
 |---|---|---:|---:|---|

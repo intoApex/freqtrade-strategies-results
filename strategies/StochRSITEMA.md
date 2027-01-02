@@ -1,27 +1,27 @@
 # StochRSITEMA: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $797** after 52 days and 252 trades, as of January 1, 2027.
+**$1,000 of paper money became $798** after 53 days and 255 trades, as of January 2, 2027.
 
 An open-source Freqtrade strategy from [werkkrew/freqtrade-strategies](https://github.com/werkkrew/freqtrade-strategies/blob/582e9649a88623b6f85f03a63bfa68410cd8ad8a/strategies/archived/StochRSITEMA.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$797** |
-| After order costs, without orders that may not have filled | $801 |
-| Days on record | 52 |
-| Trades | 252 |
-| Worst drop from a peak | 21.8% |
-| Money in coins, on average | 14.4% |
+| $1,000 became | **$798** |
+| After order costs, without orders that may not have filled | $802 |
+| Days on record | 53 |
+| Trades | 255 |
+| Worst drop from a peak | 21.9% |
+| Money in coins, on average | 14.2% |
 | Candles | 5m |
 | Type | Dip buying |
 | Joined | November 10, 2026 |
-| Where it stands | Number 475 on the board |
+| Where it stands | Number 527 on the board |
 | 45-day backtest (old prices, not a track record) | -17.2% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 1.5% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $882. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $900. The strategy did worse.
+- **Against random entries:** it beat 2% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $880. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $902. The strategy did worse.
 
 ## The code
 

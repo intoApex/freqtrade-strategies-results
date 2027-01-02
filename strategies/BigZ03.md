@@ -1,27 +1,27 @@
 # BigZ03: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $971** after 52 days and 56 trades, as of January 1, 2027.
+**$1,000 of paper money became $966** after 53 days and 56 trades, as of January 2, 2027.
 
 An open-source Freqtrade strategy from [i1ya/freqtrade-strategies](https://github.com/i1ya/freqtrade-strategies/blob/4bf648ce0251225ba2237e343ba3f692b761f964/BigZ03/BigZ03.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$971** |
-| After order costs, without orders that may not have filled | $966 |
-| Days on record | 52 |
+| $1,000 became | **$966** |
+| After order costs, without orders that may not have filled | $961 |
+| Days on record | 53 |
 | Trades | 56 |
 | Worst drop from a peak | 8.1% |
-| Money in coins, on average | 31.2% |
+| Money in coins, on average | 31.4% |
 | Candles | 5m |
 | Type | Indicator mix |
 | Joined | November 10, 2026 |
-| Where it stands | Number 393 on the board |
+| Where it stands | Number 418 on the board |
 | 45-day backtest (old prices, not a track record) | +3.7% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 99.8% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $916. That clears our 95% mark. With this many strategies some do so by luck.
-- **Against holding:** the same coins, with the same average amount invested, ended with $987. The strategy did worse.
+- **Against random entries:** it beat 99.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $917. That clears our 95% mark. With this many strategies some do so by luck.
+- **Against holding:** the same coins, with the same average amount invested, ended with $975. The strategy did worse.
 
 ## The code
 

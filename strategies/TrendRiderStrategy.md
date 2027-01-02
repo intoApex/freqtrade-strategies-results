@@ -1,27 +1,27 @@
 # TrendRiderStrategy: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $830** after 55 days and 260 trades, as of January 1, 2027.
+**$1,000 of paper money became $831** after 56 days and 267 trades, as of January 2, 2027.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/TrendRiderStrategy.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
 |  |  |
 |---|---|
-| $1,000 became | **$830** |
-| After order costs, without orders that may not have filled | $750 |
-| Days on record | 55 |
-| Trades | 260 |
-| Worst drop from a peak | 21.2% |
-| Money in coins, on average | 16.8% |
+| $1,000 became | **$831** |
+| After order costs, without orders that may not have filled | $751 |
+| Days on record | 56 |
+| Trades | 267 |
+| Worst drop from a peak | 21.3% |
+| Money in coins, on average | 16.9% |
 | Candles | 1h |
 | Type | Trend following |
 | Joined | November 7, 2026 |
-| Where it stands | Number 468 on the board |
+| Where it stands | Number 521 on the board |
 | 45-day backtest (old prices, not a track record) | -16.8% |
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 29.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $858. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $910. The strategy did worse.
+- **Against random entries:** it beat 35% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $852. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $909. The strategy did worse.
 
 ## The code
 

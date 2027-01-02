@@ -1,6 +1,6 @@
 # TASEmaCross1h: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $762** after 52 days and 234 trades, as of January 1, 2027.
+**$1,000 of paper money became $741** after 53 days and 242 trades, as of January 2, 2027.
 
 Our own test bot. We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,10 +8,10 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 |  |  |
 |---|---|
-| $1,000 became | **$762** |
-| After order costs, without orders that may not have filled | $754 |
-| Days on record | 52 |
-| Trades | 234 |
+| $1,000 became | **$741** |
+| After order costs, without orders that may not have filled | $734 |
+| Days on record | 53 |
+| Trades | 242 |
 | Worst drop from a peak | 29% |
 | Money in coins, on average | 53.5% |
 | Candles | 1h |
@@ -22,8 +22,8 @@ Our own test bot. We froze its code the day it joined and ran it on prices it ha
 
 ## Skill or luck?
 
-- **Against random entries:** it beat 45.4% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $772. We look for 95% or more.
-- **Against holding:** the same coins, with the same average amount invested, ended with $836. The strategy did worse.
+- **Against random entries:** it beat 38.6% of 1,000 random versions of itself, with the same coins, trade lengths, stakes and fees but random entry times. The middle one ended with $765. We look for 95% or more.
+- **Against holding:** the same coins, with the same average amount invested, ended with $817. The strategy did worse.
 
 ## The code
 

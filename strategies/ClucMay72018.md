@@ -1,6 +1,6 @@
 # ClucMay72018: Freqtrade strategy, tested forward
 
-**$1,000 of paper money became $1,127** after 55 days and 89 trades, as of January 1, 2027.
+**$1,000 of paper money became $1,127** after 56 days and 89 trades, as of January 2, 2027.
 
 An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies/blob/main/user_data/strategies/berlinguyinca/ClucMay72018.py). We froze its code the day it joined and ran it on prices it had never seen, with exchange fees.
 
@@ -8,7 +8,7 @@ An open-source Freqtrade strategy from [freqtrade/freqtrade-strategies](https://
 |---|---|
 | $1,000 became | **$1,127** |
 | After order costs, without orders that may not have filled | $1,088 |
-| Days on record | 55 |
+| Days on record | 56 |
 | Trades | 89 |
 | Worst drop from a peak | 0.8% |
 | Money in coins, on average | 1.7% |
