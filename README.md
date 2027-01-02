@@ -8,6 +8,8 @@ We take open-source [Freqtrade](https://github.com/freqtrade/freqtrade) strategi
 
 Updated daily by [TradingAgentStack (tradingagentstack.com)](https://tradingagentstack.com/algo-strategies/). Click any strategy for its full record: every day, the costs, what its code does, and how to run it yourself.
 
+Use Claude? [Add TradingAgentStack](https://claude.ai/directory/connectors/tradingagentstack) and ask it there, for example: "Is ClucMay72018 still up after costs?" Free, no sign-in.
+
 ## Top 20 today
 
 | # | Strategy | From | $1,000 became | After order costs | Trades | Worst drop | Days |
