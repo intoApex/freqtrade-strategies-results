@@ -49,6 +49,10 @@ None of these has passed our bar for proven on paper yet. Most records are still
 
 **[We tested 50 ideas of our own, and 4 were good enough](our-strategies/README.md).** They go on paper, and every list of picks gets a public fingerprint before it counts. It starts on January 2, 2027 with $10,000 of paper money.
 
+## How often should a bot trade?
+
+**[Busy bots lose](busy-bots/README.md)**: we ran 622 free bots over years their authors hadn't seen. Of the 353 that trade once a day or more, 9 made money. Of the 269 that trade less, 78 did. The data is in the folder.
+
 ## Can you trust a backtest?
 
 **[What a backtest tells you about a free trading bot](backtest-study/README.md)**: it tells you what to throw away, not what to pick. We compared the backtest 108 bots had on the day they joined with what they did afterwards. Of the 57 whose backtest lost more than 10%, 1 was up. Of the 21 whose backtest made money, 13 were. The data is in the folder.
@@ -125,6 +129,7 @@ Two cautions. Many of these files are versions of the same few ideas, so they ar
 | [results/spot.csv](results/spot.csv), [results/leverage.csv](results/leverage.csv) | The same tables for a spreadsheet or pandas |
 | [results/latest.json](results/latest.json) | Both boards in one file |
 | [results/history.csv](results/history.csv) | How many strategies were up on each day |
+| [busy-bots/](busy-bots/README.md) | The study of 622 bots by how often they trade, with its data |
 | [backtest-study/](backtest-study/README.md) | The backtest study, with its data |
 | [portfolio-2/](portfolio-2/README.md) | The second portfolio, one slot for each kind of trade: its rules, every change and every day |
 | [portfolio/](portfolio/README.md) | The paper portfolio: its rules, every pick and every day |
