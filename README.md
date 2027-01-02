@@ -130,6 +130,7 @@ Two cautions. Many of these files are versions of the same few ideas, so they ar
 | [results/latest.json](results/latest.json) | Both boards in one file |
 | [results/history.csv](results/history.csv) | How many strategies were up on each day |
 | [busy-bots/](busy-bots/README.md) | The study of 622 bots by how often they trade, with its data |
+| [crash-fills/](crash-fills/README.md) | The 73 trades of December 3 to 5, minute by minute |
 | [backtest-study/](backtest-study/README.md) | The backtest study, with its data |
 | [portfolio-2/](portfolio-2/README.md) | The second portfolio, one slot for each kind of trade: its rules, every change and every day |
 | [portfolio/](portfolio/README.md) | The paper portfolio: its rules, every pick and every day |
